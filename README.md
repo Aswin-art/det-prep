@@ -1,36 +1,52 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# DET Practice
 
-## Getting Started
+Minimal, keyboard-first web app inspired by the **Duolingo English Test (DET)** for practicing **Fill in the Blanks** and **Read and Complete**. Static local data only — no database, no auth, no `localStorage`.
 
-First, run the development server:
+## Features
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+- **Fill in the Blanks** — 1 sentence, 1 incomplete word, 20s timer (or untimed), full sentence + letter-by-letter diff + explanation.
+- **Read and Complete** — C-Test passage with inline underline slots, 3:00 timer (or untimed), full passage + mistake breakdown.
+- **Mixed mode** — Alternates both types in an endless randomized queue (no repeats until exhausted).
+- **Feedback flow** — Centered `Correct` / `Incorrect` modal (`1.5s`) → smooth transition into the full answer & mistake diff (`motion/react`).
+- **Session review** — Accuracy hero metric, blanks/total time/avg time, `All` vs `Needs review` filter, `Main menu` & `New session`.
+
+## Controls
+
+| Key | Action |
+| --- | --- |
+| Typing | Fill letter & auto-advance (flows across blanks in RAC) |
+| `←` / `→` / `Backspace` | Move / delete across slots & blanks |
+| `Tab` / `Shift+Tab` | Jump between blanks (RAC) |
+| `Enter` | Submit (FIB) / next blank or submit on last (RAC) / next question after explanation |
+| `Ctrl+Enter` | Submit anytime (RAC) |
+
+## Dataset
+
+Located in [`data/`](data/):
+- `fill-in-the-blanks.json` — **500 items** (`difficulty: "hard"`, with explanations)
+- `read-and-complete.json` — **500 passages** (`difficulty: "hard"`, `180s` default)
+
+## Structure (Vertical Slice)
+
+```text
+app/                         # Entry page, layout, deep-navy / sky-blue theme tokens
+components/ui/               # shadcn/ui primitives (@base-ui/react)
+data/                        # Local JSON datasets + types
+features/
+  fill-in-the-blanks/        # FIB card + sentence split/grade logic
+  read-and-complete/         # RAC card + part indexing/grade logic
+  practice-session/          # Mode picker, session shell, timer hook, review screen
+  shared/                    # Underline char inputs, ResultModal, LetterDiff, blank helpers
+  self-check.ts              # Assert-based checks for core grading & deck logic
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## Stack & Commands
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+Next.js 16 (App Router, Turbopack) · React 19 · TypeScript · Tailwind CSS v4 · shadcn/ui · `motion` · Phosphor Icons.
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
-
-## Learn More
-
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+```bash
+pnpm install
+pnpm dev       # http://localhost:3000
+pnpm build     # Production build
+pnpm lint      # ESLint
+```
