@@ -22,9 +22,9 @@ Minimal, keyboard-first web app inspired by the **Duolingo English Test (DET)** 
 
 ## Dataset
 
-Located in [`data/`](data/):
-- `fill-in-the-blanks.json` — **1,500 items** (`500 easy`, `500 medium`, `500 hard`, all with explanations)
-- `read-and-complete.json` — **500 passages** (`difficulty: "hard"`, `180s` default)
+Located in [`data/`](data/), split by question type and difficulty:
+- `fill-in-the-blanks/{easy,medium,hard}.json` — **1,500 items** (`500` each, all with explanations)
+- `read-and-complete/{easy,medium,hard}.json` — **1,500 passages** (`500` each, `180s` default)
 
 ## Structure (Vertical Slice)
 

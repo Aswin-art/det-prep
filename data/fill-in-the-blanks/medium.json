@@ -1,0 +1,5002 @@
+[
+  {
+    "id": "fitb-501",
+    "difficulty": "medium",
+    "sentence": "Please submit the finalized sales report before the Friday {{blank}} so executives can review it Monday morning.",
+    "blank": {
+      "word": "deadline",
+      "prefix": "dead"
+    },
+    "explanation": "A deadline is the final date or time by which a scheduled task must be finished."
+  },
+  {
+    "id": "fitb-502",
+    "difficulty": "medium",
+    "sentence": "After exceeding her regional targets for three consecutive quarters, Maya earned a well-deserved {{blank}} to senior director.",
+    "blank": {
+      "word": "promotion",
+      "prefix": "prom"
+    },
+    "explanation": "A promotion is an advancement to a higher job title with greater responsibility and pay."
+  },
+  {
+    "id": "fitb-503",
+    "difficulty": "medium",
+    "sentence": "When I took unexpected medical leave, a supportive {{blank}} stepped in to handle my client accounts seamlessly.",
+    "blank": {
+      "word": "colleague",
+      "prefix": "coll"
+    },
+    "explanation": "A colleague is a coworker who shares your workplace, team, or professional organization."
+  },
+  {
+    "id": "fitb-504",
+    "difficulty": "medium",
+    "sentence": "The hiring panel interviewed each shortlisted {{blank}} twice before extending a formal offer for the analyst role.",
+    "blank": {
+      "word": "candidate",
+      "prefix": "cand"
+    },
+    "explanation": "A candidate is a person formally considered for a job opening during the selection process."
+  },
+  {
+    "id": "fitb-505",
+    "difficulty": "medium",
+    "sentence": "Every online {{blank}} must upload a cover letter and current resume before the automated portal closes tonight.",
+    "blank": {
+      "word": "applicant",
+      "prefix": "appl"
+    },
+    "explanation": "An applicant is an individual who formally submits paperwork to request consideration for a position."
+  },
+  {
+    "id": "fitb-506",
+    "difficulty": "medium",
+    "sentence": "Our firm hired an experienced external {{blank}} to source bilingual engineers for the expanding Tokyo branch office.",
+    "blank": {
+      "word": "recruiter",
+      "prefix": "recr"
+    },
+    "explanation": "A recruiter is a specialist who searches for, screens, and attracts suitable workers for employers."
+  },
+  {
+    "id": "fitb-507",
+    "difficulty": "medium",
+    "sentence": "Factory technicians earned extra {{blank}} pay for staying late all week to finish the urgent export orders.",
+    "blank": {
+      "word": "overtime",
+      "prefix": "over"
+    },
+    "explanation": "Overtime refers to working hours logged beyond an employee's standard full-time weekly schedule."
+  },
+  {
+    "id": "fitb-508",
+    "difficulty": "medium",
+    "sentence": "Accounting updates the monthly {{blank}} system early whenever new hires join or staff switch tax withholding brackets.",
+    "blank": {
+      "word": "payroll",
+      "prefix": "pay"
+    },
+    "explanation": "Payroll is the company record and process used to calculate and distribute employee wages accurately."
+  },
+  {
+    "id": "fitb-509",
+    "difficulty": "medium",
+    "sentence": "Long-serving civil servants receive a monthly {{blank}} upon retirement based on their years of continuous employment.",
+    "blank": {
+      "word": "pension",
+      "prefix": "pen"
+    },
+    "explanation": "A pension is a regular retirement income paid to former employees after they stop working."
+  },
+  {
+    "id": "fitb-510",
+    "difficulty": "medium",
+    "sentence": "During the restructuring, laid-off employees received six weeks of {{blank}} pay to cushion their transition between jobs.",
+    "blank": {
+      "word": "severance",
+      "prefix": "seve"
+    },
+    "explanation": "Severance is financial compensation provided by an employer to workers whose positions are unexpectedly eliminated."
+  },
+  {
+    "id": "fitb-511",
+    "difficulty": "medium",
+    "sentence": "Newly hired associates remain on a ninety-day {{blank}} period before qualifying for full health and vacation benefits.",
+    "blank": {
+      "word": "probation",
+      "prefix": "prob"
+    },
+    "explanation": "Probation is an initial trial period during which an employer evaluates a new hire's performance."
+  },
+  {
+    "id": "fitb-512",
+    "difficulty": "medium",
+    "sentence": "Elena handed in her formal letter of {{blank}} two weeks early to ensure a smooth handover of projects.",
+    "blank": {
+      "word": "resignation",
+      "prefix": "resig"
+    },
+    "explanation": "A resignation is an employee's official written or verbal announcement that they are leaving a job."
+  },
+  {
+    "id": "fitb-513",
+    "difficulty": "medium",
+    "sentence": "The firm covered moving expenses and temporary housing in a generous {{blank}} package for the transferred manager.",
+    "blank": {
+      "word": "relocation",
+      "prefix": "relo"
+    },
+    "explanation": "Relocation is the act of moving an employee to work in a different city or office."
+  },
+  {
+    "id": "fitb-514",
+    "difficulty": "medium",
+    "sentence": "During the annual performance {{blank}}, supervisors discuss strengths, address skill gaps, and set measurable goals for next year.",
+    "blank": {
+      "word": "appraisal",
+      "prefix": "appr"
+    },
+    "explanation": "An appraisal is a structured review evaluating how effectively an employee performed assigned duties."
+  },
+  {
+    "id": "fitb-515",
+    "difficulty": "medium",
+    "sentence": "The warehouse worker filed a formal {{blank}} with human resources after repeatedly missing breaks on night shifts.",
+    "blank": {
+      "word": "grievance",
+      "prefix": "grie"
+    },
+    "explanation": "A grievance is an official workplace complaint raised over unfair treatment or violated labor policies."
+  },
+  {
+    "id": "fitb-516",
+    "difficulty": "medium",
+    "sentence": "Offering flexible hybrid schedules significantly lowered staff {{blank}} across our customer support centers during the past year.",
+    "blank": {
+      "word": "turnover",
+      "prefix": "turn"
+    },
+    "explanation": "Turnover measures the rate at which employees leave an organization and must be replaced."
+  },
+  {
+    "id": "fitb-517",
+    "difficulty": "medium",
+    "sentence": "Following the assistant director's sudden departure, human resources immediately posted the open {{blank}} on several career boards.",
+    "blank": {
+      "word": "vacancy",
+      "prefix": "vac"
+    },
+    "explanation": "A vacancy is an unfilled job position within a company that is open for hiring."
+  },
+  {
+    "id": "fitb-518",
+    "difficulty": "medium",
+    "sentence": "Subscription renewals boosted quarterly {{blank}} by fourteen percent even though hardware sales slowed across European retail stores.",
+    "blank": {
+      "word": "revenue",
+      "prefix": "rev"
+    },
+    "explanation": "Revenue is the total income a business generates from selling goods or services before expenses."
+  },
+  {
+    "id": "fitb-519",
+    "difficulty": "medium",
+    "sentence": "Our freelance designer emailed an itemized {{blank}} listing her hourly rates and the total amount due next month.",
+    "blank": {
+      "word": "invoice",
+      "prefix": "inv"
+    },
+    "explanation": "An invoice is a formal commercial bill requesting payment for delivered goods or completed work."
+  },
+  {
+    "id": "fitb-520",
+    "difficulty": "medium",
+    "sentence": "Both companies carefully checked every legal clause before signing the binding two-year service {{blank}} yesterday afternoon.",
+    "blank": {
+      "word": "contract",
+      "prefix": "cont"
+    },
+    "explanation": "A contract is a legally enforceable written agreement outlining duties and payment between parties."
+  },
+  {
+    "id": "fitb-521",
+    "difficulty": "medium",
+    "sentence": "The consulting team submitted a detailed project {{blank}} estimating total costs, staffing needs, and expected delivery milestones.",
+    "blank": {
+      "word": "proposal",
+      "prefix": "prop"
+    },
+    "explanation": "A proposal is a formal written plan pitched to win client approval or funding."
+  },
+  {
+    "id": "fitb-522",
+    "difficulty": "medium",
+    "sentence": "Regulators approved the strategic {{blank}} between two regional airlines, creating a single carrier with broader domestic routes.",
+    "blank": {
+      "word": "merger",
+      "prefix": "mer"
+    },
+    "explanation": "A merger combines two separate companies into one unified business entity under shared ownership."
+  },
+  {
+    "id": "fitb-523",
+    "difficulty": "medium",
+    "sentence": "The entrepreneur purchased a popular coffee {{blank}} to operate a licensed cafe using the chain's established recipes.",
+    "blank": {
+      "word": "franchise",
+      "prefix": "fran"
+    },
+    "explanation": "A franchise grants an owner permission to run a business under a parent company's brand."
+  },
+  {
+    "id": "fitb-524",
+    "difficulty": "medium",
+    "sentence": "The clothing brand registered its distinctive mountain logo as a protected {{blank}} to block unauthorized imitation goods.",
+    "blank": {
+      "word": "trademark",
+      "prefix": "trad"
+    },
+    "explanation": "A trademark is a legally registered symbol, word, or logo identifying a company's products."
+  },
+  {
+    "id": "fitb-525",
+    "difficulty": "medium",
+    "sentence": "Every commercial espresso machine includes a two-year {{blank}} covering free factory repairs or replacement of faulty parts.",
+    "blank": {
+      "word": "warranty",
+      "prefix": "warr"
+    },
+    "explanation": "A warranty is a written guarantee promising to repair or replace defective merchandise within a period."
+  },
+  {
+    "id": "fitb-526",
+    "difficulty": "medium",
+    "sentence": "Rising grocery prices quickly changed {{blank}} spending habits as households switched toward cheaper store-brand packaged foods.",
+    "blank": {
+      "word": "consumer",
+      "prefix": "cons"
+    },
+    "explanation": "A consumer is an individual who buys and uses products or services for personal needs."
+  },
+  {
+    "id": "fitb-527",
+    "difficulty": "medium",
+    "sentence": "When our primary fabric {{blank}} delayed cotton shipments, the factory urgently contacted alternative textile mills overseas.",
+    "blank": {
+      "word": "supplier",
+      "prefix": "supp"
+    },
+    "explanation": "A supplier is a business that provides raw materials or goods needed by another company."
+  },
+  {
+    "id": "fitb-528",
+    "difficulty": "medium",
+    "sentence": "By offering personalized styling advice, the downtown boutique gradually built an affluent {{blank}} that returns every season.",
+    "blank": {
+      "word": "clientele",
+      "prefix": "clie"
+    },
+    "explanation": "Clientele refers to the regular group of customers who consistently patronize a specific business."
+  },
+  {
+    "id": "fitb-529",
+    "difficulty": "medium",
+    "sentence": "Strong export demand funded the manufacturer's rapid {{blank}} into three new regional distribution hubs across Southeast Asia.",
+    "blank": {
+      "word": "expansion",
+      "prefix": "expa"
+    },
+    "explanation": "Expansion is the process of growing a business into larger facilities, teams, or geographic markets."
+  },
+  {
+    "id": "fitb-530",
+    "difficulty": "medium",
+    "sentence": "Because annual profits beat expectations, the board declared a generous cash {{blank}} for every eligible common stockholder.",
+    "blank": {
+      "word": "dividend",
+      "prefix": "divi"
+    },
+    "explanation": "A dividend is a portion of corporate earnings distributed periodically to the company's owners."
+  },
+  {
+    "id": "fitb-531",
+    "difficulty": "medium",
+    "sentence": "Before approving the home {{blank}}, the lending bank carefully verified the borrower's steady income and existing debts.",
+    "blank": {
+      "word": "mortgage",
+      "prefix": "mort"
+    },
+    "explanation": "A mortgage is a long-term secured loan specifically used to finance purchasing real estate property."
+  },
+  {
+    "id": "fitb-532",
+    "difficulty": "medium",
+    "sentence": "Municipal leaders raised commercial parking fees to close the widening budget {{blank}} caused by falling transit ridership.",
+    "blank": {
+      "word": "deficit",
+      "prefix": "def"
+    },
+    "explanation": "A deficit occurs when total spending exceeds incoming money over a given financial period."
+  },
+  {
+    "id": "fitb-533",
+    "difficulty": "medium",
+    "sentence": "Unusually mild winter weather lowered heating costs, leaving the city utility with an unexpected cash {{blank}}.",
+    "blank": {
+      "word": "surplus",
+      "prefix": "sur"
+    },
+    "explanation": "A surplus is the positive amount remaining after income exceeds all expenses or demand."
+  },
+  {
+    "id": "fitb-534",
+    "difficulty": "medium",
+    "sentence": "Accountants listed the unpaid commercial loan as a long-term {{blank}} on the company's audited year-end balance sheet.",
+    "blank": {
+      "word": "liability",
+      "prefix": "liab"
+    },
+    "explanation": "A liability is a legal debt or financial obligation that a business owes to outsiders."
+  },
+  {
+    "id": "fitb-535",
+    "difficulty": "medium",
+    "sentence": "Switching from leased downtown offices to remote work sharply reduced monthly {{blank}} such as utilities and security.",
+    "blank": {
+      "word": "overhead",
+      "prefix": "over"
+    },
+    "explanation": "Overhead includes ongoing fixed operating expenses required to run a business beyond direct production costs."
+  },
+  {
+    "id": "fitb-536",
+    "difficulty": "medium",
+    "sentence": "Central banks often raise borrowing rates when persistent {{blank}} steadily erodes households' everyday purchasing power across stores.",
+    "blank": {
+      "word": "inflation",
+      "prefix": "infl"
+    },
+    "explanation": "Inflation is the sustained general increase in prices that reduces what each currency unit buys."
+  },
+  {
+    "id": "fitb-537",
+    "difficulty": "medium",
+    "sentence": "Hiring slowed sharply across manufacturing and retail sectors as the regional economy entered a prolonged {{blank}}.",
+    "blank": {
+      "word": "recession",
+      "prefix": "rece"
+    },
+    "explanation": "A recession is a broad economic downturn marked by shrinking output and rising unemployment."
+  },
+  {
+    "id": "fitb-538",
+    "difficulty": "medium",
+    "sentence": "The government imposed a fifteen percent import {{blank}} on foreign steel to shield domestic mills from underpricing.",
+    "blank": {
+      "word": "tariff",
+      "prefix": "tar"
+    },
+    "explanation": "A tariff is an official customs tax charged on goods brought in from other countries."
+  },
+  {
+    "id": "fitb-539",
+    "difficulty": "medium",
+    "sentence": "Buyers who mail in proof of purchase receive a fifty-dollar cash {{blank}} directly from the appliance manufacturer.",
+    "blank": {
+      "word": "rebate",
+      "prefix": "reb"
+    },
+    "explanation": "A rebate is a partial refund returned to a buyer after completing the full purchase."
+  },
+  {
+    "id": "fitb-540",
+    "difficulty": "medium",
+    "sentence": "Instead of paying upfront, clients may settle the equipment invoice through an interest-free monthly {{blank}} plan.",
+    "blank": {
+      "word": "installment",
+      "prefix": "insta"
+    },
+    "explanation": "An installment is one scheduled partial payment made toward settling a larger total balance."
+  },
+  {
+    "id": "fitb-541",
+    "difficulty": "medium",
+    "sentence": "Tenants must wire a refundable security {{blank}} equivalent to one month's rent before collecting the office keys.",
+    "blank": {
+      "word": "deposit",
+      "prefix": "dep"
+    },
+    "explanation": "A deposit is money paid upfront as security against future damage or unpaid balances."
+  },
+  {
+    "id": "fitb-542",
+    "difficulty": "medium",
+    "sentence": "The branch manager flagged an unusually large cash {{blank}} from the corporate checking account just before closing.",
+    "blank": {
+      "word": "withdrawal",
+      "prefix": "with"
+    },
+    "explanation": "A withdrawal is the act of taking funds out of a bank or investment account."
+  },
+  {
+    "id": "fitb-543",
+    "difficulty": "medium",
+    "sentence": "Financial advisors recommend balancing an investment {{blank}} across domestic bonds, index funds, and international equities.",
+    "blank": {
+      "word": "portfolio",
+      "prefix": "port"
+    },
+    "explanation": "A portfolio is the complete collection of financial assets held by an investor or institution."
+  },
+  {
+    "id": "fitb-544",
+    "difficulty": "medium",
+    "sentence": "Project leaders invited every key {{blank}}, including local merchants and transit unions, to review the redevelopment blueprint.",
+    "blank": {
+      "word": "stakeholder",
+      "prefix": "stake"
+    },
+    "explanation": "A stakeholder is any person or group affected by or invested in an organization's decisions."
+  },
+  {
+    "id": "fitb-545",
+    "difficulty": "medium",
+    "sentence": "When the retail chain missed debt payments, its largest {{blank}} demanded immediate access to updated sales records.",
+    "blank": {
+      "word": "creditor",
+      "prefix": "cred"
+    },
+    "explanation": "A creditor is a lender or supplier to whom a person or business owes money."
+  },
+  {
+    "id": "fitb-546",
+    "difficulty": "medium",
+    "sentence": "Store clerks scan barcodes overnight to reconcile physical {{blank}} counts with the automated point-of-sale ordering database.",
+    "blank": {
+      "word": "inventory",
+      "prefix": "inve"
+    },
+    "explanation": "Inventory is the complete stock of finished merchandise or materials held by a business."
+  },
+  {
+    "id": "fitb-547",
+    "difficulty": "medium",
+    "sentence": "Forklift drivers stacked arriving pallets inside our climate-controlled {{blank}} near the harbor before regional dispatch began.",
+    "blank": {
+      "word": "warehouse",
+      "prefix": "ware"
+    },
+    "explanation": "A warehouse is a large commercial building designed for storing bulk goods prior to distribution."
+  },
+  {
+    "id": "fitb-548",
+    "difficulty": "medium",
+    "sentence": "Heavy fog at the coastal port delayed the overseas {{blank}} of automotive sensors by nearly forty-eight hours.",
+    "blank": {
+      "word": "shipment",
+      "prefix": "ship"
+    },
+    "explanation": "A shipment is a batch of cargo dispatched together from one location to another."
+  },
+  {
+    "id": "fitb-549",
+    "difficulty": "medium",
+    "sentence": "Rail transport handles heavy bulk {{blank}} such as lumber and grain more cheaply than long-distance highway trucking.",
+    "blank": {
+      "word": "freight",
+      "prefix": "fre"
+    },
+    "explanation": "Freight refers to commercial cargo moved in bulk by ship, train, aircraft, or truck."
+  },
+  {
+    "id": "fitb-550",
+    "difficulty": "medium",
+    "sentence": "Law offices rely on a bonded bicycle {{blank}} to deliver signed legal deeds across town within two hours.",
+    "blank": {
+      "word": "courier",
+      "prefix": "cou"
+    },
+    "explanation": "A courier is a specialized messenger service that transports urgent parcels or documents directly."
+  },
+  {
+    "id": "fitb-551",
+    "difficulty": "medium",
+    "sentence": "Coordinating customs paperwork, container vessels, and cold storage requires strong global {{blank}} expertise from the operations team.",
+    "blank": {
+      "word": "logistics",
+      "prefix": "logi"
+    },
+    "explanation": "Logistics involves planning and controlling the efficient movement and storage of goods across supply chains."
+  },
+  {
+    "id": "fitb-552",
+    "difficulty": "medium",
+    "sentence": "Hiring temporary weekend packers helped the fulfillment center clear a massive holiday {{blank}} of unshipped online orders.",
+    "blank": {
+      "word": "backlog",
+      "prefix": "bac"
+    },
+    "explanation": "A backlog is an accumulated pile of unfinished tasks or pending orders awaiting processing."
+  },
+  {
+    "id": "fitb-553",
+    "difficulty": "medium",
+    "sentence": "A prolonged microchip {{blank}} forced appliance makers to temporarily halt assembly lines across two Midwestern factories.",
+    "blank": {
+      "word": "shortage",
+      "prefix": "shor"
+    },
+    "explanation": "A shortage happens when available supplies of an essential item fall below current demand."
+  },
+  {
+    "id": "fitb-554",
+    "difficulty": "medium",
+    "sentence": "Completing the pilot testing phase marked a critical {{blank}} on our six-month commercial product launch calendar.",
+    "blank": {
+      "word": "milestone",
+      "prefix": "mile"
+    },
+    "explanation": "A milestone is a major checkpoint marking significant progress toward completing a broader project."
+  },
+  {
+    "id": "fitb-555",
+    "difficulty": "medium",
+    "sentence": "Automating invoice approvals removed duplicate email steps and simplified the entire accounting {{blank}} for regional branches.",
+    "blank": {
+      "word": "workflow",
+      "prefix": "work"
+    },
+    "explanation": "A workflow is the ordered sequence of steps through which a piece of work passes."
+  },
+  {
+    "id": "fitb-556",
+    "difficulty": "medium",
+    "sentence": "Our internal legal officer verifies strict {{blank}} with banking regulations before any new lending product goes live.",
+    "blank": {
+      "word": "compliance",
+      "prefix": "comp"
+    },
+    "explanation": "Compliance means operating strictly in accordance with established laws, industry rules, and internal policies."
+  },
+  {
+    "id": "fitb-557",
+    "difficulty": "medium",
+    "sentence": "An independent {{blank}} examined our quarterly ledgers and confirmed that every expense matched supporting bank statements.",
+    "blank": {
+      "word": "auditor",
+      "prefix": "aud"
+    },
+    "explanation": "An auditor is a qualified professional who formally inspects financial accounts for accuracy and honesty."
+  },
+  {
+    "id": "fitb-558",
+    "difficulty": "medium",
+    "sentence": "Late delivery of the structural steel triggered a strict financial {{blank}} under the commercial construction agreement.",
+    "blank": {
+      "word": "penalty",
+      "prefix": "pen"
+    },
+    "explanation": "A penalty is a fine or contractual fee imposed for breaking agreed rules or deadlines."
+  },
+  {
+    "id": "fitb-559",
+    "difficulty": "medium",
+    "sentence": "Procurement compares quotes from three approved office-supply {{blank}} each quarter to keep paper and toner costs low.",
+    "blank": {
+      "word": "vendor",
+      "prefix": "ven"
+    },
+    "explanation": "A vendor is an external company or individual that sells specific goods or services commercially."
+  },
+  {
+    "id": "fitb-560",
+    "difficulty": "medium",
+    "sentence": "Antitrust investigators examined whether the dominant telecom firm held an unfair {{blank}} over regional broadband networks.",
+    "blank": {
+      "word": "monopoly",
+      "prefix": "mono"
+    },
+    "explanation": "A monopoly exists when a single company controls nearly all supply inside a given market."
+  },
+  {
+    "id": "fitb-561",
+    "difficulty": "medium",
+    "sentence": "Effective managers learn to {{blank}} routine scheduling tasks to capable assistants instead of micromanaging every detail.",
+    "blank": {
+      "word": "delegate",
+      "prefix": "dele"
+    },
+    "explanation": "To delegate means to assign specific duties or authority to trusted members of your team."
+  },
+  {
+    "id": "fitb-562",
+    "difficulty": "medium",
+    "sentence": "Floor leads directly {{blank}} twelve packaging technicians to guarantee safety protocols are followed throughout every shift.",
+    "blank": {
+      "word": "supervise",
+      "prefix": "supe"
+    },
+    "explanation": "To supervise means to watch over workers and guide their daily execution of assigned tasks."
+  },
+  {
+    "id": "fitb-563",
+    "difficulty": "medium",
+    "sentence": "Event planners must carefully {{blank}} catering arrivals, stage lighting, and speaker schedules before guests enter the hall.",
+    "blank": {
+      "word": "coordinate",
+      "prefix": "coor"
+    },
+    "explanation": "To coordinate means to organize separate people or activities so everything works smoothly together."
+  },
+  {
+    "id": "fitb-564",
+    "difficulty": "medium",
+    "sentence": "Designers, engineers, and sales representatives {{blank}} closely during weekly workshops to refine packaging for international shoppers.",
+    "blank": {
+      "word": "collaborate",
+      "prefix": "colla"
+    },
+    "explanation": "To collaborate means to work jointly with others toward achieving a shared business objective."
+  },
+  {
+    "id": "fitb-565",
+    "difficulty": "medium",
+    "sentence": "Before renewing the lease, executives will {{blank}} commuter convenience, monthly rent, and parking availability across both buildings.",
+    "blank": {
+      "word": "evaluate",
+      "prefix": "eval"
+    },
+    "explanation": "To evaluate means to carefully assess strengths, risks, and value before making a final decision."
+  },
+  {
+    "id": "fitb-566",
+    "difficulty": "medium",
+    "sentence": "After repeated safety violations went uncorrected, management decided to {{blank}} the maintenance firm's service agreement immediately.",
+    "blank": {
+      "word": "terminate",
+      "prefix": "term"
+    },
+    "explanation": "To terminate means to formally end a contract, business relationship, or employee's job."
+  },
+  {
+    "id": "fitb-567",
+    "difficulty": "medium",
+    "sentence": "Employers automatically {{blank}} payroll taxes and health insurance premiums from each worker's gross biweekly paycheck.",
+    "blank": {
+      "word": "deduct",
+      "prefix": "ded"
+    },
+    "explanation": "To deduct means to subtract a specific sum from a total payment or financial balance."
+  },
+  {
+    "id": "fitb-568",
+    "difficulty": "medium",
+    "sentence": "Union leaders met with factory directors all weekend to {{blank}} fairer shift differentials and stronger safety protections.",
+    "blank": {
+      "word": "negotiate",
+      "prefix": "nego"
+    },
+    "explanation": "To negotiate means to discuss terms formally until both sides reach a mutually acceptable agreement."
+  },
+  {
+    "id": "fitb-569",
+    "difficulty": "medium",
+    "sentence": "The pharmaceutical group plans to {{blank}} a smaller biotech lab to gain ownership of its promising patents.",
+    "blank": {
+      "word": "acquire",
+      "prefix": "acq"
+    },
+    "explanation": "To acquire means to purchase another company, property, or valuable commercial asset outright."
+  },
+  {
+    "id": "fitb-570",
+    "difficulty": "medium",
+    "sentence": "Three regional banks agreed to {{blank}} the annual entrepreneurship summit in exchange for prominent booth space.",
+    "blank": {
+      "word": "sponsor",
+      "prefix": "spo"
+    },
+    "explanation": "To sponsor means to provide financial backing for an event in return for brand visibility."
+  },
+  {
+    "id": "fitb-571",
+    "difficulty": "medium",
+    "sentence": "Well-known athletes are frequently paid to {{blank}} running shoes and sports drinks in global television campaigns.",
+    "blank": {
+      "word": "endorse",
+      "prefix": "end"
+    },
+    "explanation": "To endorse means to publicly express approval and support for a product, service, or brand."
+  },
+  {
+    "id": "fitb-572",
+    "difficulty": "medium",
+    "sentence": "Finance directors will {{blank}} sixty percent of the capital fund to upgrading aging refrigeration units this autumn.",
+    "blank": {
+      "word": "allocate",
+      "prefix": "allo"
+    },
+    "explanation": "To allocate means to divide and assign available money or resources to specific approved purposes."
+  },
+  {
+    "id": "fitb-573",
+    "difficulty": "medium",
+    "sentence": "Please save every taxi and hotel receipt so accounting can promptly {{blank}} your approved business travel expenses.",
+    "blank": {
+      "word": "reimburse",
+      "prefix": "reim"
+    },
+    "explanation": "To reimburse means to repay an employee for legitimate out-of-pocket costs incurred on company business."
+  },
+  {
+    "id": "fitb-574",
+    "difficulty": "medium",
+    "sentence": "To cut transport expenses, the carrier plans to {{blank}} three smaller regional depots into one central hub.",
+    "blank": {
+      "word": "consolidate",
+      "prefix": "conso"
+    },
+    "explanation": "To consolidate means to combine separate units, accounts, or shipments into a single stronger structure."
+  },
+  {
+    "id": "fitb-575",
+    "difficulty": "medium",
+    "sentence": "Replacing paper timesheets with mobile check-ins helped human resources {{blank}} weekly payroll processing across twelve locations.",
+    "blank": {
+      "word": "streamline",
+      "prefix": "stre"
+    },
+    "explanation": "To streamline means to simplify a business process so it operates faster with less waste."
+  },
+  {
+    "id": "fitb-576",
+    "difficulty": "medium",
+    "sentence": "Many midsized retailers choose to {{blank}} overnight packaging and returns handling to specialized third-party fulfillment firms.",
+    "blank": {
+      "word": "outsource",
+      "prefix": "outs"
+    },
+    "explanation": "To outsource means to hire an outside company to handle tasks previously performed internally."
+  },
+  {
+    "id": "fitb-577",
+    "difficulty": "medium",
+    "sentence": "Only the chief financial officer can {{blank}} wire transfers exceeding fifty thousand dollars from the operating account.",
+    "blank": {
+      "word": "authorize",
+      "prefix": "auth"
+    },
+    "explanation": "To authorize means to grant official permission or approval for an action or expenditure."
+  },
+  {
+    "id": "fitb-578",
+    "difficulty": "medium",
+    "sentence": "Branch offices will {{blank}} the updated password policy next Monday after staff finish the brief training session.",
+    "blank": {
+      "word": "implement",
+      "prefix": "impl"
+    },
+    "explanation": "To implement means to put a planned policy, system, or business strategy into active operation."
+  },
+  {
+    "id": "fitb-579",
+    "difficulty": "medium",
+    "sentence": "A veteran director was appointed to {{blank}} the construction of our new automated distribution facility in Ohio.",
+    "blank": {
+      "word": "oversee",
+      "prefix": "ove"
+    },
+    "explanation": "To oversee means to hold broad supervisory responsibility for ensuring a project runs properly."
+  },
+  {
+    "id": "fitb-580",
+    "difficulty": "medium",
+    "sentence": "Because key board members were stranded by snow, the chairperson decided to {{blank}} the quarterly vote until Friday.",
+    "blank": {
+      "word": "postpone",
+      "prefix": "post"
+    },
+    "explanation": "To postpone means to reschedule a planned meeting, deadline, or event for a later time."
+  },
+  {
+    "id": "fitb-581",
+    "difficulty": "medium",
+    "sentence": "Regional wholesalers {{blank}} bottled beverages to supermarkets, corner grocers, and neighborhood restaurants across five neighboring states.",
+    "blank": {
+      "word": "distribute",
+      "prefix": "dist"
+    },
+    "explanation": "To distribute means to deliver commercial goods systematically from producers to retail sellers or buyers."
+  },
+  {
+    "id": "fitb-582",
+    "difficulty": "medium",
+    "sentence": "Control room operators promptly {{blank}} emergency repair vans whenever a storm knocks out power to commercial customers.",
+    "blank": {
+      "word": "dispatch",
+      "prefix": "disp"
+    },
+    "explanation": "To dispatch means to send personnel, vehicles, or cargo promptly toward an assigned destination."
+  },
+  {
+    "id": "fitb-583",
+    "difficulty": "medium",
+    "sentence": "Hospital administrators work year-round to {{blank}} sterile surgical gloves at fair wholesale rates from dependable manufacturers.",
+    "blank": {
+      "word": "procure",
+      "prefix": "pro"
+    },
+    "explanation": "To procure means to obtain needed equipment, materials, or services through formal purchasing channels."
+  },
+  {
+    "id": "fitb-584",
+    "difficulty": "medium",
+    "sentence": "Buyers prefer working with a {{blank}} carrier whose refrigerated trucks consistently arrive intact and right on schedule.",
+    "blank": {
+      "word": "reliable",
+      "prefix": "reli"
+    },
+    "explanation": "Reliable describes a worker, service, or supplier that consistently performs accurately as promised."
+  },
+  {
+    "id": "fitb-585",
+    "difficulty": "medium",
+    "sentence": "Allowing {{blank}} start times between seven and ten helped working parents commute smoothly without hurting team output.",
+    "blank": {
+      "word": "flexible",
+      "prefix": "flex"
+    },
+    "explanation": "Flexible describes schedules or policies able to adapt easily to changing needs or circumstances."
+  },
+  {
+    "id": "fitb-586",
+    "difficulty": "medium",
+    "sentence": "Clients appreciate our {{blank}} project manager because she arrives five minutes early to every single progress meeting.",
+    "blank": {
+      "word": "punctual",
+      "prefix": "punc"
+    },
+    "explanation": "Punctual describes someone who reliably arrives on time for shifts, appointments, or deadlines."
+  },
+  {
+    "id": "fitb-587",
+    "difficulty": "medium",
+    "sentence": "Only licensed electricians who are formally {{blank}} to inspect high-voltage panels may bid on the factory upgrade.",
+    "blank": {
+      "word": "qualified",
+      "prefix": "qual"
+    },
+    "explanation": "Qualified describes someone possessing the required training, credentials, and experience for a specific role."
+  },
+  {
+    "id": "fitb-588",
+    "difficulty": "medium",
+    "sentence": "After completing her seasonal assignment, Priya accepted a {{blank}} full-time position with dental coverage and paid leave.",
+    "blank": {
+      "word": "permanent",
+      "prefix": "perm"
+    },
+    "explanation": "Permanent describes an ongoing employment arrangement with no fixed end date on the contract."
+  },
+  {
+    "id": "fitb-589",
+    "difficulty": "medium",
+    "sentence": "The retail chain hired forty {{blank}} cashiers solely for December to manage peak holiday gift returns.",
+    "blank": {
+      "word": "temporary",
+      "prefix": "temp"
+    },
+    "explanation": "Temporary describes short-term jobs or arrangements intended to last only for a limited period."
+  },
+  {
+    "id": "fitb-590",
+    "difficulty": "medium",
+    "sentence": "Full-time staff employed for over twelve months are {{blank}} to apply for annual tuition assistance grants.",
+    "blank": {
+      "word": "eligible",
+      "prefix": "elig"
+    },
+    "explanation": "Eligible describes someone who satisfies all official criteria required to receive a benefit or role."
+  },
+  {
+    "id": "fitb-591",
+    "difficulty": "medium",
+    "sentence": "Canceling unnecessary status calls gave designers longer quiet blocks and made each sprint remarkably more {{blank}}.",
+    "blank": {
+      "word": "productive",
+      "prefix": "prod"
+    },
+    "explanation": "Productive describes work practices or teams that accomplish high-value output within limited time."
+  },
+  {
+    "id": "fitb-592",
+    "difficulty": "medium",
+    "sentence": "Cutting packaging waste turned the struggling mail-order bakery into a steadily {{blank}} business within two fiscal quarters.",
+    "blank": {
+      "word": "profitable",
+      "prefix": "prof"
+    },
+    "explanation": "Profitable describes a company or venture that consistently earns more money than it spends."
+  },
+  {
+    "id": "fitb-593",
+    "difficulty": "medium",
+    "sentence": "Securing exclusive airport kiosk rights proved extraordinarily {{blank}}, generating double the margins of downtown retail shops.",
+    "blank": {
+      "word": "lucrative",
+      "prefix": "lucr"
+    },
+    "explanation": "Lucrative describes a contract, business line, or career opportunity that produces unusually large earnings."
+  },
+  {
+    "id": "fitb-594",
+    "difficulty": "medium",
+    "sentence": "Engineers warned that building a second loading dock before winter was financially {{blank}} yet technically impossible on time.",
+    "blank": {
+      "word": "feasible",
+      "prefix": "feas"
+    },
+    "explanation": "Feasible describes a proposed plan that can realistically be accomplished with available time and resources."
+  },
+  {
+    "id": "fitb-595",
+    "difficulty": "medium",
+    "sentence": "Opening a coastal depot was a {{blank}} choice that cut export transit times by three full days.",
+    "blank": {
+      "word": "strategic",
+      "prefix": "stra"
+    },
+    "explanation": "Strategic describes deliberate long-term decisions designed to strengthen a business's competitive advantage."
+  },
+  {
+    "id": "fitb-596",
+    "difficulty": "medium",
+    "sentence": "Mounting store leases and falling foot traffic eventually forced the historic department store to declare itself {{blank}}.",
+    "blank": {
+      "word": "bankrupt",
+      "prefix": "bank"
+    },
+    "explanation": "Bankrupt describes a person or business legally declared unable to repay its outstanding debts."
+  },
+  {
+    "id": "fitb-597",
+    "difficulty": "medium",
+    "sentence": "Automated reminders alert account representatives whenever a wholesale client's unpaid balance becomes more than thirty days {{blank}}.",
+    "blank": {
+      "word": "overdue",
+      "prefix": "ove"
+    },
+    "explanation": "Overdue describes an invoice, shipment, or payment that has passed its agreed due date."
+  },
+  {
+    "id": "fitb-598",
+    "difficulty": "medium",
+    "sentence": "Quality inspectors halted the pallet after discovering cracked hinges on twenty percent of the {{blank}} office chairs.",
+    "blank": {
+      "word": "defective",
+      "prefix": "defe"
+    },
+    "explanation": "Defective describes manufactured merchandise that contains flaws preventing it from functioning safely or properly."
+  },
+  {
+    "id": "fitb-599",
+    "difficulty": "medium",
+    "sentence": "Attendance at Friday's cybersecurity briefing is {{blank}} for every employee who handles customer payment details remotely.",
+    "blank": {
+      "word": "mandatory",
+      "prefix": "mand"
+    },
+    "explanation": "Mandatory describes a rule, training session, or procedure that everyone concerned is required to follow."
+  },
+  {
+    "id": "fitb-600",
+    "difficulty": "medium",
+    "sentence": "Cold-chain couriers prioritize {{blank}} cargo such as fresh seafood, berries, and dairy because delays quickly cause spoilage.",
+    "blank": {
+      "word": "perishable",
+      "prefix": "peri"
+    },
+    "explanation": "Perishable describes goods that spoil or expire rapidly without strict temperature control and fast transit."
+  },
+  {
+    "id": "fitb-601",
+    "difficulty": "medium",
+    "sentence": "The app stores millions of user profiles in a secure cloud {{blank}} for instant retrieval.",
+    "blank": {
+      "word": "database",
+      "prefix": "data"
+    },
+    "explanation": "A database is an organized digital collection of records stored electronically for fast searching and retrieval."
+  },
+  {
+    "id": "fitb-602",
+    "difficulty": "medium",
+    "sentence": "Engineers pushed a critical {{blank}} patch directly to the smart thermostat's embedded memory chip overnight.",
+    "blank": {
+      "word": "firmware",
+      "prefix": "firm"
+    },
+    "explanation": "Firmware is permanent low-level software embedded inside hardware components to control their basic functions."
+  },
+  {
+    "id": "fitb-603",
+    "difficulty": "medium",
+    "sentence": "Designers simplified the mobile app's visual {{blank}} so beginners can locate essential buttons without confusion.",
+    "blank": {
+      "word": "interface",
+      "prefix": "inter"
+    },
+    "explanation": "An interface is the visible layout and controls through which users interact with software."
+  },
+  {
+    "id": "fitb-604",
+    "difficulty": "medium",
+    "sentence": "Even the fastest software runs poorly when installed on aging {{blank}} with limited memory capacity.",
+    "blank": {
+      "word": "hardware",
+      "prefix": "hard"
+    },
+    "explanation": "Hardware refers to the physical electronic components of a computer, such as chips and drives."
+  },
+  {
+    "id": "fitb-605",
+    "difficulty": "medium",
+    "sentence": "Before full production began, the team built a clickable {{blank}} to test user navigation flows.",
+    "blank": {
+      "word": "prototype",
+      "prefix": "proto"
+    },
+    "explanation": "A prototype is an early working model built to evaluate a design before final development."
+  },
+  {
+    "id": "fitb-606",
+    "difficulty": "medium",
+    "sentence": "Rather than coding every feature from scratch, programmers adopted a popular open-source web {{blank}} instead.",
+    "blank": {
+      "word": "framework",
+      "prefix": "frame"
+    },
+    "explanation": "A framework provides reusable code structures and tools that speed up building complex software applications."
+  },
+  {
+    "id": "fitb-607",
+    "difficulty": "medium",
+    "sentence": "Before launching the update, engineers reviewed every {{blank}} request submitted by beta testers online.",
+    "blank": {
+      "word": "feature",
+      "prefix": "fea"
+    },
+    "explanation": "A feature is a specific function or capability offered by a software product."
+  },
+  {
+    "id": "fitb-608",
+    "difficulty": "medium",
+    "sentence": "After the program crashed unexpectedly, the developer ran a {{blank}} to trace each failing instruction.",
+    "blank": {
+      "word": "debugger",
+      "prefix": "debu"
+    },
+    "explanation": "A debugger is a software tool that helps programmers locate and fix errors in source code."
+  },
+  {
+    "id": "fitb-609",
+    "difficulty": "medium",
+    "sentence": "Before executing the application, the {{blank}} translates human-readable source instructions into efficient binary machine code.",
+    "blank": {
+      "word": "compiler",
+      "prefix": "comp"
+    },
+    "explanation": "A compiler converts code written in a programming language into executable instructions a computer understands."
+  },
+  {
+    "id": "fitb-610",
+    "difficulty": "medium",
+    "sentence": "Experienced system administrators often prefer typing text commands directly into a {{blank}} window rather than clicking.",
+    "blank": {
+      "word": "terminal",
+      "prefix": "term"
+    },
+    "explanation": "A terminal is a text-based console interface used to run commands and manage computer systems."
+  },
+  {
+    "id": "fitb-611",
+    "difficulty": "medium",
+    "sentence": "Site managers monitor live visitor counts and server uptime from a single centralized {{blank}} screen.",
+    "blank": {
+      "word": "dashboard",
+      "prefix": "dash"
+    },
+    "explanation": "A dashboard displays key performance metrics and real-time system status together in one visual view."
+  },
+  {
+    "id": "fitb-612",
+    "difficulty": "medium",
+    "sentence": "She organized the survey responses into rows and columns inside a cloud {{blank}} with automatic formulas.",
+    "blank": {
+      "word": "spreadsheet",
+      "prefix": "spread"
+    },
+    "explanation": "A spreadsheet is a grid-based software document used to store, sort, and calculate tabular data."
+  },
+  {
+    "id": "fitb-613",
+    "difficulty": "medium",
+    "sentence": "Starting from a reusable layout {{blank}} ensured every monthly report shared identical fonts and spacing.",
+    "blank": {
+      "word": "template",
+      "prefix": "temp"
+    },
+    "explanation": "A template is a preformatted file that serves as a consistent starting point for new documents."
+  },
+  {
+    "id": "fitb-614",
+    "difficulty": "medium",
+    "sentence": "IT specialists will carefully {{blank}} the privacy permissions on each laptop before distributing them to staff.",
+    "blank": {
+      "word": "configure",
+      "prefix": "conf"
+    },
+    "explanation": "To configure means to adjust software or system settings so a device operates as desired."
+  },
+  {
+    "id": "fitb-615",
+    "difficulty": "medium",
+    "sentence": "During the weekend maintenance window, engineers will {{blank}} legacy customer files onto modern cloud servers.",
+    "blank": {
+      "word": "migrate",
+      "prefix": "mig"
+    },
+    "explanation": "To migrate means to move data or applications safely from one computing system to another."
+  },
+  {
+    "id": "fitb-616",
+    "difficulty": "medium",
+    "sentence": "Once automated tests pass, the release team can {{blank}} the updated app to live servers immediately.",
+    "blank": {
+      "word": "deploy",
+      "prefix": "dep"
+    },
+    "explanation": "To deploy means to launch finished software so end users can access it in production."
+  },
+  {
+    "id": "fitb-617",
+    "difficulty": "medium",
+    "sentence": "Users should {{blank}} their operating system promptly to gain faster performance and important security patches.",
+    "blank": {
+      "word": "upgrade",
+      "prefix": "upg"
+    },
+    "explanation": "To upgrade means to replace software or hardware with a newer, improved, or safer version."
+  },
+  {
+    "id": "fitb-618",
+    "difficulty": "medium",
+    "sentence": "Our team replaced manual nightly backups with an {{blank}} script that runs every midnight without supervision.",
+    "blank": {
+      "word": "automated",
+      "prefix": "auto"
+    },
+    "explanation": "Automated describes a process carried out by software or machines with little or no human intervention."
+  },
+  {
+    "id": "fitb-619",
+    "difficulty": "medium",
+    "sentence": "Check whether the new drawing tablet is {{blank}} with your current laptop operating system before buying.",
+    "blank": {
+      "word": "compatible",
+      "prefix": "compa"
+    },
+    "explanation": "Compatible means able to work together smoothly with another device, program, or operating system."
+  },
+  {
+    "id": "fitb-620",
+    "difficulty": "medium",
+    "sentence": "A truly {{blank}} website rearranges menus and images smoothly to fit both wide monitors and phones.",
+    "blank": {
+      "word": "responsive",
+      "prefix": "respo"
+    },
+    "explanation": "Responsive describes web design that automatically adjusts its layout to match different screen sizes."
+  },
+  {
+    "id": "fitb-621",
+    "difficulty": "medium",
+    "sentence": "Commuters rely on {{blank}} earbuds that pair effortlessly with their smartphones without messy tangled cables.",
+    "blank": {
+      "word": "wireless",
+      "prefix": "wire"
+    },
+    "explanation": "Wireless describes electronic devices that connect and transmit signals through radio waves without physical cables."
+  },
+  {
+    "id": "fitb-622",
+    "difficulty": "medium",
+    "sentence": "Rural towns still lobby for high-speed fiber {{blank}} so families can attend video classes smoothly.",
+    "blank": {
+      "word": "broadband",
+      "prefix": "broad"
+    },
+    "explanation": "Broadband is a high-capacity internet connection capable of carrying large amounts of data at rapid speeds."
+  },
+  {
+    "id": "fitb-623",
+    "difficulty": "medium",
+    "sentence": "Travelers often {{blank}} maps and playlists before boarding long flights with no cabin internet access.",
+    "blank": {
+      "word": "download",
+      "prefix": "down"
+    },
+    "explanation": "To download means to transfer files or data from a remote server onto a local device."
+  },
+  {
+    "id": "fitb-624",
+    "difficulty": "medium",
+    "sentence": "The corporate {{blank}} automatically blocks suspicious incoming network traffic before it reaches employee workstations.",
+    "blank": {
+      "word": "firewall",
+      "prefix": "fire"
+    },
+    "explanation": "A firewall is a security barrier that filters incoming and outgoing traffic to protect a network."
+  },
+  {
+    "id": "fitb-625",
+    "difficulty": "medium",
+    "sentence": "Never open unknown email attachments because they can secretly install destructive {{blank}} on your laptop.",
+    "blank": {
+      "word": "malware",
+      "prefix": "mal"
+    },
+    "explanation": "Malware is harmful software designed to damage, disrupt, or gain unauthorized access to computer systems."
+  },
+  {
+    "id": "fitb-626",
+    "difficulty": "medium",
+    "sentence": "A convincing {{blank}} message disguised as a bank alert tricked several staff into entering passwords.",
+    "blank": {
+      "word": "phishing",
+      "prefix": "phis"
+    },
+    "explanation": "Phishing is a cyber scam that uses deceptive messages to steal sensitive login or financial details."
+  },
+  {
+    "id": "fitb-627",
+    "difficulty": "medium",
+    "sentence": "Security experts removed hidden {{blank}} that had been quietly logging every keystroke on the office PC.",
+    "blank": {
+      "word": "spyware",
+      "prefix": "spy"
+    },
+    "explanation": "Spyware is intrusive software that secretly monitors user activity and collects personal information without consent."
+  },
+  {
+    "id": "fitb-628",
+    "difficulty": "medium",
+    "sentence": "The streaming platform notified millions of customers after a serious security {{blank}} exposed hashed login credentials.",
+    "blank": {
+      "word": "breach",
+      "prefix": "bre"
+    },
+    "explanation": "A breach is an unauthorized intrusion in which private digital data is accessed or leaked."
+  },
+  {
+    "id": "fitb-629",
+    "difficulty": "medium",
+    "sentence": "Strict browser settings help protect personal {{blank}} by stopping advertising networks from tracking your browsing history.",
+    "blank": {
+      "word": "privacy",
+      "prefix": "pri"
+    },
+    "explanation": "Privacy is the right to control how personal information is collected, stored, and shared online."
+  },
+  {
+    "id": "fitb-630",
+    "difficulty": "medium",
+    "sentence": "When the cafe router failed, I turned on my phone's mobile {{blank}} to finish uploading files.",
+    "blank": {
+      "word": "hotspot",
+      "prefix": "hot"
+    },
+    "explanation": "A hotspot is a physical location or portable phone feature that shares wireless internet access."
+  },
+  {
+    "id": "fitb-631",
+    "difficulty": "medium",
+    "sentence": "Modern fitness trackers represent the fastest-growing category of {{blank}} technology worn comfortably on the wrist.",
+    "blank": {
+      "word": "wearable",
+      "prefix": "wear"
+    },
+    "explanation": "Wearable describes compact smart electronics designed to be worn directly on the body for daily tracking."
+  },
+  {
+    "id": "fitb-632",
+    "difficulty": "medium",
+    "sentence": "Antivirus scans flagged the downloaded browser extension as {{blank}} because it redirected searches to scam sites.",
+    "blank": {
+      "word": "malicious",
+      "prefix": "mali"
+    },
+    "explanation": "Malicious describes code or online actions intentionally created to harm devices, steal data, or deceive users."
+  },
+  {
+    "id": "fitb-633",
+    "difficulty": "medium",
+    "sentence": "A brief regional internet {{blank}} disconnected thousands of remote workers from morning video meetings on Tuesday.",
+    "blank": {
+      "word": "outage",
+      "prefix": "out"
+    },
+    "explanation": "An outage is a temporary interruption during which a power, cloud, or network service stops working."
+  },
+  {
+    "id": "fitb-634",
+    "difficulty": "medium",
+    "sentence": "A minor software {{blank}} caused the game's audio to stutter whenever players paused during cutscenes.",
+    "blank": {
+      "word": "glitch",
+      "prefix": "gli"
+    },
+    "explanation": "A glitch is a small, unexpected technical malfunction that briefly disrupts how a program behaves."
+  },
+  {
+    "id": "fitb-635",
+    "difficulty": "medium",
+    "sentence": "Fast USB-C ports allow travelers to {{blank}} drained tablet batteries in less than half an hour.",
+    "blank": {
+      "word": "recharge",
+      "prefix": "rech"
+    },
+    "explanation": "To recharge means to restore electrical power to a depleted device battery using an external source."
+  },
+  {
+    "id": "fitb-636",
+    "difficulty": "medium",
+    "sentence": "Digital photographers often strip location {{blank}} from image files before sharing pictures publicly on forums.",
+    "blank": {
+      "word": "metadata",
+      "prefix": "meta"
+    },
+    "explanation": "Metadata is descriptive hidden information about a file, such as creation date, camera model, or coordinates."
+  },
+  {
+    "id": "fitb-637",
+    "difficulty": "medium",
+    "sentence": "Clicking the blue underlined {{blank}} at the bottom of the article opens the original research paper.",
+    "blank": {
+      "word": "hyperlink",
+      "prefix": "hyper"
+    },
+    "explanation": "A hyperlink is selectable text or an image on a webpage that directs users to another address."
+  },
+  {
+    "id": "fitb-638",
+    "difficulty": "medium",
+    "sentence": "Web {{blank}} tools reveal which blog articles keep visitors reading longest and where most readers leave.",
+    "blank": {
+      "word": "analytics",
+      "prefix": "analy"
+    },
+    "explanation": "Analytics refers to software metrics that measure online traffic, user behavior, and digital content performance."
+  },
+  {
+    "id": "fitb-639",
+    "difficulty": "medium",
+    "sentence": "Ships far out at sea depend on orbiting {{blank}} dishes to send urgent text and weather updates.",
+    "blank": {
+      "word": "satellite",
+      "prefix": "sate"
+    },
+    "explanation": "A satellite is an artificial spacecraft orbiting Earth that relays communication, broadcast, and navigation signals."
+  },
+  {
+    "id": "fitb-640",
+    "difficulty": "medium",
+    "sentence": "Cloud calendars automatically {{blank}} every newly added appointment across your smartphone, tablet, and desktop computer.",
+    "blank": {
+      "word": "synchronize",
+      "prefix": "synch"
+    },
+    "explanation": "To synchronize means to update multiple digital devices so they display identical, current data together."
+  },
+  {
+    "id": "fitb-641",
+    "difficulty": "medium",
+    "sentence": "Every Thursday morning I listen to a technology {{blank}} featuring interviews with independent software founders.",
+    "blank": {
+      "word": "podcast",
+      "prefix": "pod"
+    },
+    "explanation": "A podcast is an episodic digital audio program distributed online for listeners to stream or download."
+  },
+  {
+    "id": "fitb-642",
+    "difficulty": "medium",
+    "sentence": "Thousands of fans joined the developer's gaming {{blank}} to watch new levels played in real time.",
+    "blank": {
+      "word": "livestream",
+      "prefix": "live"
+    },
+    "explanation": "A livestream is a video broadcast transmitted over the internet immediately as events happen live."
+  },
+  {
+    "id": "fitb-643",
+    "difficulty": "medium",
+    "sentence": "The video channel celebrated reaching its one-millionth paid {{blank}} after releasing a viral hardware teardown series.",
+    "blank": {
+      "word": "subscriber",
+      "prefix": "subsc"
+    },
+    "explanation": "A subscriber is a user who signs up to receive regular updates or exclusive digital content."
+  },
+  {
+    "id": "fitb-644",
+    "difficulty": "medium",
+    "sentence": "Festival organizers screened an acclaimed independent {{blank}} examining how smartphone apps transformed modern teenage friendships.",
+    "blank": {
+      "word": "documentary",
+      "prefix": "docum"
+    },
+    "explanation": "A documentary is a nonfiction film or broadcast presenting real events, interviews, and factual reporting."
+  },
+  {
+    "id": "fitb-645",
+    "difficulty": "medium",
+    "sentence": "Software brands frequently partner with a popular tech {{blank}} to introduce new laptops to younger viewers.",
+    "blank": {
+      "word": "influencer",
+      "prefix": "influ"
+    },
+    "explanation": "An influencer is a prominent social media creator whose opinions shape purchasing habits among followers."
+  },
+  {
+    "id": "fitb-646",
+    "difficulty": "medium",
+    "sentence": "Event organizers urged attendees to include the official {{blank}} so photos would appear in one feed.",
+    "blank": {
+      "word": "hashtag",
+      "prefix": "has"
+    },
+    "explanation": "A hashtag is a keyword preceded by a pound symbol used to categorize social media posts."
+  },
+  {
+    "id": "fitb-647",
+    "difficulty": "medium",
+    "sentence": "Within minutes of the product launch, the new phone became a {{blank}} topic across social feeds.",
+    "blank": {
+      "word": "trending",
+      "prefix": "tren"
+    },
+    "explanation": "Trending describes a subject or phrase experiencing a sudden surge in popularity online right now."
+  },
+  {
+    "id": "fitb-648",
+    "difficulty": "medium",
+    "sentence": "Posting short video clips boosted audience {{blank}}, doubling the average number of daily likes and replies.",
+    "blank": {
+      "word": "engagement",
+      "prefix": "engag"
+    },
+    "explanation": "Engagement measures how actively users interact with online posts through likes, comments, shares, or clicks."
+  },
+  {
+    "id": "fitb-649",
+    "difficulty": "medium",
+    "sentence": "A volunteer forum {{blank}} deleted offensive spam messages and reminded commenters to keep the thread civil.",
+    "blank": {
+      "word": "moderator",
+      "prefix": "mode"
+    },
+    "explanation": "A moderator enforces community guidelines by reviewing posts and removing abusive content in online discussions."
+  },
+  {
+    "id": "fitb-650",
+    "difficulty": "medium",
+    "sentence": "She muted every nonessential phone {{blank}} after constant lock-screen alerts repeatedly broke her afternoon concentration.",
+    "blank": {
+      "word": "notification",
+      "prefix": "notif"
+    },
+    "explanation": "A notification is a brief pop-up alert sent by an app to signal new activity or messages."
+  },
+  {
+    "id": "fitb-651",
+    "difficulty": "medium",
+    "sentence": "Independent podcasters can {{blank}} popular shows through listener memberships, dynamic ad slots, and bonus episodes.",
+    "blank": {
+      "word": "monetize",
+      "prefix": "mone"
+    },
+    "explanation": "To monetize means to generate direct revenue from digital content, an audience, or an online platform."
+  },
+  {
+    "id": "fitb-652",
+    "difficulty": "medium",
+    "sentence": "Skilled editors carefully {{blank}} each weekly playlist, selecting only twelve standout tracks from hundreds of submissions.",
+    "blank": {
+      "word": "curate",
+      "prefix": "cur"
+    },
+    "explanation": "To curate means to thoughtfully select, organize, and present quality digital content for an audience."
+  },
+  {
+    "id": "fitb-653",
+    "difficulty": "medium",
+    "sentence": "Whenever I find a helpful coding tutorial, I immediately {{blank}} the page for quick reference later.",
+    "blank": {
+      "word": "bookmark",
+      "prefix": "book"
+    },
+    "explanation": "To bookmark means to save a webpage address in your browser so you can revisit it easily."
+  },
+  {
+    "id": "fitb-654",
+    "difficulty": "medium",
+    "sentence": "Several major newspapers placed long investigative stories behind a digital {{blank}} requiring monthly membership to read.",
+    "blank": {
+      "word": "paywall",
+      "prefix": "pay"
+    },
+    "explanation": "A paywall is a digital barrier that restricts access to online articles until a reader subscribes."
+  },
+  {
+    "id": "fitb-655",
+    "difficulty": "medium",
+    "sentence": "Frustrated visitors abandoned the news site after realizing its dramatic headlines were merely shallow {{blank}} chasing ad views.",
+    "blank": {
+      "word": "clickbait",
+      "prefix": "click"
+    },
+    "explanation": "Clickbait refers to sensationalized online titles crafted solely to lure readers into opening disappointing pages."
+  },
+  {
+    "id": "fitb-656",
+    "difficulty": "medium",
+    "sentence": "Unreliable cellular {{blank}} in the underground subway station prevented passengers from loading live transit arrival times.",
+    "blank": {
+      "word": "connectivity",
+      "prefix": "connec"
+    },
+    "explanation": "Connectivity refers to the ability of devices and networks to establish and maintain stable internet links."
+  },
+  {
+    "id": "fitb-657",
+    "difficulty": "medium",
+    "sentence": "Adding descriptive alt text and keyboard shortcuts makes government websites more {{blank}} for visually impaired visitors.",
+    "blank": {
+      "word": "accessible",
+      "prefix": "acces"
+    },
+    "explanation": "Accessible describes digital tools and websites designed so everyone, including people with disabilities, can use them."
+  },
+  {
+    "id": "fitb-658",
+    "difficulty": "medium",
+    "sentence": "Research suggests that trying to {{blank}} between emails, chat threads, and coding actually lowers overall accuracy.",
+    "blank": {
+      "word": "multitask",
+      "prefix": "multi"
+    },
+    "explanation": "To multitask means to handle several digital activities simultaneously, often by switching quickly among open apps."
+  },
+  {
+    "id": "fitb-659",
+    "difficulty": "medium",
+    "sentence": "Rapid advances in cloud storage quickly made floppy disks and optical drives completely {{blank}} for backups.",
+    "blank": {
+      "word": "obsolete",
+      "prefix": "obso"
+    },
+    "explanation": "Obsolete describes older technology that is no longer useful because superior modern replacements now exist."
+  },
+  {
+    "id": "fitb-660",
+    "difficulty": "medium",
+    "sentence": "Users praised the {{blank}} handoff that lets a video call move from phone to laptop instantly.",
+    "blank": {
+      "word": "seamless",
+      "prefix": "seam"
+    },
+    "explanation": "Seamless describes a digital experience or transition that feels completely smooth, effortless, and free of interruptions."
+  },
+  {
+    "id": "fitb-661",
+    "difficulty": "medium",
+    "sentence": "The front-page {{blank}} summarized the city's historic fiber expansion plan in six bold, memorable words.",
+    "blank": {
+      "word": "headline",
+      "prefix": "head"
+    },
+    "explanation": "A headline is the prominent title printed above a news article to capture its main point."
+  },
+  {
+    "id": "fitb-662",
+    "difficulty": "medium",
+    "sentence": "An experienced {{blank}} always verifies anonymous tips with at least two independent sources before filing copy.",
+    "blank": {
+      "word": "journalist",
+      "prefix": "journ"
+    },
+    "explanation": "A journalist is a professional who investigates, writes, and reports factual news stories for the public."
+  },
+  {
+    "id": "fitb-663",
+    "difficulty": "medium",
+    "sentence": "Every Sunday, the paper's veteran technology {{blank}} publishes a sharp opinion piece on digital culture trends.",
+    "blank": {
+      "word": "columnist",
+      "prefix": "colu"
+    },
+    "explanation": "A columnist is a writer who contributes a regular featured article expressing perspective or expert commentary."
+  },
+  {
+    "id": "fitb-664",
+    "difficulty": "medium",
+    "sentence": "Reporters rushed back to the busy {{blank}} just minutes before the late evening print edition closed.",
+    "blank": {
+      "word": "newsroom",
+      "prefix": "news"
+    },
+    "explanation": "A newsroom is the central office where editors and reporters gather, verify, and produce daily stories."
+  },
+  {
+    "id": "fitb-665",
+    "difficulty": "medium",
+    "sentence": "Public radio stations will {{blank}} the entire mayor's debate live across twelve regional frequencies tonight.",
+    "blank": {
+      "word": "broadcast",
+      "prefix": "broad"
+    },
+    "explanation": "To broadcast means to transmit audio or video programming simultaneously to a wide public audience."
+  },
+  {
+    "id": "fitb-666",
+    "difficulty": "medium",
+    "sentence": "An urgent radio {{blank}} interrupted regular afternoon music to warn drivers about sudden highway flooding ahead.",
+    "blank": {
+      "word": "bulletin",
+      "prefix": "bull"
+    },
+    "explanation": "A bulletin is a short, timely official report delivering breaking news or critical public announcements."
+  },
+  {
+    "id": "fitb-667",
+    "difficulty": "medium",
+    "sentence": "During the live broadcast, the sports anchor offered insightful {{blank}} explaining each tactical substitution.",
+    "blank": {
+      "word": "commentary",
+      "prefix": "comm"
+    },
+    "explanation": "Commentary is spoken analysis or opinion given during an event, broadcast, or report."
+  },
+  {
+    "id": "fitb-668",
+    "difficulty": "medium",
+    "sentence": "The magazine won national attention after landing an {{blank}} interview that no rival outlet had obtained.",
+    "blank": {
+      "word": "exclusive",
+      "prefix": "excl"
+    },
+    "explanation": "Exclusive describes a news story or interview published solely by one media organization before others."
+  },
+  {
+    "id": "fitb-669",
+    "difficulty": "medium",
+    "sentence": "Seeing her own name in the {{blank}} above her first national feature thrilled the young reporter.",
+    "blank": {
+      "word": "byline",
+      "prefix": "byl"
+    },
+    "explanation": "A byline is the printed line of text on an article identifying the journalist who wrote it."
+  },
+  {
+    "id": "fitb-670",
+    "difficulty": "medium",
+    "sentence": "Critics dismissed the celebrity gossip {{blank}} because it prioritized wild rumors over careful factual verification.",
+    "blank": {
+      "word": "tabloid",
+      "prefix": "tab"
+    },
+    "explanation": "A tabloid is a sensationalist newspaper known for flashy headlines, celebrity stories, and dramatic coverage."
+  },
+  {
+    "id": "fitb-671",
+    "difficulty": "medium",
+    "sentence": "Over forty thousand readers open our concise Friday morning email {{blank}} summarizing key global tech stories.",
+    "blank": {
+      "word": "newsletter",
+      "prefix": "news"
+    },
+    "explanation": "A newsletter is a regularly distributed email publication delivering curated updates, summaries, or commentary to subscribers."
+  },
+  {
+    "id": "fitb-672",
+    "difficulty": "medium",
+    "sentence": "While printed newspaper {{blank}} declined sharply over the decade, digital subscription numbers climbed steadily higher.",
+    "blank": {
+      "word": "circulation",
+      "prefix": "circu"
+    },
+    "explanation": "Circulation measures the average number of physical or distributed copies a publication reaches each issue."
+  },
+  {
+    "id": "fitb-673",
+    "difficulty": "medium",
+    "sentence": "Translating investigative reports into Spanish dramatically expanded the small independent blog's loyal international {{blank}}.",
+    "blank": {
+      "word": "readership",
+      "prefix": "read"
+    },
+    "explanation": "Readership refers to the total group of people who regularly follow and read a particular publication."
+  },
+  {
+    "id": "fitb-674",
+    "difficulty": "medium",
+    "sentence": "To ensure exact accuracy, editors posted the complete verbatim {{blank}} of the hour-long press call online.",
+    "blank": {
+      "word": "transcript",
+      "prefix": "trans"
+    },
+    "explanation": "A transcript is a complete written record reproducing spoken words from an interview, recording, or broadcast."
+  },
+  {
+    "id": "fitb-675",
+    "difficulty": "medium",
+    "sentence": "After discovering a major misquote, the editorial board published a formal {{blank}} on the front page.",
+    "blank": {
+      "word": "retraction",
+      "prefix": "retra"
+    },
+    "explanation": "A retraction is an official statement withdrawing a previously published claim found to be seriously inaccurate."
+  },
+  {
+    "id": "fitb-676",
+    "difficulty": "medium",
+    "sentence": "Public trust depends on {{blank}} reporting that gives fair weight to all verified sides of a debate.",
+    "blank": {
+      "word": "impartial",
+      "prefix": "impa"
+    },
+    "explanation": "Impartial describes journalism that stays neutral and avoids favoring one person, party, or viewpoint unfairly."
+  },
+  {
+    "id": "fitb-677",
+    "difficulty": "medium",
+    "sentence": "Skeptical editors demanded at least two {{blank}} eyewitness accounts before publishing the controversial corruption allegation.",
+    "blank": {
+      "word": "credible",
+      "prefix": "cred"
+    },
+    "explanation": "Credible means believable and trustworthy based on reliable evidence, solid verification, or proven integrity."
+  },
+  {
+    "id": "fitb-678",
+    "difficulty": "medium",
+    "sentence": "Fast breaking coverage only serves the public well when every figure, name, and quote remains {{blank}}.",
+    "blank": {
+      "word": "accurate",
+      "prefix": "accu"
+    },
+    "explanation": "Accurate means completely correct and free from factual errors in every reported detail or number."
+  },
+  {
+    "id": "fitb-679",
+    "difficulty": "medium",
+    "sentence": "Press freedom groups condemned state {{blank}} after authorities forced three independent news sites offline overnight.",
+    "blank": {
+      "word": "censorship",
+      "prefix": "censo"
+    },
+    "explanation": "Censorship is the official suppression or blocking of speech, media reports, or public information."
+  },
+  {
+    "id": "fitb-680",
+    "difficulty": "medium",
+    "sentence": "A local {{blank}} who filmed the protest from her balcony shared verified footage with national reporters.",
+    "blank": {
+      "word": "eyewitness",
+      "prefix": "eyewi"
+    },
+    "explanation": "An eyewitness is someone present at an event who directly saw what happened and can describe it."
+  },
+  {
+    "id": "fitb-681",
+    "difficulty": "medium",
+    "sentence": "Even during tense live interviews, the spokesperson managed to {{blank}} complex software policies in plain language.",
+    "blank": {
+      "word": "articulate",
+      "prefix": "artic"
+    },
+    "explanation": "To articulate means to express thoughts, arguments, or technical ideas clearly and effectively in words."
+  },
+  {
+    "id": "fitb-682",
+    "difficulty": "medium",
+    "sentence": "The reporter asked the lead engineer to {{blank}} on how the encryption flaw was first detected.",
+    "blank": {
+      "word": "elaborate",
+      "prefix": "elab"
+    },
+    "explanation": "To elaborate means to provide extra details, examples, or explanation beyond a brief initial statement."
+  },
+  {
+    "id": "fitb-683",
+    "difficulty": "medium",
+    "sentence": "Media trainers advise speakers to {{blank}} one central takeaway rather than overcrowding a slide with bullet points.",
+    "blank": {
+      "word": "emphasize",
+      "prefix": "emph"
+    },
+    "explanation": "To emphasize means to give special stress or prominence to an idea so audiences notice it."
+  },
+  {
+    "id": "fitb-684",
+    "difficulty": "medium",
+    "sentence": "Combining crisp data charts with human stories made her keynote address far more {{blank}} to listeners.",
+    "blank": {
+      "word": "persuasive",
+      "prefix": "persu"
+    },
+    "explanation": "Persuasive describes communication that convincingly shapes opinions or motivates an audience to agree."
+  },
+  {
+    "id": "fitb-685",
+    "difficulty": "medium",
+    "sentence": "Good radio scripts remain remarkably {{blank}}, cutting unnecessary adjectives so listeners grasp each point immediately.",
+    "blank": {
+      "word": "concise",
+      "prefix": "con"
+    },
+    "explanation": "Concise describes writing or speech that communicates complete meaning clearly in very few words."
+  },
+  {
+    "id": "fitb-686",
+    "difficulty": "medium",
+    "sentence": "Reorganizing the scattered paragraphs transformed a confusing technical memo into a crisp, {{blank}} project proposal.",
+    "blank": {
+      "word": "coherent",
+      "prefix": "cohe"
+    },
+    "explanation": "Coherent describes a message whose ideas connect logically, making the whole argument easy to follow."
+  },
+  {
+    "id": "fitb-687",
+    "difficulty": "medium",
+    "sentence": "The privacy policy must give {{blank}} notice before sharing customer browsing logs with any outside advertiser.",
+    "blank": {
+      "word": "explicit",
+      "prefix": "expl"
+    },
+    "explanation": "Explicit describes communication stated plainly and directly, leaving no room for doubt or hidden meaning."
+  },
+  {
+    "id": "fitb-688",
+    "difficulty": "medium",
+    "sentence": "Vague wording made the press statement so {{blank}} that analysts interpreted its conclusion in opposite ways.",
+    "blank": {
+      "word": "ambiguous",
+      "prefix": "ambi"
+    },
+    "explanation": "Ambiguous describes a statement open to multiple interpretations because its wording lacks clear precision."
+  },
+  {
+    "id": "fitb-689",
+    "difficulty": "medium",
+    "sentence": "Media scholars analyzed how inflammatory online {{blank}} escalated a minor policy disagreement into widespread outrage.",
+    "blank": {
+      "word": "rhetoric",
+      "prefix": "rhet"
+    },
+    "explanation": "Rhetoric is persuasive or emotionally charged language used strategically in speeches, debates, or public media."
+  },
+  {
+    "id": "fitb-690",
+    "difficulty": "medium",
+    "sentence": "Thoughtful moderation encourages respectful civic {{blank}} instead of turning comment sections into angry shouting matches.",
+    "blank": {
+      "word": "discourse",
+      "prefix": "disc"
+    },
+    "explanation": "Discourse refers to extended spoken or written public discussion surrounding a specific topic or issue."
+  },
+  {
+    "id": "fitb-691",
+    "difficulty": "medium",
+    "sentence": "A company {{blank}} fielded tough questions from journalists outside headquarters immediately after the service outage.",
+    "blank": {
+      "word": "spokesperson",
+      "prefix": "spoke"
+    },
+    "explanation": "A spokesperson is an official representative authorized to speak publicly on behalf of an organization."
+  },
+  {
+    "id": "fitb-692",
+    "difficulty": "medium",
+    "sentence": "Reporters gathered inside the auditorium for a morning press {{blank}} detailing the upcoming telecom merger timeline.",
+    "blank": {
+      "word": "briefing",
+      "prefix": "brie"
+    },
+    "explanation": "A briefing is a concise meeting held to share key updates or official facts with journalists."
+  },
+  {
+    "id": "fitb-693",
+    "difficulty": "medium",
+    "sentence": "Tech fans tuned into the keynote stream awaiting a surprise hardware {{blank}} expected from the CEO.",
+    "blank": {
+      "word": "announcement",
+      "prefix": "annou"
+    },
+    "explanation": "An announcement is a formal public statement revealing important news, launches, or organizational changes."
+  },
+  {
+    "id": "fitb-694",
+    "difficulty": "medium",
+    "sentence": "Fact-checkers flagged the cropped chart as {{blank}} because its truncated vertical axis exaggerated tiny weekly shifts.",
+    "blank": {
+      "word": "misleading",
+      "prefix": "misle"
+    },
+    "explanation": "Misleading describes wording or visuals that create a false impression even without stating an outright lie."
+  },
+  {
+    "id": "fitb-695",
+    "difficulty": "medium",
+    "sentence": "Instead of quoting an entire page verbatim, journalists should carefully {{blank}} dense technical reports in simpler terms.",
+    "blank": {
+      "word": "paraphrase",
+      "prefix": "parap"
+    },
+    "explanation": "To paraphrase means to restate someone else's ideas in your own words while preserving original meaning."
+  },
+  {
+    "id": "fitb-696",
+    "difficulty": "medium",
+    "sentence": "High-powered coastal antennas {{blank}} emergency weather alerts across open water to passing commercial fishing vessels.",
+    "blank": {
+      "word": "transmit",
+      "prefix": "tran"
+    },
+    "explanation": "To transmit means to send electronic signals, messages, or broadcasts from one location to another."
+  },
+  {
+    "id": "fitb-697",
+    "difficulty": "medium",
+    "sentence": "Viewers watching foreign dramas without audio enabled depend on accurately timed English {{blank}} along the bottom.",
+    "blank": {
+      "word": "subtitles",
+      "prefix": "subt"
+    },
+    "explanation": "Subtitles are translated or transcribed dialogue captions displayed onscreen during a video or film."
+  },
+  {
+    "id": "fitb-698",
+    "difficulty": "medium",
+    "sentence": "Nobody answered the news desk line, so I left a brief {{blank}} explaining my interview request.",
+    "blank": {
+      "word": "voicemail",
+      "prefix": "voice"
+    },
+    "explanation": "Voicemail is a digital messaging system that records spoken calls when the recipient cannot answer."
+  },
+  {
+    "id": "fitb-699",
+    "difficulty": "medium",
+    "sentence": "More than four hundred editors attended the live online {{blank}} exploring new tools for fact-checking videos.",
+    "blank": {
+      "word": "webinar",
+      "prefix": "web"
+    },
+    "explanation": "A webinar is an interactive seminar hosted over the internet where presenters share slides and answer questions."
+  },
+  {
+    "id": "fitb-700",
+    "difficulty": "medium",
+    "sentence": "Editors immediately suspended the freelance writer after software checks uncovered blatant {{blank}} copied from rival blogs.",
+    "blank": {
+      "word": "plagiarism",
+      "prefix": "plagi"
+    },
+    "explanation": "Plagiarism is the dishonest practice of presenting another author's words or ideas as your own work."
+  },
+  {
+    "id": "fitb-701",
+    "difficulty": "medium",
+    "sentence": "Health officials urged elderly residents to get the annual flu {{blank}} before winter weather arrived in the region.",
+    "blank": {
+      "word": "vaccine",
+      "prefix": "vac"
+    },
+    "explanation": "A vaccine prepares the immune system to fight a specific disease safely before exposure occurs."
+  },
+  {
+    "id": "fitb-702",
+    "difficulty": "medium",
+    "sentence": "A persistent dry cough can be an early {{blank}} of several seasonal illnesses affecting the lungs and throat.",
+    "blank": {
+      "word": "symptom",
+      "prefix": "sym"
+    },
+    "explanation": "A symptom is a physical sign indicating that a person may have an underlying illness."
+  },
+  {
+    "id": "fitb-703",
+    "difficulty": "medium",
+    "sentence": "Always read the label carefully so you do not exceed the recommended daily {{blank}} of any pain reliever.",
+    "blank": {
+      "word": "dosage",
+      "prefix": "dos"
+    },
+    "explanation": "Dosage refers to the exact measured amount of medicine taken at a particular time."
+  },
+  {
+    "id": "fitb-704",
+    "difficulty": "medium",
+    "sentence": "After knee replacement surgery, patients attend physical {{blank}} twice a week to rebuild strength and restore joint flexibility.",
+    "blank": {
+      "word": "therapy",
+      "prefix": "the"
+    },
+    "explanation": "Therapy is structured medical treatment designed to help a patient recover from injury or illness."
+  },
+  {
+    "id": "fitb-705",
+    "difficulty": "medium",
+    "sentence": "Because the torn ligament failed to heal with rest alone, the specialist recommended minor {{blank}} to repair it.",
+    "blank": {
+      "word": "surgery",
+      "prefix": "sur"
+    },
+    "explanation": "Surgery is a medical procedure involving cutting into the body to repair damaged tissue."
+  },
+  {
+    "id": "fitb-706",
+    "difficulty": "medium",
+    "sentence": "Doctors ordered several blood tests and scans to accurately {{blank}} the unusual cause of the patient's sudden weakness.",
+    "blank": {
+      "word": "diagnose",
+      "prefix": "diag"
+    },
+    "explanation": "To diagnose means to identify the exact nature of an illness by examining signs."
+  },
+  {
+    "id": "fitb-707",
+    "difficulty": "medium",
+    "sentence": "Only a licensed physician can legally {{blank}} strong medications for chronic heart conditions or severe pain management.",
+    "blank": {
+      "word": "prescribe",
+      "prefix": "pres"
+    },
+    "explanation": "To prescribe means to officially authorize a specific medicine or treatment for a patient."
+  },
+  {
+    "id": "fitb-708",
+    "difficulty": "medium",
+    "sentence": "The school nurse advised keeping the boy at home while his viral rash remained highly {{blank}} to classmates.",
+    "blank": {
+      "word": "contagious",
+      "prefix": "conta"
+    },
+    "explanation": "Contagious describes an illness that spreads easily from one person to another through contact."
+  },
+  {
+    "id": "fitb-709",
+    "difficulty": "medium",
+    "sentence": "Regular sleep and balanced meals help keep your {{blank}} system strong enough to fight off common winter viruses.",
+    "blank": {
+      "word": "immune",
+      "prefix": "imm"
+    },
+    "explanation": "Immune refers to the body's natural defense network that protects against harmful invading germs."
+  },
+  {
+    "id": "fitb-710",
+    "difficulty": "medium",
+    "sentence": "She carries an emergency injector everywhere because of a severe peanut {{blank}} that can quickly close her airway.",
+    "blank": {
+      "word": "allergy",
+      "prefix": "all"
+    },
+    "explanation": "An allergy is an unusually strong body reaction to a normally harmless substance like peanuts."
+  },
+  {
+    "id": "fitb-711",
+    "difficulty": "medium",
+    "sentence": "Clean every small scrape immediately with soap and water to prevent harmful bacteria from causing a serious {{blank}}.",
+    "blank": {
+      "word": "infection",
+      "prefix": "infe"
+    },
+    "explanation": "An infection occurs when harmful microbes enter the body and multiply inside living tissue."
+  },
+  {
+    "id": "fitb-712",
+    "difficulty": "medium",
+    "sentence": "The clinic doctor prescribed an oral {{blank}} to clear up the painful bacterial ear infection within seven days.",
+    "blank": {
+      "word": "antibiotic",
+      "prefix": "antib"
+    },
+    "explanation": "An antibiotic is a medicine that kills bacteria or stops them from growing inside people."
+  },
+  {
+    "id": "fitb-713",
+    "difficulty": "medium",
+    "sentence": "Public health teams tracked every new case carefully to stop the local outbreak from becoming a nationwide {{blank}}.",
+    "blank": {
+      "word": "epidemic",
+      "prefix": "epid"
+    },
+    "explanation": "An epidemic is a rapid spread of a disease affecting many people across one region."
+  },
+  {
+    "id": "fitb-714",
+    "difficulty": "medium",
+    "sentence": "Extreme {{blank}} left the recovering marathon runner feeling exhausted even after sleeping for ten straight hours each night.",
+    "blank": {
+      "word": "fatigue",
+      "prefix": "fat"
+    },
+    "explanation": "Fatigue is deep physical or mental tiredness that does not quickly improve with brief rest."
+  },
+  {
+    "id": "fitb-715",
+    "difficulty": "medium",
+    "sentence": "Motion on the rough ferry caused mild {{blank}} among passengers, though ginger tea helped calm their uneasy stomachs.",
+    "blank": {
+      "word": "nausea",
+      "prefix": "nau"
+    },
+    "explanation": "Nausea is the uncomfortable feeling of sickness in the stomach with an urge to vomit."
+  },
+  {
+    "id": "fitb-716",
+    "difficulty": "medium",
+    "sentence": "Heavy pollen and cold air often trigger shortness of breath in children who manage chronic {{blank}} with inhalers.",
+    "blank": {
+      "word": "asthma",
+      "prefix": "ast"
+    },
+    "explanation": "Asthma is a lung condition causing narrowed airways that make breathing difficult during flare-ups."
+  },
+  {
+    "id": "fitb-717",
+    "difficulty": "medium",
+    "sentence": "An X-ray at the emergency room confirmed a small hairline {{blank}} in the cyclist's left collarbone after crashing.",
+    "blank": {
+      "word": "fracture",
+      "prefix": "frac"
+    },
+    "explanation": "A fracture is a partial crack or complete break in a bone caused by force."
+  },
+  {
+    "id": "fitb-718",
+    "difficulty": "medium",
+    "sentence": "Dental assistants use high-temperature steam autoclaves to thoroughly {{blank}} metal instruments before every single scheduled patient appointment.",
+    "blank": {
+      "word": "sterilize",
+      "prefix": "ster"
+    },
+    "explanation": "To sterilize means to make an object completely free from all living bacteria and germs."
+  },
+  {
+    "id": "fitb-719",
+    "difficulty": "medium",
+    "sentence": "Sleep apnea is a common nighttime {{blank}} in which breathing repeatedly stops and starts throughout deep rest periods.",
+    "blank": {
+      "word": "disorder",
+      "prefix": "diso"
+    },
+    "explanation": "A disorder is a medical condition that disrupts the normal functioning of body or mind."
+  },
+  {
+    "id": "fitb-720",
+    "difficulty": "medium",
+    "sentence": "Routine medical {{blank}} for adults over fifty helps clinicians detect subtle warning signs long before serious illness develops.",
+    "blank": {
+      "word": "screening",
+      "prefix": "scre"
+    },
+    "explanation": "Screening means testing seemingly healthy people to find early signs of a hidden medical problem."
+  },
+  {
+    "id": "fitb-721",
+    "difficulty": "medium",
+    "sentence": "A fatty blockage inside a major {{blank}} can sharply reduce oxygen-rich blood flowing away from the beating heart.",
+    "blank": {
+      "word": "artery",
+      "prefix": "art"
+    },
+    "explanation": "An artery is a thick blood vessel carrying oxygenated blood from the heart to tissues."
+  },
+  {
+    "id": "fitb-722",
+    "difficulty": "medium",
+    "sentence": "Apply an ice pack wrapped in cloth to soothe the swollen, red, and {{blank}} muscle around your ankle.",
+    "blank": {
+      "word": "inflamed",
+      "prefix": "infl"
+    },
+    "explanation": "Inflamed describes tissue that is hot, swollen, red, and painful due to injury or irritation."
+  },
+  {
+    "id": "fitb-723",
+    "difficulty": "medium",
+    "sentence": "Full {{blank}} from a severe concussion requires patience, quiet rest, and a gradual return to bright screens daily.",
+    "blank": {
+      "word": "recovery",
+      "prefix": "reco"
+    },
+    "explanation": "Recovery is the gradual process of returning to normal health after an illness or injury."
+  },
+  {
+    "id": "fitb-724",
+    "difficulty": "medium",
+    "sentence": "Working outdoors during hot afternoons without drinking enough water will quickly {{blank}} even the most experienced construction crews.",
+    "blank": {
+      "word": "dehydrate",
+      "prefix": "dehy"
+    },
+    "explanation": "To dehydrate means to lose too much water from the body for normal safe functioning."
+  },
+  {
+    "id": "fitb-725",
+    "difficulty": "medium",
+    "sentence": "Dense urban smoke worsens {{blank}} conditions by irritating delicate tissues inside the airways and lungs of local residents.",
+    "blank": {
+      "word": "respiratory",
+      "prefix": "respi"
+    },
+    "explanation": "Respiratory describes anything relating to breathing or the organs involved in exchanging oxygen daily."
+  },
+  {
+    "id": "fitb-726",
+    "difficulty": "medium",
+    "sentence": "Dark leafy greens like kale deliver almost every essential {{blank}} the human body needs to repair cells daily.",
+    "blank": {
+      "word": "nutrient",
+      "prefix": "nutr"
+    },
+    "explanation": "A nutrient is a vital substance found in food that supports growth and maintains health."
+  },
+  {
+    "id": "fitb-727",
+    "difficulty": "medium",
+    "sentence": "Beans, lentils, eggs, and fish are all rich sources of {{blank}} that help athletes rebuild tired muscle fibers.",
+    "blank": {
+      "word": "protein",
+      "prefix": "pro"
+    },
+    "explanation": "Protein is a major food component essential for building, repairing, and maintaining body tissues."
+  },
+  {
+    "id": "fitb-728",
+    "difficulty": "medium",
+    "sentence": "Checking food labels carefully helps shoppers count every {{blank}} they consume from sweet snacks and daily beverages.",
+    "blank": {
+      "word": "calorie",
+      "prefix": "cal"
+    },
+    "explanation": "A calorie is a standard unit measuring the energy that food provides to the body."
+  },
+  {
+    "id": "fitb-729",
+    "difficulty": "medium",
+    "sentence": "Citrus fruits such as oranges and grapefruits supply plenty of {{blank}} C to support healthy skin and healing.",
+    "blank": {
+      "word": "vitamin",
+      "prefix": "vit"
+    },
+    "explanation": "A vitamin is an organic compound needed in small daily amounts for normal body health."
+  },
+  {
+    "id": "fitb-730",
+    "difficulty": "medium",
+    "sentence": "Dairy products, almonds, and fortified plant milks provide valuable {{blank}} to keep developing bones and teeth remarkably strong.",
+    "blank": {
+      "word": "calcium",
+      "prefix": "cal"
+    },
+    "explanation": "Calcium is an essential mineral required to build strong bones, teeth, and healthy nerve signals."
+  },
+  {
+    "id": "fitb-731",
+    "difficulty": "medium",
+    "sentence": "Special stomach acids and enzymes work together to slowly {{blank}} heavy meals into smaller components the body absorbs.",
+    "blank": {
+      "word": "digest",
+      "prefix": "dig"
+    },
+    "explanation": "To digest means to break down eaten food inside the body into usable energy molecules."
+  },
+  {
+    "id": "fitb-732",
+    "difficulty": "medium",
+    "sentence": "Long hikes through crisp mountain air always give the campers a huge {{blank}} before their evening campfire dinner.",
+    "blank": {
+      "word": "appetite",
+      "prefix": "appe"
+    },
+    "explanation": "Appetite is the natural physical desire to eat food when the body needs more energy."
+  },
+  {
+    "id": "fitb-733",
+    "difficulty": "medium",
+    "sentence": "Dietitians generally advise reducing heavily {{blank}} snacks because they often contain added sugars, excess salt, and artificial preservatives.",
+    "blank": {
+      "word": "processed",
+      "prefix": "proc"
+    },
+    "explanation": "Processed describes food altered from its natural state through industrial cooking, freezing, or chemical additives."
+  },
+  {
+    "id": "fitb-734",
+    "difficulty": "medium",
+    "sentence": "Nutritionists review each patient's daily {{blank}} habits closely to spot missing vegetables, excessive sweets, or skipped morning meals.",
+    "blank": {
+      "word": "dietary",
+      "prefix": "die"
+    },
+    "explanation": "Dietary means relating to the specific types and amounts of food a person regularly consumes."
+  },
+  {
+    "id": "fitb-735",
+    "difficulty": "medium",
+    "sentence": "Tracking your daily fluid {{blank}} on a simple chart helps ensure you drink enough water during summer heat.",
+    "blank": {
+      "word": "intake",
+      "prefix": "int"
+    },
+    "explanation": "Intake refers to the total quantity of food, drink, or air taken into the body."
+  },
+  {
+    "id": "fitb-736",
+    "difficulty": "medium",
+    "sentence": "Doctors told him to check soup labels carefully because high {{blank}} levels can quietly raise human blood pressure.",
+    "blank": {
+      "word": "sodium",
+      "prefix": "sod"
+    },
+    "explanation": "Sodium is a chemical element found abundantly in table salt that affects fluid balance strongly."
+  },
+  {
+    "id": "fitb-737",
+    "difficulty": "medium",
+    "sentence": "Eating oats and soluble fiber regularly can help lower harmful {{blank}} levels circulating inside a person's narrow bloodstream.",
+    "blank": {
+      "word": "cholesterol",
+      "prefix": "chole"
+    },
+    "explanation": "Cholesterol is a waxy fat-like substance in blood that raises heart risk when levels climb."
+  },
+  {
+    "id": "fitb-738",
+    "difficulty": "medium",
+    "sentence": "People living in cloudy northern winters sometimes take a daily iron or omega-three {{blank}} advised by their doctor.",
+    "blank": {
+      "word": "supplement",
+      "prefix": "suppl"
+    },
+    "explanation": "A supplement is a pill or powder taken to add missing nutrients to normal meals."
+  },
+  {
+    "id": "fitb-739",
+    "difficulty": "medium",
+    "sentence": "Diabetic patients use small fingertip monitors several times daily to track exact {{blank}} levels inside their circulating blood.",
+    "blank": {
+      "word": "glucose",
+      "prefix": "glu"
+    },
+    "explanation": "Glucose is a simple sugar serving as the primary immediate energy fuel for living cells."
+  },
+  {
+    "id": "fitb-740",
+    "difficulty": "medium",
+    "sentence": "Sedentary office lifestyles combined with sugary drinks have contributed to rising rates of childhood {{blank}} across many countries.",
+    "blank": {
+      "word": "obesity",
+      "prefix": "obe"
+    },
+    "explanation": "Obesity is a medical condition marked by excessive body fat that increases serious health risks."
+  },
+  {
+    "id": "fitb-741",
+    "difficulty": "medium",
+    "sentence": "Each tiny water {{blank}} consists of two hydrogen atoms chemically bonded tightly to a single central oxygen atom.",
+    "blank": {
+      "word": "molecule",
+      "prefix": "mole"
+    },
+    "explanation": "A molecule is the smallest unit of a substance made from two or more atoms."
+  },
+  {
+    "id": "fitb-742",
+    "difficulty": "medium",
+    "sentence": "Air filters trap nearly every microscopic dust {{blank}} floating inside the clean room before sensitive microchip assembly begins.",
+    "blank": {
+      "word": "particle",
+      "prefix": "part"
+    },
+    "explanation": "A particle is an extremely tiny piece of matter such as dust, smoke, or atom."
+  },
+  {
+    "id": "fitb-743",
+    "difficulty": "medium",
+    "sentence": "The biologist placed each preserved butterfly {{blank}} inside a sealed glass case labeled with its exact collection date.",
+    "blank": {
+      "word": "specimen",
+      "prefix": "spec"
+    },
+    "explanation": "A specimen is a single sample of a plant, animal, or mineral gathered for study."
+  },
+  {
+    "id": "fitb-744",
+    "difficulty": "medium",
+    "sentence": "Although some {{blank}} cause food poisoning, millions of helpful ones live peacefully inside our intestines aiding proper digestion.",
+    "blank": {
+      "word": "bacteria",
+      "prefix": "bact"
+    },
+    "explanation": "Bacteria are tiny single-celled living things found almost everywhere on Earth and inside bodies."
+  },
+  {
+    "id": "fitb-745",
+    "difficulty": "medium",
+    "sentence": "Every living {{blank}} from microscopic pond algae to giant blue whales requires energy to grow, heal, and survive.",
+    "blank": {
+      "word": "organism",
+      "prefix": "orga"
+    },
+    "explanation": "An organism is any complete individual living creature such as a plant, animal, or microbe."
+  },
+  {
+    "id": "fitb-746",
+    "difficulty": "medium",
+    "sentence": "Identical twins share nearly the same {{blank}} code inherited directly from both biological parents at the moment of conception.",
+    "blank": {
+      "word": "genetic",
+      "prefix": "gen"
+    },
+    "explanation": "Genetic means relating to genes or inherited biological traits passed from parents to their children."
+  },
+  {
+    "id": "fitb-747",
+    "difficulty": "medium",
+    "sentence": "Before running trials in the field, researchers formulate a clear, testable {{blank}} predicting how plants will respond to shade.",
+    "blank": {
+      "word": "hypothesis",
+      "prefix": "hypot"
+    },
+    "explanation": "A hypothesis is a proposed testable explanation made before experiments to guide systematic scientific investigation."
+  },
+  {
+    "id": "fitb-748",
+    "difficulty": "medium",
+    "sentence": "Students designed a controlled {{blank}} comparing bean growth under red lamps, blue lamps, and natural window sunlight daily.",
+    "blank": {
+      "word": "experiment",
+      "prefix": "exper"
+    },
+    "explanation": "An experiment is a carefully planned test performed to discover facts or prove an idea."
+  },
+  {
+    "id": "fitb-749",
+    "difficulty": "medium",
+    "sentence": "All chemists must wear protective goggles and gloves while handling sharp glassware inside the busy university research {{blank}}.",
+    "blank": {
+      "word": "laboratory",
+      "prefix": "labor"
+    },
+    "explanation": "A laboratory is a specialized room equipped with tools for conducting controlled scientific tests safely."
+  },
+  {
+    "id": "fitb-750",
+    "difficulty": "medium",
+    "sentence": "Using a powerful optical {{blank}} allowed the biology student to observe dividing onion cells clearly on the slide.",
+    "blank": {
+      "word": "microscope",
+      "prefix": "micro"
+    },
+    "explanation": "A microscope is a scientific instrument using lenses to magnify objects too small to see."
+  },
+  {
+    "id": "fitb-751",
+    "difficulty": "medium",
+    "sentence": "Thick lead walls shield hospital staff from excess X-ray {{blank}} emitted whenever imaging machines scan broken bones.",
+    "blank": {
+      "word": "radiation",
+      "prefix": "radi"
+    },
+    "explanation": "Radiation is invisible energy traveling as waves or moving particles from a physical source outward."
+  },
+  {
+    "id": "fitb-752",
+    "difficulty": "medium",
+    "sentence": "Shallow rainwater puddles slowly {{blank}} into invisible vapor once warm afternoon sunlight heats the dark asphalt parking lot.",
+    "blank": {
+      "word": "evaporate",
+      "prefix": "evap"
+    },
+    "explanation": "To evaporate means to turn from a liquid state into gas through warmth or airflow."
+  },
+  {
+    "id": "fitb-753",
+    "difficulty": "medium",
+    "sentence": "Warm humid air hits the icy glass windowpane and causes tiny droplets of moisture to {{blank}} into fog.",
+    "blank": {
+      "word": "condense",
+      "prefix": "cond"
+    },
+    "explanation": "To condense means to change from a gas into liquid drops when temperature falls rapidly."
+  },
+  {
+    "id": "fitb-754",
+    "difficulty": "medium",
+    "sentence": "Stirring hot tea vigorously helps a spoonful of white sugar crystals {{blank}} completely until none remain visible below.",
+    "blank": {
+      "word": "dissolve",
+      "prefix": "diss"
+    },
+    "explanation": "To dissolve means to mix a solid completely into a liquid so it disappears evenly."
+  },
+  {
+    "id": "fitb-755",
+    "difficulty": "medium",
+    "sentence": "Earth's invisible {{blank}} field guides migrating birds and turns every handheld compass needle reliably toward the far north.",
+    "blank": {
+      "word": "magnetic",
+      "prefix": "magn"
+    },
+    "explanation": "Magnetic describes an invisible pulling or pushing force produced by magnets, iron, or electrical currents."
+  },
+  {
+    "id": "fitb-756",
+    "difficulty": "medium",
+    "sentence": "Physics students calculate the downward {{blank}} of a falling stone by dividing distance traveled by elapsed seconds.",
+    "blank": {
+      "word": "velocity",
+      "prefix": "velo"
+    },
+    "explanation": "Velocity measures how fast an object moves along with the exact direction of its motion."
+  },
+  {
+    "id": "fitb-757",
+    "difficulty": "medium",
+    "sentence": "Solid iron sinks rapidly in water because the metal has a far higher {{blank}} than the surrounding liquid.",
+    "blank": {
+      "word": "density",
+      "prefix": "den"
+    },
+    "explanation": "Density describes how tightly packed matter is inside a given volume of a physical substance."
+  },
+  {
+    "id": "fitb-758",
+    "difficulty": "medium",
+    "sentence": "Almost all of an atom's mass sits tightly packed inside the dense central {{blank}} holding protons and neutrons.",
+    "blank": {
+      "word": "nucleus",
+      "prefix": "nuc"
+    },
+    "explanation": "The nucleus is the dense central core of an atom or a living biological cell."
+  },
+  {
+    "id": "fitb-759",
+    "difficulty": "medium",
+    "sentence": "Gold is a pure chemical {{blank}} that cannot be broken down into simpler substances using ordinary chemical reactions.",
+    "blank": {
+      "word": "element",
+      "prefix": "ele"
+    },
+    "explanation": "An element is a pure substance made entirely of one unique type of single atom."
+  },
+  {
+    "id": "fitb-760",
+    "difficulty": "medium",
+    "sentence": "Table salt is a stable chemical {{blank}} formed when reactive sodium metal bonds tightly with greenish chlorine gas.",
+    "blank": {
+      "word": "compound",
+      "prefix": "comp"
+    },
+    "explanation": "A compound is a substance formed when two or more different chemical elements join together."
+  },
+  {
+    "id": "fitb-761",
+    "difficulty": "medium",
+    "sentence": "Clearing ancient cedar forests destroys the natural nesting {{blank}} needed by rare owls and tiny woodland squirrels.",
+    "blank": {
+      "word": "habitat",
+      "prefix": "hab"
+    },
+    "explanation": "A habitat is the specific natural environment where a particular animal or plant normally lives."
+  },
+  {
+    "id": "fitb-762",
+    "difficulty": "medium",
+    "sentence": "Coral reefs form a fragile underwater {{blank}} where thousands of fish, plants, and tiny creatures depend on one another.",
+    "blank": {
+      "word": "ecosystem",
+      "prefix": "ecos"
+    },
+    "explanation": "An ecosystem is a connected community of living things interacting closely with their physical surroundings."
+  },
+  {
+    "id": "fitb-763",
+    "difficulty": "medium",
+    "sentence": "Botanists exploring the remote valley documented a previously unknown {{blank}} of wild orchid growing on wet limestone cliffs.",
+    "blank": {
+      "word": "species",
+      "prefix": "spe"
+    },
+    "explanation": "A species is a distinct group of similar living creatures capable of breeding naturally together."
+  },
+  {
+    "id": "fitb-764",
+    "difficulty": "medium",
+    "sentence": "The gray wolf acts as a crucial apex {{blank}} that helps keep wild deer herds healthy and balanced.",
+    "blank": {
+      "word": "predator",
+      "prefix": "pred"
+    },
+    "explanation": "A predator is an animal that hunts, catches, and eats other animals for natural survival."
+  },
+  {
+    "id": "fitb-765",
+    "difficulty": "medium",
+    "sentence": "Honeybees fly between bright orchard blossoms to naturally {{blank}} apple trees so heavy fruit can grow each autumn.",
+    "blank": {
+      "word": "pollinate",
+      "prefix": "poll"
+    },
+    "explanation": "To pollinate means to transfer fine powdery grains between flowers so plants can produce seeds."
+  },
+  {
+    "id": "fitb-766",
+    "difficulty": "medium",
+    "sentence": "Strict international laws ban hunting the snow leopard because it remains critically {{blank}} across rugged Asian mountain ranges.",
+    "blank": {
+      "word": "endangered",
+      "prefix": "endan"
+    },
+    "explanation": "Endangered describes a plant or animal group facing a very serious risk of disappearing forever."
+  },
+  {
+    "id": "fitb-767",
+    "difficulty": "medium",
+    "sentence": "Conservationists build protected breeding centers to rescue rare island birds from permanent global {{blank}} caused by introduced rats.",
+    "blank": {
+      "word": "extinction",
+      "prefix": "extin"
+    },
+    "explanation": "Extinction happens when the very last living member of a species dies out completely."
+  },
+  {
+    "id": "fitb-768",
+    "difficulty": "medium",
+    "sentence": "Every autumn, millions of monarch butterflies begin a remarkable southbound {{blank}} flying thousands of miles toward warmer forests.",
+    "blank": {
+      "word": "migration",
+      "prefix": "migr"
+    },
+    "explanation": "Migration is the regular seasonal journey animals make moving between distant breeding and feeding regions."
+  },
+  {
+    "id": "fitb-769",
+    "difficulty": "medium",
+    "sentence": "Each coastal {{blank}} acts like a giant natural sponge absorbing heavy floodwater while sheltering nesting cranes and frogs.",
+    "blank": {
+      "word": "wetland",
+      "prefix": "wet"
+    },
+    "explanation": "A wetland is low land permanently or seasonally saturated with water supporting specialized aquatic life."
+  },
+  {
+    "id": "fitb-770",
+    "difficulty": "medium",
+    "sentence": "Thick emerald branches interlock high above the rainforest floor to form a shaded {{blank}} teeming with chattering monkeys.",
+    "blank": {
+      "word": "canopy",
+      "prefix": "can"
+    },
+    "explanation": "The canopy is the dense upper layer of treetops forming a leafy roof over forests."
+  },
+  {
+    "id": "fitb-771",
+    "difficulty": "medium",
+    "sentence": "Barn owls are strictly {{blank}} hunters that sleep quietly inside barns by day and soar silently after sunset.",
+    "blank": {
+      "word": "nocturnal",
+      "prefix": "noct"
+    },
+    "explanation": "Nocturnal describes animals that remain most active at night while resting through bright daylight hours."
+  },
+  {
+    "id": "fitb-772",
+    "difficulty": "medium",
+    "sentence": "Planted bean seeds need warm soil and gentle moisture before they swell and finally {{blank}} into green sprouts.",
+    "blank": {
+      "word": "germinate",
+      "prefix": "germ"
+    },
+    "explanation": "To germinate means for a dormant seed to start sprouting roots and leaves under moisture."
+  },
+  {
+    "id": "fitb-773",
+    "difficulty": "medium",
+    "sentence": "Deep tree roots anchor steep slopes firmly and prevent heavy spring storms from causing severe soil {{blank}}.",
+    "blank": {
+      "word": "erosion",
+      "prefix": "ero"
+    },
+    "explanation": "Erosion is the gradual wearing away of soil or rock by wind, rain, or rivers."
+  },
+  {
+    "id": "fitb-774",
+    "difficulty": "medium",
+    "sentence": "Farmers spread organic nitrogen-rich {{blank}} across depleted wheat fields to replenish soil nutrients before planting new spring crops.",
+    "blank": {
+      "word": "fertilizer",
+      "prefix": "ferti"
+    },
+    "explanation": "Fertilizer is a natural or chemical substance added to soil to help growing crops thrive."
+  },
+  {
+    "id": "fitb-775",
+    "difficulty": "medium",
+    "sentence": "Spraying chemical {{blank}} near flowering hedgerows can unintentionally harm beneficial beetles and butterflies alongside destructive crop-eating insects.",
+    "blank": {
+      "word": "pesticide",
+      "prefix": "pest"
+    },
+    "explanation": "A pesticide is a chemical spray used to kill insects or weeds that damage crops."
+  },
+  {
+    "id": "fitb-776",
+    "difficulty": "medium",
+    "sentence": "Park rangers regularly pull up {{blank}} weeds that arrived from distant continents and rapidly crowd out native grasses.",
+    "blank": {
+      "word": "invasive",
+      "prefix": "inva"
+    },
+    "explanation": "Invasive describes a non-native organism that spreads aggressively and harms existing local plants or animals."
+  },
+  {
+    "id": "fitb-777",
+    "difficulty": "medium",
+    "sentence": "Because it hatches underwater with gills yet breathes air as an adult, the frog is a classic {{blank}}.",
+    "blank": {
+      "word": "amphibian",
+      "prefix": "amph"
+    },
+    "explanation": "An amphibian is a cold-blooded animal capable of living both in water and on land."
+  },
+  {
+    "id": "fitb-778",
+    "difficulty": "medium",
+    "sentence": "The giant panda is primarily a peaceful {{blank}} that spends twelve hours daily chewing crisp green bamboo shoots.",
+    "blank": {
+      "word": "herbivore",
+      "prefix": "herb"
+    },
+    "explanation": "A herbivore is an animal that feeds strictly on plants, leaves, seeds, or wild grasses."
+  },
+  {
+    "id": "fitb-779",
+    "difficulty": "medium",
+    "sentence": "Low-flow showerheads allow apartment buildings to {{blank}} thousands of gallons of clean drinking water throughout each dry summer.",
+    "blank": {
+      "word": "conserve",
+      "prefix": "cons"
+    },
+    "explanation": "To conserve means to protect and use limited natural resources carefully without unnecessary wasteful loss."
+  },
+  {
+    "id": "fitb-780",
+    "difficulty": "medium",
+    "sentence": "Oceanographers study {{blank}} life along rocky tide pools, monitoring starfish, kelp beds, and tiny crabs affected by waves.",
+    "blank": {
+      "word": "marine",
+      "prefix": "mar"
+    },
+    "explanation": "Marine refers to anything connected with the salty seas, oceans, and organisms living inside them."
+  },
+  {
+    "id": "fitb-781",
+    "difficulty": "medium",
+    "sentence": "Engineers installed offshore wind farms to generate clean {{blank}} electricity without burning finite deposits of coal or gas.",
+    "blank": {
+      "word": "renewable",
+      "prefix": "rene"
+    },
+    "explanation": "Renewable describes natural energy sources like wind or sunlight that replenish themselves continuously over time."
+  },
+  {
+    "id": "fitb-782",
+    "difficulty": "medium",
+    "sentence": "Months without significant rain caused a devastating {{blank}} that dried out village wells and withered entire corn harvests.",
+    "blank": {
+      "word": "drought",
+      "prefix": "dro"
+    },
+    "explanation": "A drought is a long period of unusually dry weather creating severe regional water shortages."
+  },
+  {
+    "id": "fitb-783",
+    "difficulty": "medium",
+    "sentence": "Each aging diesel truck releases a measurable toxic {{blank}} of dark smoke during steep morning highway climbs.",
+    "blank": {
+      "word": "emission",
+      "prefix": "emis"
+    },
+    "explanation": "An emission is a release of gas, smoke, or heat into surrounding outdoor air."
+  },
+  {
+    "id": "fitb-784",
+    "difficulty": "medium",
+    "sentence": "Satellites reveal that the massive mountain {{blank}} has melted back several hundred meters over the past two decades.",
+    "blank": {
+      "word": "glacier",
+      "prefix": "gla"
+    },
+    "explanation": "A glacier is a huge slowly moving river of compressed ice formed across cold mountains."
+  },
+  {
+    "id": "fitb-785",
+    "difficulty": "medium",
+    "sentence": "Factory smokestacks must pass through special scrubbers that trap sulfur dioxide and every other airborne {{blank}} before release.",
+    "blank": {
+      "word": "pollutant",
+      "prefix": "poll"
+    },
+    "explanation": "A pollutant is a harmful chemical or waste substance that makes air, water, or soil dirty."
+  },
+  {
+    "id": "fitb-786",
+    "difficulty": "medium",
+    "sentence": "Modern forestry companies harvest timber in a {{blank}} way by replanting young saplings to match every tree cut.",
+    "blank": {
+      "word": "sustainable",
+      "prefix": "susta"
+    },
+    "explanation": "Sustainable means operating in a balanced way that avoids permanently exhausting important natural resources later."
+  },
+  {
+    "id": "fitb-787",
+    "difficulty": "medium",
+    "sentence": "Most neighborhoods provide separate blue bins so residents can easily {{blank}} glass bottles, aluminum cans, and clean cardboard.",
+    "blank": {
+      "word": "recycle",
+      "prefix": "rec"
+    },
+    "explanation": "To recycle means to process used materials into brand-new useful items instead of discarding them."
+  },
+  {
+    "id": "fitb-788",
+    "difficulty": "medium",
+    "sentence": "Gardeners collect apple peels, coffee grounds, and autumn leaves to create rich homemade {{blank}} for hungry vegetable beds.",
+    "blank": {
+      "word": "compost",
+      "prefix": "com"
+    },
+    "explanation": "Compost is decayed organic kitchen and garden waste transformed into dark fertile soil enrichment material."
+  },
+  {
+    "id": "fitb-789",
+    "difficulty": "medium",
+    "sentence": "Expanding curbside composting sharply reduces the amount of heavy food scraps trucked daily to the crowded county {{blank}}.",
+    "blank": {
+      "word": "landfill",
+      "prefix": "land"
+    },
+    "explanation": "A landfill is a designated outdoor site where solid household garbage gets buried beneath soil."
+  },
+  {
+    "id": "fitb-790",
+    "difficulty": "medium",
+    "sentence": "High on the windy ridge, each towering white {{blank}} spins smoothly to convert passing breezes into household power.",
+    "blank": {
+      "word": "turbine",
+      "prefix": "tur"
+    },
+    "explanation": "A turbine is a rotating machine with blades spun by wind, water, or steam energy."
+  },
+  {
+    "id": "fitb-791",
+    "difficulty": "medium",
+    "sentence": "Rising levels of heat-trapping gases inside Earth's protective {{blank}} slowly push average global temperatures steadily upward each decade.",
+    "blank": {
+      "word": "atmosphere",
+      "prefix": "atmos"
+    },
+    "explanation": "The atmosphere is the thick blanket of protective gases surrounding Earth and supporting breathing life."
+  },
+  {
+    "id": "fitb-792",
+    "difficulty": "medium",
+    "sentence": "Unlike daily afternoon weather changes, regional {{blank}} describes long-term patterns of temperature, humidity, and seasonal storms spanning decades.",
+    "blank": {
+      "word": "climate",
+      "prefix": "cli"
+    },
+    "explanation": "Climate refers to the average long-term weather conditions typical of a specific geographic area overall."
+  },
+  {
+    "id": "fitb-793",
+    "difficulty": "medium",
+    "sentence": "Farmers measured total spring {{blank}} using simple glass gauges mounted carefully on wooden fence posts near the barn.",
+    "blank": {
+      "word": "rainfall",
+      "prefix": "rain"
+    },
+    "explanation": "Rainfall is the total measurable quantity of rain landing on an area over specific periods."
+  },
+  {
+    "id": "fitb-794",
+    "difficulty": "medium",
+    "sentence": "Adding thick fiberglass wool inside attic walls helps {{blank}} older homes so winter furnaces burn far less fuel.",
+    "blank": {
+      "word": "insulate",
+      "prefix": "insu"
+    },
+    "explanation": "To insulate means to cover a building or object so heat cannot escape easily outside."
+  },
+  {
+    "id": "fitb-795",
+    "difficulty": "medium",
+    "sentence": "Leaking underground fuel tanks can quietly {{blank}} nearby village wells, leaving drinking water unsafe for human consumption.",
+    "blank": {
+      "word": "contaminate",
+      "prefix": "conta"
+    },
+    "explanation": "To contaminate means to make water, food, or soil impure by adding dangerous harmful substances."
+  },
+  {
+    "id": "fitb-796",
+    "difficulty": "medium",
+    "sentence": "Old paint cans, mercury batteries, and strong cleaning solvents require safe disposal at a licensed {{blank}} waste facility.",
+    "blank": {
+      "word": "hazardous",
+      "prefix": "haza"
+    },
+    "explanation": "Hazardous describes materials or conditions that pose serious danger to human health or surrounding nature."
+  },
+  {
+    "id": "fitb-797",
+    "difficulty": "medium",
+    "sentence": "Thawing Arctic peatlands release trapped {{blank}}, a potent greenhouse gas that warms Earth faster than carbon dioxide initially.",
+    "blank": {
+      "word": "methane",
+      "prefix": "met"
+    },
+    "explanation": "Methane is a colorless flammable greenhouse gas released by wetlands, livestock digestion, and natural gas."
+  },
+  {
+    "id": "fitb-798",
+    "difficulty": "medium",
+    "sentence": "Heavy downpours sweep spilled motor oil across concrete streets, sending polluted storm {{blank}} straight into local fishing streams.",
+    "blank": {
+      "word": "runoff",
+      "prefix": "run"
+    },
+    "explanation": "Runoff is excess rainwater that flows over land surfaces carrying dirt or chemicals into waterways."
+  },
+  {
+    "id": "fitb-799",
+    "difficulty": "medium",
+    "sentence": "City cooling centers stayed open past midnight during the week-long {{blank}} while afternoon thermometers climbed past forty degrees.",
+    "blank": {
+      "word": "heatwave",
+      "prefix": "heat"
+    },
+    "explanation": "A heatwave is an extended spell of unusually hot weather lasting several consecutive summer days."
+  },
+  {
+    "id": "fitb-800",
+    "difficulty": "medium",
+    "sentence": "Every July, warm ocean winds bring the annual {{blank}} season, drenching parched farmland with weeks of steady downpours.",
+    "blank": {
+      "word": "monsoon",
+      "prefix": "mon"
+    },
+    "explanation": "A monsoon is a major seasonal wind pattern bringing heavy recurring rainfall across tropical regions."
+  },
+  {
+    "id": "fitb-801",
+    "difficulty": "medium",
+    "sentence": "The school board updated the science {{blank}} to include more hands-on laboratory projects for high school students.",
+    "blank": {
+      "word": "curriculum",
+      "prefix": "curri"
+    },
+    "explanation": "Curriculum means the full set of subjects and courses taught within a school or educational program."
+  },
+  {
+    "id": "fitb-802",
+    "difficulty": "medium",
+    "sentence": "On the first day of class, the professor distributed a detailed {{blank}} listing every reading and exam date.",
+    "blank": {
+      "word": "syllabus",
+      "prefix": "syll"
+    },
+    "explanation": "Syllabus refers to the written outline showing the schedule, topics, and requirements for one specific course."
+  },
+  {
+    "id": "fitb-803",
+    "difficulty": "medium",
+    "sentence": "Graduate students met every Thursday afternoon for a small {{blank}} where they debated recent educational policy reforms.",
+    "blank": {
+      "word": "seminar",
+      "prefix": "sem"
+    },
+    "explanation": "Seminar describes an interactive class where a small group discusses specialized topics with an instructor."
+  },
+  {
+    "id": "fitb-804",
+    "difficulty": "medium",
+    "sentence": "Many families save for years so their children can afford university {{blank}} without taking on heavy debt.",
+    "blank": {
+      "word": "tuition",
+      "prefix": "tui"
+    },
+    "explanation": "Tuition is the fee charged by a college, university, or private school for classroom instruction."
+  },
+  {
+    "id": "fitb-805",
+    "difficulty": "medium",
+    "sentence": "Community volunteers launched an evening reading campaign to improve adult {{blank}} rates across the rural district.",
+    "blank": {
+      "word": "literacy",
+      "prefix": "lite"
+    },
+    "explanation": "Literacy refers to the ability to read and write effectively, which the evening campaign aims to strengthen."
+  },
+  {
+    "id": "fitb-806",
+    "difficulty": "medium",
+    "sentence": "After completing all required coursework and passing the final exams, Elena proudly framed her nursing {{blank}}.",
+    "blank": {
+      "word": "diploma",
+      "prefix": "dip"
+    },
+    "explanation": "Diploma means the official document awarded by an educational institution certifying that a student completed a program."
+  },
+  {
+    "id": "fitb-807",
+    "difficulty": "medium",
+    "sentence": "Admission committees review both extracurricular achievements and strong {{blank}} performance when selecting incoming university freshmen.",
+    "blank": {
+      "word": "academic",
+      "prefix": "acad"
+    },
+    "explanation": "Academic describes anything connected to formal schooling, scholarly study, or classroom grades and coursework."
+  },
+  {
+    "id": "fitb-808",
+    "difficulty": "medium",
+    "sentence": "Most engineering students expect to {{blank}} from the four-year program with practical internship experience and solid job offers.",
+    "blank": {
+      "word": "graduate",
+      "prefix": "grad"
+    },
+    "explanation": "Graduate as a verb means to finish a degree or course of study successfully at a school."
+  },
+  {
+    "id": "fitb-809",
+    "difficulty": "medium",
+    "sentence": "Incoming exchange students must {{blank}} in at least three lecture courses before the Friday registration deadline closes.",
+    "blank": {
+      "word": "enroll",
+      "prefix": "enr"
+    },
+    "explanation": "Enroll means to officially sign up or register yourself as a participant in a class or school."
+  },
+  {
+    "id": "fitb-810",
+    "difficulty": "medium",
+    "sentence": "Parents arranged private after-school math {{blank}} so their son could catch up before his midterm exams.",
+    "blank": {
+      "word": "tutoring",
+      "prefix": "tuto"
+    },
+    "explanation": "Tutoring refers to private or small-group academic coaching that helps a student master difficult school subjects."
+  },
+  {
+    "id": "fitb-811",
+    "difficulty": "medium",
+    "sentence": "The regional center offers {{blank}} training in welding, carpentry, and electrical repair for students entering skilled trades.",
+    "blank": {
+      "word": "vocational",
+      "prefix": "vocat"
+    },
+    "explanation": "Vocational describes practical education designed to prepare learners for a specific trade, craft, or career path."
+  },
+  {
+    "id": "fitb-812",
+    "difficulty": "medium",
+    "sentence": "A supportive faculty {{blank}} guided the young chemist through fellowship applications and her first conference presentation.",
+    "blank": {
+      "word": "mentor",
+      "prefix": "men"
+    },
+    "explanation": "Mentor means an experienced advisor who offers steady guidance, feedback, and encouragement to someone less experienced."
+  },
+  {
+    "id": "fitb-813",
+    "difficulty": "medium",
+    "sentence": "Because of her outstanding essays and volunteer work, Nadia received a full {{blank}} covering all campus expenses.",
+    "blank": {
+      "word": "scholarship",
+      "prefix": "schol"
+    },
+    "explanation": "Scholarship is financial aid awarded to a student on the basis of achievement or merit for schooling."
+  },
+  {
+    "id": "fitb-814",
+    "difficulty": "medium",
+    "sentence": "The university hired six new {{blank}} members to expand its growing departments of history and foreign languages.",
+    "blank": {
+      "word": "faculty",
+      "prefix": "fac"
+    },
+    "explanation": "Faculty refers collectively to the professors, lecturers, and teaching staff who work at a university or college."
+  },
+  {
+    "id": "fitb-815",
+    "difficulty": "medium",
+    "sentence": "After five years of archival work, Daniel finally defended his doctoral {{blank}} before a panel of professors.",
+    "blank": {
+      "word": "dissertation",
+      "prefix": "disser"
+    },
+    "explanation": "Dissertation means a long, original research paper written and defended to earn an advanced university degree."
+  },
+  {
+    "id": "fitb-816",
+    "difficulty": "medium",
+    "sentence": "Teachers use an oral presentation as an alternative {{blank}} to evaluate how clearly students explain complex ideas.",
+    "blank": {
+      "word": "assessment",
+      "prefix": "asses"
+    },
+    "explanation": "Assessment is a formal test or task used by educators to measure a student's learning and understanding."
+  },
+  {
+    "id": "fitb-817",
+    "difficulty": "medium",
+    "sentence": "Each student submitted an annotated {{blank}} listing ten reliable sources for the history essay.",
+    "blank": {
+      "word": "bibliography",
+      "prefix": "biblio"
+    },
+    "explanation": "A bibliography is an organized list of books and articles cited in a paper."
+  },
+  {
+    "id": "fitb-818",
+    "difficulty": "medium",
+    "sentence": "Every direct quotation in your term paper needs a proper {{blank}} identifying the original author and page.",
+    "blank": {
+      "word": "citation",
+      "prefix": "cita"
+    },
+    "explanation": "Citation is a formal reference pointing readers to the exact published source of quoted ideas or data."
+  },
+  {
+    "id": "fitb-819",
+    "difficulty": "medium",
+    "sentence": "Her study on primary classrooms was accepted by a respected peer-reviewed {{blank}} read by educators worldwide.",
+    "blank": {
+      "word": "journal",
+      "prefix": "jou"
+    },
+    "explanation": "Journal refers to a periodic scholarly publication that features vetted research articles within a particular field."
+  },
+  {
+    "id": "fitb-820",
+    "difficulty": "medium",
+    "sentence": "Historians spent weeks examining fragile letters stored inside the national {{blank}} to reconstruct nineteenth-century trade routes.",
+    "blank": {
+      "word": "archive",
+      "prefix": "arc"
+    },
+    "explanation": "Archive means a curated collection of historical documents and records preserved in a secure facility for study."
+  },
+  {
+    "id": "fitb-821",
+    "difficulty": "medium",
+    "sentence": "Tourists admired the curved stone {{blank}} connecting the sunlit courtyard to the garden.",
+    "blank": {
+      "word": "archway",
+      "prefix": "arc"
+    },
+    "explanation": "An archway is a curved opening or passage framed by stone or brick."
+  },
+  {
+    "id": "fitb-822",
+    "difficulty": "medium",
+    "sentence": "Readers can scan the short {{blank}} at the top of the paper to grasp its main conclusions quickly.",
+    "blank": {
+      "word": "abstract",
+      "prefix": "abst"
+    },
+    "explanation": "Abstract is a brief summary placed before an academic article outlining its purpose, approach, and key results."
+  },
+  {
+    "id": "fitb-823",
+    "difficulty": "medium",
+    "sentence": "Grant reviewers questioned whether the team's survey {{blank}} could reliably measure opinions across three different age groups.",
+    "blank": {
+      "word": "methodology",
+      "prefix": "metho"
+    },
+    "explanation": "Methodology refers to the organized system of procedures and techniques researchers use to conduct a study."
+  },
+  {
+    "id": "fitb-824",
+    "difficulty": "medium",
+    "sentence": "Detailed diagrams help the author {{blank}} how early printing presses gradually changed reading habits across European cities.",
+    "blank": {
+      "word": "illustrate",
+      "prefix": "illus"
+    },
+    "explanation": "Illustrate means to clarify or explain an idea clearly by providing examples, pictures, or visual diagrams."
+  },
+  {
+    "id": "fitb-825",
+    "difficulty": "medium",
+    "sentence": "The translator added an explanatory {{blank}} at the bottom of the page to clarify an outdated idiom.",
+    "blank": {
+      "word": "footnote",
+      "prefix": "foot"
+    },
+    "explanation": "Footnote is an extra remark or source reference printed at the bottom edge of a book page."
+  },
+  {
+    "id": "fitb-826",
+    "difficulty": "medium",
+    "sentence": "Scholars carefully {{blank}} medieval manuscripts by writing brief explanations and cross-references along the wide outer margins.",
+    "blank": {
+      "word": "annotate",
+      "prefix": "anno"
+    },
+    "explanation": "Annotate means to add explanatory comments or critical remarks directly onto a text, document, or passage."
+  },
+  {
+    "id": "fitb-827",
+    "difficulty": "medium",
+    "sentence": "After collecting four hundred student questionnaires, the researchers used statistical software to {{blank}} patterns in the responses.",
+    "blank": {
+      "word": "analyze",
+      "prefix": "ana"
+    },
+    "explanation": "Analyze means to examine complex data or information closely in order to uncover meaningful patterns and insights."
+  },
+  {
+    "id": "fitb-828",
+    "difficulty": "medium",
+    "sentence": "Librarians worked for two summers to {{blank}} a searchable catalog listing every rare map in the basement.",
+    "blank": {
+      "word": "compile",
+      "prefix": "com"
+    },
+    "explanation": "Compile means to gather scattered items, records, or facts together and organize them into a single resource."
+  },
+  {
+    "id": "fitb-829",
+    "difficulty": "medium",
+    "sentence": "Before publishing the biography, editors checked primary census records to {{blank}} every birth date and hometown listed.",
+    "blank": {
+      "word": "verify",
+      "prefix": "ver"
+    },
+    "explanation": "Verify means to confirm that a specific claim, date, or fact is accurate using reliable evidence."
+  },
+  {
+    "id": "fitb-830",
+    "difficulty": "medium",
+    "sentence": "The museum director favors {{blank}} writing that balances rigorous evidence with prose clear enough for general visitors.",
+    "blank": {
+      "word": "scholarly",
+      "prefix": "scho"
+    },
+    "explanation": "Scholarly describes careful, well-researched work produced according to high academic standards by knowledgeable experts."
+  },
+  {
+    "id": "fitb-831",
+    "difficulty": "medium",
+    "sentence": "Extra interview transcripts and raw survey tables are placed in a separate {{blank}} at the end of the report.",
+    "blank": {
+      "word": "appendix",
+      "prefix": "appe"
+    },
+    "explanation": "Appendix refers to supplementary material attached at the back of a book or formal research report."
+  },
+  {
+    "id": "fitb-832",
+    "difficulty": "medium",
+    "sentence": "Preserving wooden temples and folk songs helps communities protect their cultural {{blank}} for curious future generations.",
+    "blank": {
+      "word": "heritage",
+      "prefix": "heri"
+    },
+    "explanation": "Heritage means the valued traditions, monuments, and cultural practices handed down from earlier generations to the present."
+  },
+  {
+    "id": "fitb-833",
+    "difficulty": "medium",
+    "sentence": "Grandparents still pass down regional {{blank}} filled with clever trickster tales and moral lessons about village life.",
+    "blank": {
+      "word": "folklore",
+      "prefix": "folk"
+    },
+    "explanation": "Folklore refers to the traditional stories, myths, beliefs, and sayings shared orally within a cultural group."
+  },
+  {
+    "id": "fitb-834",
+    "difficulty": "medium",
+    "sentence": "Travelers visiting traditional tea houses should learn basic local {{blank}} such as waiting politely before pouring drinks.",
+    "blank": {
+      "word": "etiquette",
+      "prefix": "etiq"
+    },
+    "explanation": "Etiquette means the accepted code of polite manners and respectful social behavior in a particular setting."
+  },
+  {
+    "id": "fitb-835",
+    "difficulty": "medium",
+    "sentence": "Every spring, thousands of faithful travelers make a long {{blank}} on foot to the hilltop shrine overlooking the valley.",
+    "blank": {
+      "word": "pilgrimage",
+      "prefix": "pilgr"
+    },
+    "explanation": "Pilgrimage describes a meaningful journey undertaken to a sacred shrine or place of deep cultural importance."
+  },
+  {
+    "id": "fitb-836",
+    "difficulty": "medium",
+    "sentence": "The graduation {{blank}} took place in the sunlit courtyard where elders blessed each student with flower garlands.",
+    "blank": {
+      "word": "ceremony",
+      "prefix": "cere"
+    },
+    "explanation": "Ceremony means a formal public event performed according to established customs to mark an important occasion."
+  },
+  {
+    "id": "fitb-837",
+    "difficulty": "medium",
+    "sentence": "Although everyone in the country shares one official language, island residents speak a distinctive coastal {{blank}}.",
+    "blank": {
+      "word": "dialect",
+      "prefix": "dia"
+    },
+    "explanation": "Dialect refers to a regional variety of a language featuring its own pronunciation, vocabulary, and grammar patterns."
+  },
+  {
+    "id": "fitb-838",
+    "difficulty": "medium",
+    "sentence": "Visitors flocked to the night market eager to sample traditional regional {{blank}} prepared with fragrant mountain spices.",
+    "blank": {
+      "word": "cuisine",
+      "prefix": "cui"
+    },
+    "explanation": "Cuisine means a distinctive style of cooking and dishes associated with a specific country, region, or culture."
+  },
+  {
+    "id": "fitb-839",
+    "difficulty": "medium",
+    "sentence": "Family albums trace the journeys of every {{blank}} who crossed the ocean more than a hundred years ago.",
+    "blank": {
+      "word": "ancestor",
+      "prefix": "ance"
+    },
+    "explanation": "Ancestor refers to a forebear from earlier generations of a family line from whom someone descends."
+  },
+  {
+    "id": "fitb-840",
+    "difficulty": "medium",
+    "sentence": "Lighting lanterns by the river has become an annual autumn {{blank}} honoring loved ones who passed away.",
+    "blank": {
+      "word": "ritual",
+      "prefix": "rit"
+    },
+    "explanation": "Ritual means a symbolic action or sequence of actions repeated regularly during cultural or personal observances."
+  },
+  {
+    "id": "fitb-841",
+    "difficulty": "medium",
+    "sentence": "Local artisans still weave bright wool blankets using {{blank}} wooden looms passed down through five generations.",
+    "blank": {
+      "word": "traditional",
+      "prefix": "tradi"
+    },
+    "explanation": "Traditional describes practices, tools, or styles maintained over a long period within a family or community."
+  },
+  {
+    "id": "fitb-842",
+    "difficulty": "medium",
+    "sentence": "Tour guides in the historic port city are often {{blank}}, switching effortlessly between Spanish, Arabic, and English.",
+    "blank": {
+      "word": "multilingual",
+      "prefix": "multil"
+    },
+    "explanation": "Multilingual describes a person or community able to speak and understand several different languages comfortably."
+  },
+  {
+    "id": "fitb-843",
+    "difficulty": "medium",
+    "sentence": "Climate-controlled vaults help museum technicians {{blank}} delicate silk robes so their bright dyes will not fade quickly.",
+    "blank": {
+      "word": "preserve",
+      "prefix": "pres"
+    },
+    "explanation": "Preserve means to protect something valuable from decay, damage, or loss so it lasts into the future."
+  },
+  {
+    "id": "fitb-844",
+    "difficulty": "medium",
+    "sentence": "Drummers and costumed dancers led the joyful street {{blank}} slowly toward the town square at dusk.",
+    "blank": {
+      "word": "procession",
+      "prefix": "proce"
+    },
+    "explanation": "Procession refers to an orderly line of people marching or moving together in a public celebration."
+  },
+  {
+    "id": "fitb-845",
+    "difficulty": "medium",
+    "sentence": "In this coastal province, it is {{blank}} to remove your shoes immediately before stepping inside a host's home.",
+    "blank": {
+      "word": "customary",
+      "prefix": "cust"
+    },
+    "explanation": "Customary describes behavior that follows the usual, widely expected habits and manners of a particular society."
+  },
+  {
+    "id": "fitb-846",
+    "difficulty": "medium",
+    "sentence": "The bronze {{blank}} in the park fountain depicts three leaping cranes rising smoothly above tangled reeds.",
+    "blank": {
+      "word": "sculpture",
+      "prefix": "scul"
+    },
+    "explanation": "Sculpture means a three-dimensional work of art shaped from materials such as stone, clay, wood, or metal."
+  },
+  {
+    "id": "fitb-847",
+    "difficulty": "medium",
+    "sentence": "This winter the city museum plans to {{blank}} forty rarely seen watercolors borrowed from private European collectors.",
+    "blank": {
+      "word": "exhibit",
+      "prefix": "exh"
+    },
+    "explanation": "Exhibit as a verb means to display artworks or interesting objects publicly for visitors to view and appreciate."
+  },
+  {
+    "id": "fitb-848",
+    "difficulty": "medium",
+    "sentence": "A small independent {{blank}} near the harbor promotes emerging photographers through monthly evening openings and talks.",
+    "blank": {
+      "word": "gallery",
+      "prefix": "gal"
+    },
+    "explanation": "Gallery refers to a room or building dedicated to displaying and sometimes selling visual artworks."
+  },
+  {
+    "id": "fitb-849",
+    "difficulty": "medium",
+    "sentence": "The painter captured the elderly violinist's gentle smile in an expressive oil {{blank}} hung above the staircase.",
+    "blank": {
+      "word": "portrait",
+      "prefix": "port"
+    },
+    "explanation": "Portrait means a painting, drawing, or photograph that depicts a specific person, usually focusing on the face."
+  },
+  {
+    "id": "fitb-850",
+    "difficulty": "medium",
+    "sentence": "Before applying thick layers of acrylic paint, she stretched a fresh linen {{blank}} tightly across the wooden frame.",
+    "blank": {
+      "word": "canvas",
+      "prefix": "can"
+    },
+    "explanation": "Canvas is the strong woven fabric surface mounted on a frame that artists commonly paint upon."
+  },
+  {
+    "id": "fitb-851",
+    "difficulty": "medium",
+    "sentence": "Visitors admired a sweeping {{blank}} painting showing golden wheat fields stretching beneath dramatic storm clouds.",
+    "blank": {
+      "word": "landscape",
+      "prefix": "land"
+    },
+    "explanation": "Landscape refers to an artwork depicting natural outdoor scenery such as mountains, valleys, fields, or coastlines."
+  },
+  {
+    "id": "fitb-852",
+    "difficulty": "medium",
+    "sentence": "Students shaped glossy blue bowls during the afternoon {{blank}} workshop and later fired them inside a kiln.",
+    "blank": {
+      "word": "ceramic",
+      "prefix": "cer"
+    },
+    "explanation": "Ceramic describes objects like pots, bowls, or tiles crafted from clay and permanently hardened by intense heat."
+  },
+  {
+    "id": "fitb-853",
+    "difficulty": "medium",
+    "sentence": "The national orchestra closed its opening night concert with a stirring four-movement {{blank}} featuring booming brass sections.",
+    "blank": {
+      "word": "symphony",
+      "prefix": "symp"
+    },
+    "explanation": "Symphony means a long, complex musical composition written in several movements for a full orchestra."
+  },
+  {
+    "id": "fitb-854",
+    "difficulty": "medium",
+    "sentence": "Actors stayed past midnight for a final dress {{blank}} to time the lighting cues before Friday's premiere.",
+    "blank": {
+      "word": "rehearsal",
+      "prefix": "rehe"
+    },
+    "explanation": "Rehearsal is a scheduled practice session preparing performers, musicians, or actors for a live public show."
+  },
+  {
+    "id": "fitb-855",
+    "difficulty": "medium",
+    "sentence": "Dozens of nervous cellists waited outside the hall hoping to win a seat through the blind {{blank}}.",
+    "blank": {
+      "word": "audition",
+      "prefix": "audi"
+    },
+    "explanation": "Audition means a brief tryout performance that lets directors judge a candidate's artistic skill for a role."
+  },
+  {
+    "id": "fitb-856",
+    "difficulty": "medium",
+    "sentence": "The dance company invited a guest artist to {{blank}} a bold modern piece inspired by ocean tides.",
+    "blank": {
+      "word": "choreograph",
+      "prefix": "chore"
+    },
+    "explanation": "Choreograph means to design and arrange the sequence of movements and steps performed by dancers."
+  },
+  {
+    "id": "fitb-857",
+    "difficulty": "medium",
+    "sentence": "The theater cast stayed late after dinner to {{blank}} the final scene before opening night.",
+    "blank": {
+      "word": "rehearse",
+      "prefix": "rehe"
+    },
+    "explanation": "To rehearse means to practice a play, concert, or speech repeatedly before performing publicly."
+  },
+  {
+    "id": "fitb-858",
+    "difficulty": "medium",
+    "sentence": "Art critics still praise the towering ceiling frescoes as the finest {{blank}} of the painter's long career.",
+    "blank": {
+      "word": "masterpiece",
+      "prefix": "maste"
+    },
+    "explanation": "Masterpiece refers to an extraordinary work of art considered the greatest achievement of a creator's lifetime."
+  },
+  {
+    "id": "fitb-859",
+    "difficulty": "medium",
+    "sentence": "Engineers installed curved wooden ceiling panels to improve the hall's {{blank}} clarity during quiet solo guitar performances.",
+    "blank": {
+      "word": "acoustic",
+      "prefix": "acou"
+    },
+    "explanation": "Acoustic relates to sound properties and how clearly musical notes travel and resonate inside a room."
+  },
+  {
+    "id": "fitb-860",
+    "difficulty": "medium",
+    "sentence": "She retreated to a quiet lakeside cabin for two months to {{blank}} an original piano concerto.",
+    "blank": {
+      "word": "compose",
+      "prefix": "com"
+    },
+    "explanation": "Compose means to create and write down an original piece of music using melody, harmony, and rhythm."
+  },
+  {
+    "id": "fitb-861",
+    "difficulty": "medium",
+    "sentence": "Bright glass tiles form a shimmering geometric {{blank}} across the entire curved floor of the Roman bathhouse.",
+    "blank": {
+      "word": "mosaic",
+      "prefix": "mos"
+    },
+    "explanation": "Mosaic is a decorative picture or pattern created by fitting many small colored tiles or stones together."
+  },
+  {
+    "id": "fitb-862",
+    "difficulty": "medium",
+    "sentence": "Archaeologists gently brushed dried clay off a decorated pottery {{blank}} discovered beside the buried fireplace.",
+    "blank": {
+      "word": "artifact",
+      "prefix": "arti"
+    },
+    "explanation": "Artifact means a physical object made or shaped by humans in the past, valued for historical study."
+  },
+  {
+    "id": "fitb-863",
+    "difficulty": "medium",
+    "sentence": "A tall granite {{blank}} stands in the plaza honoring the firefighters who saved the town in 1912.",
+    "blank": {
+      "word": "monument",
+      "prefix": "monu"
+    },
+    "explanation": "Monument refers to a lasting statue or structure erected to honor and remember an important person or event."
+  },
+  {
+    "id": "fitb-864",
+    "difficulty": "medium",
+    "sentence": "At its height, the sprawling trade {{blank}} connected bustling seaports across three continents under one ruler.",
+    "blank": {
+      "word": "empire",
+      "prefix": "emp"
+    },
+    "explanation": "Empire means a vast political realm uniting multiple territories and peoples under a single central authority."
+  },
+  {
+    "id": "fitb-865",
+    "difficulty": "medium",
+    "sentence": "Stone walls and narrow cobblestone lanes still reveal the town's origins as a fortified {{blank}} trading post.",
+    "blank": {
+      "word": "medieval",
+      "prefix": "medi"
+    },
+    "explanation": "Medieval describes architecture, culture, or events belonging to the Middle Ages, roughly from 500 to 1500."
+  },
+  {
+    "id": "fitb-866",
+    "difficulty": "medium",
+    "sentence": "The sudden 1789 {{blank}} toppled the royal government and reshaped political life throughout much of Europe.",
+    "blank": {
+      "word": "revolution",
+      "prefix": "revol"
+    },
+    "explanation": "Revolution refers to a rapid, sweeping overthrow of an established government or fundamental social system."
+  },
+  {
+    "id": "fitb-867",
+    "difficulty": "medium",
+    "sentence": "After decades of civil unrest, citizens voted to replace the hereditary {{blank}} with an elected parliamentary republic.",
+    "blank": {
+      "word": "monarchy",
+      "prefix": "mona"
+    },
+    "explanation": "Monarchy means a form of government in which supreme authority belongs to a king, queen, or royal line."
+  },
+  {
+    "id": "fitb-868",
+    "difficulty": "medium",
+    "sentence": "Diplomats signed a historic peace {{blank}} ending six costly years of conflict along the northern border.",
+    "blank": {
+      "word": "treaty",
+      "prefix": "tre"
+    },
+    "explanation": "Treaty is a formal, legally binding written agreement signed between independent nations to settle disputes or cooperate."
+  },
+  {
+    "id": "fitb-869",
+    "difficulty": "medium",
+    "sentence": "The rapid military {{blank}} expanded the kingdom's territory all the way to the distant mountain passes.",
+    "blank": {
+      "word": "conquest",
+      "prefix": "conq"
+    },
+    "explanation": "Conquest refers to taking control of land or another population by military force during a campaign."
+  },
+  {
+    "id": "fitb-870",
+    "difficulty": "medium",
+    "sentence": "Sunlight revealed a faint Latin {{blank}} carved carefully into the marble arch above the library entrance.",
+    "blank": {
+      "word": "inscription",
+      "prefix": "inscr"
+    },
+    "explanation": "Inscription means words, dates, or symbols cut, engraved, or written permanently onto stone, metal, or monuments."
+  },
+  {
+    "id": "fitb-871",
+    "difficulty": "medium",
+    "sentence": "Even after the library closed, its founder left an enduring {{blank}} of free public education for everyone.",
+    "blank": {
+      "word": "legacy",
+      "prefix": "leg"
+    },
+    "explanation": "Legacy refers to the lasting influence, achievements, or values passed on to later generations after someone's time."
+  },
+  {
+    "id": "fitb-872",
+    "difficulty": "medium",
+    "sentence": "Cities across the region held lantern walks to {{blank}} the hundredth anniversary of the peace agreement.",
+    "blank": {
+      "word": "commemorate",
+      "prefix": "comme"
+    },
+    "explanation": "Commemorate means to honor and keep alive the memory of a significant person or past event publicly."
+  },
+  {
+    "id": "fitb-873",
+    "difficulty": "medium",
+    "sentence": "Construction workers paused digging after they happened to {{blank}} a row of intact clay jars below the street.",
+    "blank": {
+      "word": "unearth",
+      "prefix": "une"
+    },
+    "explanation": "Unearth means to dig up and bring to light buried objects, fossils, or hidden facts from underground."
+  },
+  {
+    "id": "fitb-874",
+    "difficulty": "medium",
+    "sentence": "Art historians studied a faded sixteenth-century map to verify the coastal fort's {{blank}} location before digging began.",
+    "blank": {
+      "word": "authentic",
+      "prefix": "auth"
+    },
+    "explanation": "Authentic means genuinely true to its claimed origin, period, or source rather than copied or fabricated."
+  },
+  {
+    "id": "fitb-875",
+    "difficulty": "medium",
+    "sentence": "Before sending her novel to printers, the author locked the handwritten {{blank}} safely inside a metal drawer.",
+    "blank": {
+      "word": "manuscript",
+      "prefix": "manus"
+    },
+    "explanation": "Manuscript refers to an author's original handwritten or typed text prior to formal printing and publication."
+  },
+  {
+    "id": "fitb-876",
+    "difficulty": "medium",
+    "sentence": "Readers gradually realize the story's calm {{blank}} is hiding crucial details about what truly happened that night.",
+    "blank": {
+      "word": "narrator",
+      "prefix": "narr"
+    },
+    "explanation": "Narrator is the voice or character who tells the events of a novel, story, or poem."
+  },
+  {
+    "id": "fitb-877",
+    "difficulty": "medium",
+    "sentence": "The poet compares forgotten childhood dreams to fading footprints, creating a gentle {{blank}} for the passage of time.",
+    "blank": {
+      "word": "metaphor",
+      "prefix": "meta"
+    },
+    "explanation": "Metaphor is a figure of speech that describes one thing directly as another to deepen meaning."
+  },
+  {
+    "id": "fitb-878",
+    "difficulty": "medium",
+    "sentence": "Although she enjoys reading factual essays, Maya always picks imaginative historical {{blank}} for long train journeys.",
+    "blank": {
+      "word": "fiction",
+      "prefix": "fic"
+    },
+    "explanation": "Fiction refers to literature built from invented characters and events rather than strictly factual reporting."
+  },
+  {
+    "id": "fitb-879",
+    "difficulty": "medium",
+    "sentence": "I borrowed a fascinating {{blank}} detailing the childhood struggles and early paintings of the famous Mexican artist.",
+    "blank": {
+      "word": "biography",
+      "prefix": "biog"
+    },
+    "explanation": "Biography means a written account of a real person's life composed carefully by another author."
+  },
+  {
+    "id": "fitb-880",
+    "difficulty": "medium",
+    "sentence": "Natural, witty {{blank}} between the two sisters makes the opening chapter feel brisk and emotionally believable.",
+    "blank": {
+      "word": "dialogue",
+      "prefix": "dial"
+    },
+    "explanation": "Dialogue refers to spoken conversation written out between characters inside a novel, play, or short story."
+  },
+  {
+    "id": "fitb-881",
+    "difficulty": "medium",
+    "sentence": "Students analyzed the imagery in each four-line {{blank}} to notice how the poet's tone gradually darkened.",
+    "blank": {
+      "word": "stanza",
+      "prefix": "sta"
+    },
+    "explanation": "Stanza means a grouped section of lines separated by a blank space within a structured poem."
+  },
+  {
+    "id": "fitb-882",
+    "difficulty": "medium",
+    "sentence": "The book club read a vivid two-page {{blank}} aloud before deciding whether to choose the entire novel.",
+    "blank": {
+      "word": "excerpt",
+      "prefix": "exc"
+    },
+    "explanation": "Excerpt is a short passage selected and taken from a longer book, speech, essay, or film."
+  },
+  {
+    "id": "fitb-883",
+    "difficulty": "medium",
+    "sentence": "Her latest novel won the nation's top {{blank}} prize for its inventive structure and compassionate character portraits.",
+    "blank": {
+      "word": "literary",
+      "prefix": "lite"
+    },
+    "explanation": "Literary describes work, awards, or criticism connected specifically to serious creative writing and written arts."
+  },
+  {
+    "id": "fitb-884",
+    "difficulty": "medium",
+    "sentence": "A small independent house agreed to {{blank}} her debut collection of short stories next autumn in hardcover.",
+    "blank": {
+      "word": "publish",
+      "prefix": "pub"
+    },
+    "explanation": "Publish means to prepare, print, and release a book or article so the public can read it."
+  },
+  {
+    "id": "fitb-885",
+    "difficulty": "medium",
+    "sentence": "It takes deep cultural sensitivity to {{blank}} delicate Japanese haiku into English without losing their quiet rhythm.",
+    "blank": {
+      "word": "translate",
+      "prefix": "tran"
+    },
+    "explanation": "Translate means to express spoken or written words accurately from one language into a different language."
+  },
+  {
+    "id": "fitb-886",
+    "difficulty": "medium",
+    "sentence": "Critics debated the heavy {{blank}} behind the broken pocket watch that reappears at the end of every act.",
+    "blank": {
+      "word": "symbolism",
+      "prefix": "symb"
+    },
+    "explanation": "Symbolism refers to using objects, colors, or recurring images to stand for deeper abstract ideas."
+  },
+  {
+    "id": "fitb-887",
+    "difficulty": "medium",
+    "sentence": "The classic Greek {{blank}} follows a proud king whose blind ambition leads inevitably to his family's downfall.",
+    "blank": {
+      "word": "tragedy",
+      "prefix": "tra"
+    },
+    "explanation": "Tragedy means a serious dramatic work in which noble flaws or fate bring about a hero's sorrowful ruin."
+  },
+  {
+    "id": "fitb-888",
+    "difficulty": "medium",
+    "sentence": "Before booking train tickets, we mapped out a realistic ten-day {{blank}} covering Kyoto, Nara, and Osaka.",
+    "blank": {
+      "word": "itinerary",
+      "prefix": "itin"
+    },
+    "explanation": "Itinerary refers to a planned travel schedule listing destinations, daily stops, and dates for a trip."
+  },
+  {
+    "id": "fitb-889",
+    "difficulty": "medium",
+    "sentence": "The glowing clock tower serves as an unmistakable {{blank}} helping first-time visitors orient themselves near the river.",
+    "blank": {
+      "word": "landmark",
+      "prefix": "land"
+    },
+    "explanation": "Landmark means a prominent, easily recognizable building or feature that marks a particular city or location."
+  },
+  {
+    "id": "fitb-890",
+    "difficulty": "medium",
+    "sentence": "Passengers crowded the observation car to photograph the dramatic alpine {{blank}} of snowy peaks and turquoise lakes.",
+    "blank": {
+      "word": "scenery",
+      "prefix": "sce"
+    },
+    "explanation": "Scenery refers to the natural visual beauty of an outdoor landscape viewed while traveling or exploring."
+  },
+  {
+    "id": "fitb-891",
+    "difficulty": "medium",
+    "sentence": "Stained-glass rose windows cast colorful shadows across the stone aisles of the soaring Gothic {{blank}}.",
+    "blank": {
+      "word": "cathedral",
+      "prefix": "cath"
+    },
+    "explanation": "Cathedral means a large, grand Christian church that serves as the principal church of a diocese."
+  },
+  {
+    "id": "fitb-892",
+    "difficulty": "medium",
+    "sentence": "The boutique hotel hired local carpenters to {{blank}} the century-old lobby while keeping its original tiled floors.",
+    "blank": {
+      "word": "renovate",
+      "prefix": "reno"
+    },
+    "explanation": "Renovate means to repair, update, and refresh an aging building or interior space to better condition."
+  },
+  {
+    "id": "fitb-893",
+    "difficulty": "medium",
+    "sentence": "Guests relaxed beside a tiled fountain in the shaded central {{blank}} surrounded by arched stone walkways.",
+    "blank": {
+      "word": "courtyard",
+      "prefix": "cour"
+    },
+    "explanation": "Courtyard refers to an open-air paved or garden space enclosed by the walls of a building."
+  },
+  {
+    "id": "fitb-894",
+    "difficulty": "medium",
+    "sentence": "Affordable direct flights turned the quiet fishing village into a popular summer {{blank}} for weekend travelers.",
+    "blank": {
+      "word": "destination",
+      "prefix": "desti"
+    },
+    "explanation": "Destination means the place or city toward which a traveler journeys for a holiday or business."
+  },
+  {
+    "id": "fitb-895",
+    "difficulty": "medium",
+    "sentence": "Our cruise package includes a guided afternoon {{blank}} to nearby limestone caves and a coastal botanical garden.",
+    "blank": {
+      "word": "excursion",
+      "prefix": "excu"
+    },
+    "explanation": "Excursion refers to a short organized outing or pleasure trip away from a traveler's main base."
+  },
+  {
+    "id": "fitb-896",
+    "difficulty": "medium",
+    "sentence": "Walkers along the river admire how modernist glass towers contrast boldly with nineteenth-century brick {{blank}}.",
+    "blank": {
+      "word": "architecture",
+      "prefix": "archit"
+    },
+    "explanation": "Architecture means the art, style, and structural design of buildings and other constructed public spaces."
+  },
+  {
+    "id": "fitb-897",
+    "difficulty": "medium",
+    "sentence": "A breezy wooden {{blank}} overlooking the lotus pond provides shaded benches for park visitors during hot afternoons.",
+    "blank": {
+      "word": "pavilion",
+      "prefix": "pavi"
+    },
+    "explanation": "Pavilion refers to a light, open-sided ornamental building in a park or garden used for shelter or events."
+  },
+  {
+    "id": "fitb-898",
+    "difficulty": "medium",
+    "sentence": "Stone steps wind sharply uphill toward a silent cliffside {{blank}} where monks have copied texts for centuries.",
+    "blank": {
+      "word": "monastery",
+      "prefix": "mona"
+    },
+    "explanation": "Monastery means a secluded religious building complex inhabited by monks devoted to study, prayer, and quiet work."
+  },
+  {
+    "id": "fitb-899",
+    "difficulty": "medium",
+    "sentence": "Tourists paused beneath the palace balcony to photograph its {{blank}} gilded ironwork and carved floral brackets.",
+    "blank": {
+      "word": "ornate",
+      "prefix": "orn"
+    },
+    "explanation": "Ornate describes surfaces, furniture, or architecture richly decorated with intricate patterns and elaborate details."
+  },
+  {
+    "id": "fitb-900",
+    "difficulty": "medium",
+    "sentence": "Decades of careful {{blank}} brought the crumbling Roman aqueduct back to its sturdy original limestone appearance.",
+    "blank": {
+      "word": "restoration",
+      "prefix": "resto"
+    },
+    "explanation": "Restoration means the painstaking process of returning a damaged historic building or artwork to its former state."
+  },
+  {
+    "id": "fitb-901",
+    "difficulty": "medium",
+    "sentence": "A careful {{blank}} gave the police a detailed description of the blue car fleeing the scene.",
+    "blank": {
+      "word": "witness",
+      "prefix": "wit"
+    },
+    "explanation": "A witness is someone who sees an event or crime happen and can describe it later."
+  },
+  {
+    "id": "fitb-902",
+    "difficulty": "medium",
+    "sentence": "After three days of private discussion, the jury returned to court to announce its final {{blank}}.",
+    "blank": {
+      "word": "verdict",
+      "prefix": "ver"
+    },
+    "explanation": "A verdict is the official decision reached by a jury or judge at the end of a trial."
+  },
+  {
+    "id": "fitb-903",
+    "difficulty": "medium",
+    "sentence": "Organizers must apply for city {{blank}} before closing public streets for weekend festivals.",
+    "blank": {
+      "word": "permits",
+      "prefix": "per"
+    },
+    "explanation": "Permits are official written approvals allowing people to hold certain public activities legally."
+  },
+  {
+    "id": "fitb-904",
+    "difficulty": "medium",
+    "sentence": "Following the separation, the family judge awarded full {{blank}} of both young children to their mother.",
+    "blank": {
+      "word": "custody",
+      "prefix": "cus"
+    },
+    "explanation": "Custody refers to the legal right and responsibility to care for a child after parents separate."
+  },
+  {
+    "id": "fitb-905",
+    "difficulty": "medium",
+    "sentence": "Detectives questioned the main {{blank}} for several hours because his fingerprints matched those found near the door.",
+    "blank": {
+      "word": "suspect",
+      "prefix": "sus"
+    },
+    "explanation": "A suspect is a person thought to be guilty of a crime while police investigate it."
+  },
+  {
+    "id": "fitb-906",
+    "difficulty": "medium",
+    "sentence": "The frightened bystander eventually agreed to {{blank}} under oath about what happened outside the station.",
+    "blank": {
+      "word": "testify",
+      "prefix": "tes"
+    },
+    "explanation": "To testify means to give a formal statement about facts you know in a court of law."
+  },
+  {
+    "id": "fitb-907",
+    "difficulty": "medium",
+    "sentence": "City lawyers decided to {{blank}} the reckless driver once security footage confirmed he ran the red light.",
+    "blank": {
+      "word": "prosecute",
+      "prefix": "pros"
+    },
+    "explanation": "To prosecute means to bring official criminal charges against someone and pursue a case in court."
+  },
+  {
+    "id": "fitb-908",
+    "difficulty": "medium",
+    "sentence": "Parking directly in front of a fire hydrant is a serious safety {{blank}} in every town.",
+    "blank": {
+      "word": "violation",
+      "prefix": "viol"
+    },
+    "explanation": "A violation is an action that breaks an official rule, law, or formal safety agreement."
+  },
+  {
+    "id": "fitb-909",
+    "difficulty": "medium",
+    "sentence": "Every guest at the public pool must {{blank}} with the posted safety guidelines before entering the water.",
+    "blank": {
+      "word": "comply",
+      "prefix": "com"
+    },
+    "explanation": "To comply means to obey or follow a rule, official order, or required standard willingly."
+  },
+  {
+    "id": "fitb-910",
+    "difficulty": "medium",
+    "sentence": "Local officers patrol the quiet parks every evening to {{blank}} the new ban on glass bottles.",
+    "blank": {
+      "word": "enforce",
+      "prefix": "enf"
+    },
+    "explanation": "To enforce means to make sure people actually obey a particular law, rule, or official policy."
+  },
+  {
+    "id": "fitb-911",
+    "difficulty": "medium",
+    "sentence": "Without clear physical {{blank}} linking him to the theft, the court had to drop the charge.",
+    "blank": {
+      "word": "evidence",
+      "prefix": "evid"
+    },
+    "explanation": "Evidence consists of facts, objects, or records used to prove whether something is true in court."
+  },
+  {
+    "id": "fitb-912",
+    "difficulty": "medium",
+    "sentence": "Before sharing any family photo online, you should always ask for the other person's explicit {{blank}}.",
+    "blank": {
+      "word": "consent",
+      "prefix": "con"
+    },
+    "explanation": "Consent is clear permission or agreement given freely before someone takes a specific action."
+  },
+  {
+    "id": "fitb-913",
+    "difficulty": "medium",
+    "sentence": "Because this was his first minor mistake, the judge gave the young {{blank}} community service instead of jail.",
+    "blank": {
+      "word": "offender",
+      "prefix": "offe"
+    },
+    "explanation": "An offender is a person who has broken a law or committed a punishable crime."
+  },
+  {
+    "id": "fitb-914",
+    "difficulty": "medium",
+    "sentence": "Teenagers in this small town must follow a strict {{blank}} and return home before eleven o'clock.",
+    "blank": {
+      "word": "curfew",
+      "prefix": "cur"
+    },
+    "explanation": "A curfew is a rule requiring people, often teenagers, to stay indoors after a set hour."
+  },
+  {
+    "id": "fitb-915",
+    "difficulty": "medium",
+    "sentence": "Under the legal system, every accused person is considered completely {{blank}} until proven guilty in court.",
+    "blank": {
+      "word": "innocent",
+      "prefix": "inno"
+    },
+    "explanation": "Innocent means not guilty of committing a crime or doing anything legally or morally wrong."
+  },
+  {
+    "id": "fitb-916",
+    "difficulty": "medium",
+    "sentence": "Before signing the complicated lease agreement, Marcus consulted an experienced {{blank}} to review every legal clause.",
+    "blank": {
+      "word": "attorney",
+      "prefix": "atto"
+    },
+    "explanation": "An attorney is a licensed lawyer who gives legal advice and represents clients in official matters."
+  },
+  {
+    "id": "fitb-917",
+    "difficulty": "medium",
+    "sentence": "Over two thousand homeowners signed a formal {{blank}} urging city hall to repair the broken streetlights.",
+    "blank": {
+      "word": "petition",
+      "prefix": "peti"
+    },
+    "explanation": "A petition is a written request signed by many people asking authorities to take specific action."
+  },
+  {
+    "id": "fitb-918",
+    "difficulty": "medium",
+    "sentence": "The town passed new ordinances to {{blank}} late-night noise levels near apartment buildings and family homes.",
+    "blank": {
+      "word": "regulate",
+      "prefix": "regu"
+    },
+    "explanation": "To regulate means to control an activity or process by creating and applying official rules."
+  },
+  {
+    "id": "fitb-919",
+    "difficulty": "medium",
+    "sentence": "Every Saturday morning, a dedicated {{blank}} serves warm meals at the downtown soup kitchen without pay.",
+    "blank": {
+      "word": "volunteer",
+      "prefix": "volu"
+    },
+    "explanation": "A volunteer freely offers time and effort to help others without expecting any financial payment."
+  },
+  {
+    "id": "fitb-920",
+    "difficulty": "medium",
+    "sentence": "After living in the country for six years, Elena finally took the oath to become a {{blank}}.",
+    "blank": {
+      "word": "citizen",
+      "prefix": "cit"
+    },
+    "explanation": "A citizen is a legally recognized member of a nation who holds its full rights and duties."
+  },
+  {
+    "id": "fitb-921",
+    "difficulty": "medium",
+    "sentence": "Each voter stepped behind the curtain, marked a paper {{blank}}, and dropped it into the sealed box.",
+    "blank": {
+      "word": "ballot",
+      "prefix": "bal"
+    },
+    "explanation": "A ballot is the official paper or digital form used to cast a secret vote."
+  },
+  {
+    "id": "fitb-922",
+    "difficulty": "medium",
+    "sentence": "The local {{blank}} voted unanimously on Tuesday to expand bike lanes along the main river road.",
+    "blank": {
+      "word": "council",
+      "prefix": "cou"
+    },
+    "explanation": "A council is an elected group of people who govern a town, city, or local community."
+  },
+  {
+    "id": "fitb-923",
+    "difficulty": "medium",
+    "sentence": "Every long-term {{blank}} of the building received a notice explaining when the lobby renovation would begin.",
+    "blank": {
+      "word": "resident",
+      "prefix": "resi"
+    },
+    "explanation": "A resident is someone who lives permanently or on a long-term basis in a particular place."
+  },
+  {
+    "id": "fitb-924",
+    "difficulty": "medium",
+    "sentence": "Hundreds of locals gathered peacefully outside city hall to {{blank}} the planned closure of the branch library.",
+    "blank": {
+      "word": "protest",
+      "prefix": "pro"
+    },
+    "explanation": "To protest means to express strong public disagreement or objection to a decision or policy."
+  },
+  {
+    "id": "fitb-925",
+    "difficulty": "medium",
+    "sentence": "The community center prioritizes the health and social {{blank}} of elderly people who live completely alone.",
+    "blank": {
+      "word": "welfare",
+      "prefix": "wel"
+    },
+    "explanation": "Welfare refers to the health, happiness, safety, and overall well-being of a person or group."
+  },
+  {
+    "id": "fitb-926",
+    "difficulty": "medium",
+    "sentence": "All proceeds from the weekend bake sale went directly to a local {{blank}} supporting homeless families.",
+    "blank": {
+      "word": "charity",
+      "prefix": "cha"
+    },
+    "explanation": "A charity is an organization created to raise money and provide practical help for people in need."
+  },
+  {
+    "id": "fitb-927",
+    "difficulty": "medium",
+    "sentence": "The blood bank thanked every generous visitor whose small {{blank}} could help save three local lives.",
+    "blank": {
+      "word": "donation",
+      "prefix": "dona"
+    },
+    "explanation": "A donation is money, blood, goods, or time given freely to help a person or cause."
+  },
+  {
+    "id": "fitb-928",
+    "difficulty": "medium",
+    "sentence": "In a healthy {{blank}}, ordinary people can speak freely and choose their leaders through fair votes.",
+    "blank": {
+      "word": "democracy",
+      "prefix": "demo"
+    },
+    "explanation": "Democracy is a system of government in which power is held by citizens through elected representatives."
+  },
+  {
+    "id": "fitb-929",
+    "difficulty": "medium",
+    "sentence": "The {{blank}} government maintains public parks, collects weekly trash, and runs the town's emergency fire services.",
+    "blank": {
+      "word": "municipal",
+      "prefix": "muni"
+    },
+    "explanation": "Municipal describes services, laws, or offices that belong to and operate within a city or town."
+  },
+  {
+    "id": "fitb-930",
+    "difficulty": "medium",
+    "sentence": "A determined {{blank}} organized monthly park cleanups and spoke openly at public meetings about safer crosswalks.",
+    "blank": {
+      "word": "activist",
+      "prefix": "acti"
+    },
+    "explanation": "An activist works actively to bring about social, political, or community change through public action."
+  },
+  {
+    "id": "fitb-931",
+    "difficulty": "medium",
+    "sentence": "After war destroyed her hometown, the young {{blank}} sought safety and a fresh start across the sea.",
+    "blank": {
+      "word": "refugee",
+      "prefix": "ref"
+    },
+    "explanation": "A refugee is someone forced to leave their home country to escape war, danger, or persecution."
+  },
+  {
+    "id": "fitb-932",
+    "difficulty": "medium",
+    "sentence": "Our town festival celebrates cultural {{blank}} by featuring foods, music, and crafts from twenty different backgrounds.",
+    "blank": {
+      "word": "diversity",
+      "prefix": "dive"
+    },
+    "explanation": "Diversity means including people from many different backgrounds, cultures, ages, or viewpoints in one group."
+  },
+  {
+    "id": "fitb-933",
+    "difficulty": "medium",
+    "sentence": "Judges must put aside personal {{blank}} so every person receives the same fair treatment under the law.",
+    "blank": {
+      "word": "prejudice",
+      "prefix": "prej"
+    },
+    "explanation": "Prejudice is an unfair opinion or dislike formed about someone before knowing them properly."
+  },
+  {
+    "id": "fitb-934",
+    "difficulty": "medium",
+    "sentence": "Saying that all older people dislike modern tools is a lazy {{blank}} that ignores individual reality.",
+    "blank": {
+      "word": "stereotype",
+      "prefix": "stere"
+    },
+    "explanation": "A stereotype is an oversimplified, fixed belief about all people belonging to a particular social group."
+  },
+  {
+    "id": "fitb-935",
+    "difficulty": "medium",
+    "sentence": "Affordable housing programs help families escape long-term {{blank}} and build stable, secure lives for their children.",
+    "blank": {
+      "word": "poverty",
+      "prefix": "pov"
+    },
+    "explanation": "Poverty is the condition of lacking enough money to afford basic needs like food and housing."
+  },
+  {
+    "id": "fitb-936",
+    "difficulty": "medium",
+    "sentence": "During the winter storm, the high school gym became an emergency {{blank}} with warm cots and blankets.",
+    "blank": {
+      "word": "shelter",
+      "prefix": "she"
+    },
+    "explanation": "A shelter is a safe temporary place providing protection, warmth, or housing during hardship or danger."
+  },
+  {
+    "id": "fitb-937",
+    "difficulty": "medium",
+    "sentence": "A truly {{blank}} community welcomes differing opinions as long as people treat one another with kindness.",
+    "blank": {
+      "word": "tolerant",
+      "prefix": "tole"
+    },
+    "explanation": "Tolerant means willing to accept beliefs, habits, or backgrounds that differ from your own."
+  },
+  {
+    "id": "fitb-938",
+    "difficulty": "medium",
+    "sentence": "The club redesigned its welcome events to feel more {{blank}} so newcomers from every background could join.",
+    "blank": {
+      "word": "inclusive",
+      "prefix": "incl"
+    },
+    "explanation": "Inclusive describes an environment that intentionally welcomes and involves everyone rather than leaving people out."
+  },
+  {
+    "id": "fitb-939",
+    "difficulty": "medium",
+    "sentence": "As a recent {{blank}}, Tomas attended free evening language classes to settle smoothly into his new town.",
+    "blank": {
+      "word": "immigrant",
+      "prefix": "immi"
+    },
+    "explanation": "An immigrant is a person who moves to another country to live there permanently."
+  },
+  {
+    "id": "fitb-940",
+    "difficulty": "medium",
+    "sentence": "Civic leaders marched together downtown to demand legal {{blank}} and identical rights for every group in society.",
+    "blank": {
+      "word": "equality",
+      "prefix": "equa"
+    },
+    "explanation": "Equality is the state in which all people receive the same rights, status, and opportunities."
+  },
+  {
+    "id": "fitb-941",
+    "difficulty": "medium",
+    "sentence": "The victims' families waited patiently outside the courthouse, hoping the legal system would deliver fair {{blank}}.",
+    "blank": {
+      "word": "justice",
+      "prefix": "jus"
+    },
+    "explanation": "Justice means fair treatment and moral rightness, especially in how laws and punishments are applied."
+  },
+  {
+    "id": "fitb-942",
+    "difficulty": "medium",
+    "sentence": "Despite holding different habits, the four roommates lived in peaceful {{blank}} by splitting chores fairly.",
+    "blank": {
+      "word": "harmony",
+      "prefix": "har"
+    },
+    "explanation": "Harmony describes a peaceful state in which people get along smoothly without ongoing conflict."
+  },
+  {
+    "id": "fitb-943",
+    "difficulty": "medium",
+    "sentence": "Joining the local gardening club gave Priya a warm sense of {{blank}} in her unfamiliar new town.",
+    "blank": {
+      "word": "belonging",
+      "prefix": "belo"
+    },
+    "explanation": "Belonging is the comforting feeling of being accepted as a valued member of a community."
+  },
+  {
+    "id": "fitb-944",
+    "difficulty": "medium",
+    "sentence": "Even with logical reasons, Noah struggled to {{blank}} his hesitant sister to join the weekend camping trip.",
+    "blank": {
+      "word": "persuade",
+      "prefix": "pers"
+    },
+    "explanation": "To persuade means to convince someone to agree with an idea or take a particular action."
+  },
+  {
+    "id": "fitb-945",
+    "difficulty": "medium",
+    "sentence": "Since neither side got everything it wanted, both families reached a sensible {{blank}} on holiday plans.",
+    "blank": {
+      "word": "compromise",
+      "prefix": "compr"
+    },
+    "explanation": "A compromise is an agreement in which each side gives up something to settle a disagreement."
+  },
+  {
+    "id": "fitb-946",
+    "difficulty": "medium",
+    "sentence": "Honest conversation helps stop a small misunderstanding from growing into a bitter, lasting {{blank}} between friends.",
+    "blank": {
+      "word": "conflict",
+      "prefix": "conf"
+    },
+    "explanation": "A conflict is a serious disagreement, clash, or struggle between people with opposing wishes or views."
+  },
+  {
+    "id": "fitb-947",
+    "difficulty": "medium",
+    "sentence": "Clara set a firm personal {{blank}} by refusing to answer non-urgent phone calls after nine every night.",
+    "blank": {
+      "word": "boundary",
+      "prefix": "boun"
+    },
+    "explanation": "A boundary is a clear personal limit defining what behavior you will or will not accept."
+  },
+  {
+    "id": "fitb-948",
+    "difficulty": "medium",
+    "sentence": "Hannah felt deeply hurt when her closest friend chose to {{blank}} her private secret to the group.",
+    "blank": {
+      "word": "betray",
+      "prefix": "bet"
+    },
+    "explanation": "To betray means to break someone's trust by revealing secrets or acting against their interests."
+  },
+  {
+    "id": "fitb-949",
+    "difficulty": "medium",
+    "sentence": "The old dog showed constant {{blank}} by resting quietly beside its owner's chair every single evening.",
+    "blank": {
+      "word": "affection",
+      "prefix": "affe"
+    },
+    "explanation": "Affection is a warm feeling of fondness, tenderness, and caring love toward another being."
+  },
+  {
+    "id": "fitb-950",
+    "difficulty": "medium",
+    "sentence": "Even during hard years, Diego earned everyone's respect through his steady {{blank}} to his closest friends.",
+    "blank": {
+      "word": "loyalty",
+      "prefix": "loy"
+    },
+    "explanation": "Loyalty is strong, faithful commitment to someone you care about, especially during difficult times."
+  },
+  {
+    "id": "fitb-951",
+    "difficulty": "medium",
+    "sentence": "Building true emotional {{blank}} takes months of honest listening, shared vulnerability, and steady personal openness.",
+    "blank": {
+      "word": "intimacy",
+      "prefix": "inti"
+    },
+    "explanation": "Intimacy is deep closeness and personal connection built on openness and mutual understanding."
+  },
+  {
+    "id": "fitb-952",
+    "difficulty": "medium",
+    "sentence": "After moving alone to the coast, the retired teacher adopted a rescue cat as her daily {{blank}}.",
+    "blank": {
+      "word": "companion",
+      "prefix": "comp"
+    },
+    "explanation": "A companion is a person or animal who spends regular time with you and keeps you company."
+  },
+  {
+    "id": "fitb-953",
+    "difficulty": "medium",
+    "sentence": "Omar called his worried grandmother before takeoff to {{blank}} her that his flight looked completely calm.",
+    "blank": {
+      "word": "reassure",
+      "prefix": "reas"
+    },
+    "explanation": "To reassure means to say something comforting that helps remove another person's fear or doubt."
+  },
+  {
+    "id": "fitb-954",
+    "difficulty": "medium",
+    "sentence": "Instead of staying angry in silence, Maya decided to politely {{blank}} her roommate about the unpaid bill.",
+    "blank": {
+      "word": "confront",
+      "prefix": "conf"
+    },
+    "explanation": "To confront means to face someone directly to address a difficult issue, problem, or behavior."
+  },
+  {
+    "id": "fitb-955",
+    "difficulty": "medium",
+    "sentence": "Good mentors offer helpful suggestions rather than rushing to harshly {{blank}} every small mistake a newcomer makes.",
+    "blank": {
+      "word": "criticize",
+      "prefix": "crit"
+    },
+    "explanation": "To criticize means to point out faults or express disapproval of someone's actions or choices."
+  },
+  {
+    "id": "fitb-956",
+    "difficulty": "medium",
+    "sentence": "Strong {{blank}} between colleagues makes stressful project deadlines much easier for everyone to manage.",
+    "blank": {
+      "word": "rapport",
+      "prefix": "rap"
+    },
+    "explanation": "Rapport is a friendly, trusting connection that helps people communicate and work smoothly."
+  },
+  {
+    "id": "fitb-957",
+    "difficulty": "medium",
+    "sentence": "A neutral counselor was invited to {{blank}} the heated dispute between the upstairs and downstairs tenants.",
+    "blank": {
+      "word": "mediate",
+      "prefix": "med"
+    },
+    "explanation": "To mediate means to step in neutrally between opposing sides to help them resolve a disagreement."
+  },
+  {
+    "id": "fitb-958",
+    "difficulty": "medium",
+    "sentence": "Even when strongly disagreeing with someone's viewpoint, keeping a calm and {{blank}} tone helps the talk continue.",
+    "blank": {
+      "word": "respectful",
+      "prefix": "resp"
+    },
+    "explanation": "Respectful means showing polite consideration and regard for another person's feelings, rights, or opinions."
+  },
+  {
+    "id": "fitb-959",
+    "difficulty": "medium",
+    "sentence": "You could feel the uncomfortable {{blank}} in the living room the moment the former couple walked inside.",
+    "blank": {
+      "word": "tension",
+      "prefix": "ten"
+    },
+    "explanation": "Tension is an uneasy feeling of strain or stress between people who disagree or feel awkward."
+  },
+  {
+    "id": "fitb-960",
+    "difficulty": "medium",
+    "sentence": "Strong friendships rely on {{blank}} care, meaning both people put in equal effort to stay in touch.",
+    "blank": {
+      "word": "mutual",
+      "prefix": "mut"
+    },
+    "explanation": "Mutual describes a feeling, action, or benefit that is shared equally by two or more people."
+  },
+  {
+    "id": "fitb-961",
+    "difficulty": "medium",
+    "sentence": "Growing up with an older {{blank}} taught Ben how to share toys and settle everyday squabbles quickly.",
+    "blank": {
+      "word": "sibling",
+      "prefix": "sib"
+    },
+    "explanation": "A sibling is a brother or sister who shares at least one parent with you."
+  },
+  {
+    "id": "fitb-962",
+    "difficulty": "medium",
+    "sentence": "After years of growing apart, the couple filed for an amicable {{blank}} while agreeing to co-parent kindly.",
+    "blank": {
+      "word": "divorce",
+      "prefix": "div"
+    },
+    "explanation": "Divorce is the legal ending of a marriage decided by a court and the spouses."
+  },
+  {
+    "id": "fitb-963",
+    "difficulty": "medium",
+    "sentence": "Slow breathing exercises helped Leo calm the sudden {{blank}} he felt before entering the crowded hall.",
+    "blank": {
+      "word": "anxiety",
+      "prefix": "anx"
+    },
+    "explanation": "Anxiety is a strong feeling of worry, unease, or fear about uncertain or stressful situations."
+  },
+  {
+    "id": "fitb-964",
+    "difficulty": "medium",
+    "sentence": "Having genuine {{blank}} allows you to imagine how painful a harsh remark might feel to someone else.",
+    "blank": {
+      "word": "empathy",
+      "prefix": "emp"
+    },
+    "explanation": "Empathy is the ability to understand and mentally share another person's feelings or perspective."
+  },
+  {
+    "id": "fitb-965",
+    "difficulty": "medium",
+    "sentence": "Because the icy steps looked slippery, the elderly walker remained {{blank}} and gripped the metal railing firmly.",
+    "blank": {
+      "word": "cautious",
+      "prefix": "caut"
+    },
+    "explanation": "Cautious means acting carefully to avoid unnecessary risks, mistakes, or possible physical danger."
+  },
+  {
+    "id": "fitb-966",
+    "difficulty": "medium",
+    "sentence": "Even after getting hopelessly lost, the {{blank}} driver refused to stop and ask anyone for directions.",
+    "blank": {
+      "word": "stubborn",
+      "prefix": "stub"
+    },
+    "explanation": "Stubborn describes someone who refuses to change their mind or actions despite good reasons to do so."
+  },
+  {
+    "id": "fitb-967",
+    "difficulty": "medium",
+    "sentence": "Making an {{blank}} decision while furious often leads to words or actions you regret the next morning.",
+    "blank": {
+      "word": "impulsive",
+      "prefix": "impu"
+    },
+    "explanation": "Impulsive means acting suddenly on strong feelings without stopping to consider the likely consequences."
+  },
+  {
+    "id": "fitb-968",
+    "difficulty": "medium",
+    "sentence": "Although losing her savings was devastating, the {{blank}} baker rebuilt her small shop within a year.",
+    "blank": {
+      "word": "resilient",
+      "prefix": "resi"
+    },
+    "explanation": "Resilient describes a person able to recover emotionally and keep moving forward after hard setbacks."
+  },
+  {
+    "id": "fitb-969",
+    "difficulty": "medium",
+    "sentence": "Constant comparisons with others made Sam feel deeply {{blank}} about his appearance and social abilities.",
+    "blank": {
+      "word": "insecure",
+      "prefix": "inse"
+    },
+    "explanation": "Insecure means lacking inner confidence and feeling uncertain about your own worth or acceptance."
+  },
+  {
+    "id": "fitb-970",
+    "difficulty": "medium",
+    "sentence": "Even after a long week of rain, the {{blank}} hiker stayed cheerful and expected clear skies soon.",
+    "blank": {
+      "word": "optimistic",
+      "prefix": "opti"
+    },
+    "explanation": "Optimistic means holding a hopeful attitude and expecting good outcomes even when things look difficult."
+  },
+  {
+    "id": "fitb-971",
+    "difficulty": "medium",
+    "sentence": "Ava felt genuinely {{blank}} when a kind stranger returned the dropped wallet containing her house keys.",
+    "blank": {
+      "word": "grateful",
+      "prefix": "grat"
+    },
+    "explanation": "Grateful means feeling warm thankfulness and appreciation toward someone for their kindness or help."
+  },
+  {
+    "id": "fitb-972",
+    "difficulty": "medium",
+    "sentence": "The entire family looked visibly {{blank}} when the missing dog finally trotted safely up the front steps.",
+    "blank": {
+      "word": "relieved",
+      "prefix": "reli"
+    },
+    "explanation": "Relieved means feeling sudden calm and happiness because a painful worry or threat has ended."
+  },
+  {
+    "id": "fitb-973",
+    "difficulty": "medium",
+    "sentence": "After spreading a false rumor, Jack felt deeply {{blank}} and could barely meet his friend's eyes.",
+    "blank": {
+      "word": "ashamed",
+      "prefix": "ash"
+    },
+    "explanation": "Ashamed describes the painful feeling of guilt or embarrassment over something wrong you have done."
+  },
+  {
+    "id": "fitb-974",
+    "difficulty": "medium",
+    "sentence": "Months after being blamed unfairly, Nora still felt quietly {{blank}} whenever her cousin mentioned the trip.",
+    "blank": {
+      "word": "resentful",
+      "prefix": "rese"
+    },
+    "explanation": "Resentful means holding onto quiet bitterness or anger because you feel treated unfairly in the past."
+  },
+  {
+    "id": "fitb-975",
+    "difficulty": "medium",
+    "sentence": "Carlos grew visibly {{blank}} after spending an hour assembling the bookshelf only to find two missing screws.",
+    "blank": {
+      "word": "frustrated",
+      "prefix": "frus"
+    },
+    "explanation": "Frustrated describes feeling annoyed or discouraged because something stops you from reaching a goal."
+  },
+  {
+    "id": "fitb-976",
+    "difficulty": "medium",
+    "sentence": "Juggling moving boxes, family visits, and paperwork left Elena completely {{blank}} by Friday evening.",
+    "blank": {
+      "word": "overwhelmed",
+      "prefix": "overw"
+    },
+    "explanation": "Overwhelmed means feeling unable to cope calmly because too many demands hit you all at once."
+  },
+  {
+    "id": "fitb-977",
+    "difficulty": "medium",
+    "sentence": "The nurse spoke with quiet {{blank}} to the grieving son, sitting beside him without rushing his tears.",
+    "blank": {
+      "word": "compassion",
+      "prefix": "compa"
+    },
+    "explanation": "Compassion is deep concern for another person's suffering combined with a sincere wish to help."
+  },
+  {
+    "id": "fitb-978",
+    "difficulty": "medium",
+    "sentence": "Everyone could tell his note of thanks was completely {{blank}} because it recalled small moments from childhood.",
+    "blank": {
+      "word": "sincere",
+      "prefix": "sin"
+    },
+    "explanation": "Sincere means genuinely honest and heartfelt, showing what you truly think rather than pretending."
+  },
+  {
+    "id": "fitb-979",
+    "difficulty": "medium",
+    "sentence": "Despite winning three community awards, the {{blank}} coach preferred praising the kids rather than himself.",
+    "blank": {
+      "word": "modest",
+      "prefix": "mod"
+    },
+    "explanation": "Modest describes someone who avoids bragging about their own achievements or exaggerating their importance."
+  },
+  {
+    "id": "fitb-980",
+    "difficulty": "medium",
+    "sentence": "Before panicking over a vague rumor, take a deep breath and make a calm, {{blank}} judgment.",
+    "blank": {
+      "word": "rational",
+      "prefix": "rati"
+    },
+    "explanation": "Rational means based on clear logic and sound reasoning rather than sudden panic or emotion."
+  },
+  {
+    "id": "fitb-981",
+    "difficulty": "medium",
+    "sentence": "His {{blank}} habit of interrupting everyone else made him unpopular at the weekly neighborhood club meetings.",
+    "blank": {
+      "word": "arrogant",
+      "prefix": "arro"
+    },
+    "explanation": "Arrogant describes someone who acts overly proud and treats others as less important than themselves."
+  },
+  {
+    "id": "fitb-982",
+    "difficulty": "medium",
+    "sentence": "Cards filled with warm {{blank}} arrived all week to comfort the family after their sudden loss.",
+    "blank": {
+      "word": "sympathy",
+      "prefix": "symp"
+    },
+    "explanation": "Sympathy is feeling genuine sorrow and kindness for someone going through pain or misfortune."
+  },
+  {
+    "id": "fitb-983",
+    "difficulty": "medium",
+    "sentence": "Surviving the serious car crash left lingering emotional {{blank}} that took professional therapy to gradually heal.",
+    "blank": {
+      "word": "trauma",
+      "prefix": "tra"
+    },
+    "explanation": "Trauma is deep, lasting emotional distress caused by a frightening, violent, or deeply shocking experience."
+  },
+  {
+    "id": "fitb-984",
+    "difficulty": "medium",
+    "sentence": "Too {{blank}} by loud music in the kitchen, Liam accidentally added salt instead of sugar to the tea.",
+    "blank": {
+      "word": "distracted",
+      "prefix": "distr"
+    },
+    "explanation": "Distracted means unable to focus clearly because your attention has been pulled away by something else."
+  },
+  {
+    "id": "fitb-985",
+    "difficulty": "medium",
+    "sentence": "Do not {{blank}} to call a trusted relative whenever an unexpected problem feels too heavy to carry alone.",
+    "blank": {
+      "word": "hesitate",
+      "prefix": "hesi"
+    },
+    "explanation": "To hesitate means to pause uncertainly for a moment before taking action or making a choice."
+  },
+  {
+    "id": "fitb-986",
+    "difficulty": "medium",
+    "sentence": "Even when nobody was watching, her guilty {{blank}} pushed her to return the extra change immediately.",
+    "blank": {
+      "word": "conscience",
+      "prefix": "consc"
+    },
+    "explanation": "Conscience is the inner moral voice that tells you whether an action is right or wrong."
+  },
+  {
+    "id": "fitb-987",
+    "difficulty": "medium",
+    "sentence": "A fallen tree across the narrow lane became an unexpected {{blank}} delaying everyone heading into town.",
+    "blank": {
+      "word": "obstacle",
+      "prefix": "obst"
+    },
+    "explanation": "An obstacle is something physical or practical that blocks progress and must be overcome or avoided."
+  },
+  {
+    "id": "fitb-988",
+    "difficulty": "medium",
+    "sentence": "Sofia faced a painful {{blank}} between keeping her close friend's secret and telling the honest truth.",
+    "blank": {
+      "word": "dilemma",
+      "prefix": "dil"
+    },
+    "explanation": "A dilemma is a difficult situation requiring a choice between two equally hard or unwelcome options."
+  },
+  {
+    "id": "fitb-989",
+    "difficulty": "medium",
+    "sentence": "When a power outage hits during winter, keeping young children warm becomes the family's top {{blank}}.",
+    "blank": {
+      "word": "priority",
+      "prefix": "prio"
+    },
+    "explanation": "A priority is the single most important task that deserves immediate attention before anything else."
+  },
+  {
+    "id": "fitb-990",
+    "difficulty": "medium",
+    "sentence": "Residents formed a weekend patrol to {{blank}} break-ins along the poorly lit bicycle path.",
+    "blank": {
+      "word": "prevent",
+      "prefix": "pre"
+    },
+    "explanation": "To prevent means to take action early so an unwanted event cannot happen."
+  },
+  {
+    "id": "fitb-991",
+    "difficulty": "medium",
+    "sentence": "Locking the garden shed every evening is a simple {{blank}} that helps prevent casual theft overnight.",
+    "blank": {
+      "word": "precaution",
+      "prefix": "preca"
+    },
+    "explanation": "A precaution is a careful step taken in advance to stop harm, danger, or trouble before it happens."
+  },
+  {
+    "id": "fitb-992",
+    "difficulty": "medium",
+    "sentence": "The burst pipe caused a frustrating {{blank}}, forcing the family to delay their move by two weeks.",
+    "blank": {
+      "word": "setback",
+      "prefix": "set"
+    },
+    "explanation": "A setback is an unexpected problem that slows down progress or reverses earlier improvement temporarily."
+  },
+  {
+    "id": "fitb-993",
+    "difficulty": "medium",
+    "sentence": "With patience and steady practice, Owen managed to {{blank}} his lifelong fear of speaking in small groups.",
+    "blank": {
+      "word": "overcome",
+      "prefix": "over"
+    },
+    "explanation": "To overcome means to succeed in dealing with and moving past a difficult problem or personal fear."
+  },
+  {
+    "id": "fitb-994",
+    "difficulty": "medium",
+    "sentence": "Writing everything down calmly helped the roommates {{blank}} their disagreement over late-night kitchen noise.",
+    "blank": {
+      "word": "resolve",
+      "prefix": "res"
+    },
+    "explanation": "To resolve means to find an acceptable answer or lasting end to a problem or disagreement."
+  },
+  {
+    "id": "fitb-995",
+    "difficulty": "medium",
+    "sentence": "Bringing an extra phone charger and water bottle on a long day trip is simply {{blank}} planning.",
+    "blank": {
+      "word": "sensible",
+      "prefix": "sens"
+    },
+    "explanation": "Sensible describes a choice that shows sound practical judgment and careful everyday reasoning."
+  },
+  {
+    "id": "fitb-996",
+    "difficulty": "medium",
+    "sentence": "Before signing the apartment checklist, Maya did a {{blank}} walk-through of every room and closet.",
+    "blank": {
+      "word": "thorough",
+      "prefix": "thor"
+    },
+    "explanation": "Thorough means doing something completely and carefully so no small detail gets missed or overlooked."
+  },
+  {
+    "id": "fitb-997",
+    "difficulty": "medium",
+    "sentence": "Because the main road was blocked by repairs, commuters had to find an {{blank}} route home.",
+    "blank": {
+      "word": "alternative",
+      "prefix": "alter"
+    },
+    "explanation": "An alternative is another available option or path you can choose instead of the usual one."
+  },
+  {
+    "id": "fitb-998",
+    "difficulty": "medium",
+    "sentence": "After three missed trash pickups, the annoyed resident filed a polite {{blank}} with the city office.",
+    "blank": {
+      "word": "complaint",
+      "prefix": "comp"
+    },
+    "explanation": "A complaint is a formal or informal statement expressing dissatisfaction about something unsatisfactory or unfair."
+  },
+  {
+    "id": "fitb-999",
+    "difficulty": "medium",
+    "sentence": "Having a pharmacy directly across from the bus stop makes picking up prescriptions wonderfully {{blank}}.",
+    "blank": {
+      "word": "convenient",
+      "prefix": "conv"
+    },
+    "explanation": "Convenient describes something easy to access or use that saves time and everyday effort."
+  },
+  {
+    "id": "fitb-1000",
+    "difficulty": "medium",
+    "sentence": "The community board reviewed the minor bicycle {{blank}} to decide whether clearer signs were needed.",
+    "blank": {
+      "word": "incident",
+      "prefix": "inci"
+    },
+    "explanation": "An incident is a specific event, often unusual or unpleasant, that draws attention or requires review."
+  }
+]

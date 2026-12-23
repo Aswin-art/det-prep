@@ -1,0 +1,5002 @@
+[
+  {
+    "id": "fitb-1001",
+    "difficulty": "easy",
+    "sentence": "We store old winter boxes upstairs in the dusty {{blank}} above the bedrooms.",
+    "blank": {
+      "word": "attic",
+      "prefix": "at"
+    },
+    "explanation": "An attic is the top space directly under the roof of a house."
+  },
+  {
+    "id": "fitb-1002",
+    "difficulty": "easy",
+    "sentence": "Our washing machine and extra shelves sit downstairs in the cool {{blank}}.",
+    "blank": {
+      "word": "basement",
+      "prefix": "base"
+    },
+    "explanation": "A basement is the underground floor located below the main level of a house."
+  },
+  {
+    "id": "fitb-1003",
+    "difficulty": "easy",
+    "sentence": "She stepped outside onto the small apartment {{blank}} to drink her morning coffee.",
+    "blank": {
+      "word": "balcony",
+      "prefix": "bal"
+    },
+    "explanation": "A balcony is an outdoor platform built onto the outside wall of an upper floor."
+  },
+  {
+    "id": "fitb-1004",
+    "difficulty": "easy",
+    "sentence": "Please turn on the light in the narrow {{blank}} leading to the bathroom.",
+    "blank": {
+      "word": "hallway",
+      "prefix": "hal"
+    },
+    "explanation": "A hallway is a long passage inside a building that connects different rooms."
+  },
+  {
+    "id": "fitb-1005",
+    "difficulty": "easy",
+    "sentence": "Dad parked the car inside the {{blank}} before closing the heavy door tonight.",
+    "blank": {
+      "word": "garage",
+      "prefix": "gar"
+    },
+    "explanation": "A garage is a sheltered building or room connected to a house for parking cars."
+  },
+  {
+    "id": "fitb-1006",
+    "difficulty": "easy",
+    "sentence": "A small spider crawled slowly across the white {{blank}} directly above my bed.",
+    "blank": {
+      "word": "ceiling",
+      "prefix": "cei"
+    },
+    "explanation": "The ceiling is the flat inside upper surface covering the top of a room."
+  },
+  {
+    "id": "fitb-1007",
+    "difficulty": "easy",
+    "sentence": "Hold the wooden handrail carefully while walking down the steep {{blank}} to breakfast.",
+    "blank": {
+      "word": "stairs",
+      "prefix": "sta"
+    },
+    "explanation": "Stairs are a connected set of steps used to walk between floors indoors."
+  },
+  {
+    "id": "fitb-1008",
+    "difficulty": "easy",
+    "sentence": "Please open the bedroom {{blank}} slightly so fresh morning air can come inside.",
+    "blank": {
+      "word": "window",
+      "prefix": "win"
+    },
+    "explanation": "A window is a glass opening in a wall that lets in air and light."
+  },
+  {
+    "id": "fitb-1009",
+    "difficulty": "easy",
+    "sentence": "Close the thick blue {{blank}} at night so street lights stay outside your room.",
+    "blank": {
+      "word": "curtain",
+      "prefix": "cur"
+    },
+    "explanation": "A curtain is a hanging piece of fabric pulled across a window for privacy."
+  },
+  {
+    "id": "fitb-1010",
+    "difficulty": "easy",
+    "sentence": "Someone pressed the front {{blank}}, and it rang loudly inside the quiet house.",
+    "blank": {
+      "word": "doorbell",
+      "prefix": "door"
+    },
+    "explanation": "A doorbell is a button outside an entrance that makes a sound inside."
+  },
+  {
+    "id": "fitb-1011",
+    "difficulty": "easy",
+    "sentence": "Take off your muddy boots before stepping onto the soft beige living room {{blank}}.",
+    "blank": {
+      "word": "carpet",
+      "prefix": "car"
+    },
+    "explanation": "A carpet is a thick soft floor covering that feels warm beneath bare feet."
+  },
+  {
+    "id": "fitb-1012",
+    "difficulty": "easy",
+    "sentence": "Grandpa likes reading on the wooden swing on the covered front {{blank}} every afternoon.",
+    "blank": {
+      "word": "porch",
+      "prefix": "po"
+    },
+    "explanation": "A porch is a roofed platform outside the main entrance door of a home."
+  },
+  {
+    "id": "fitb-1013",
+    "difficulty": "easy",
+    "sentence": "Hang your wet raincoats inside the hallway {{blank}} near the front entrance door.",
+    "blank": {
+      "word": "closet",
+      "prefix": "clo"
+    },
+    "explanation": "A closet is a small enclosed room or space for storing coats and clothes."
+  },
+  {
+    "id": "fitb-1014",
+    "difficulty": "easy",
+    "sentence": "We lit dry oak logs in the brick {{blank}} to warm the living room.",
+    "blank": {
+      "word": "fireplace",
+      "prefix": "fire"
+    },
+    "explanation": "A fireplace is a brick opening in a wall made for safely burning wood indoors."
+  },
+  {
+    "id": "fitb-1015",
+    "difficulty": "easy",
+    "sentence": "After dinner, everyone carried their dirty plates straight into the bright {{blank}}.",
+    "blank": {
+      "word": "kitchen",
+      "prefix": "kit"
+    },
+    "explanation": "A kitchen is the room in a home where meals are cooked and cleaned."
+  },
+  {
+    "id": "fitb-1016",
+    "difficulty": "easy",
+    "sentence": "Turn off the hot gas burner on the {{blank}} before you leave the room.",
+    "blank": {
+      "word": "stove",
+      "prefix": "st"
+    },
+    "explanation": "A stove is an appliance with heated burners on top used for cooking food."
+  },
+  {
+    "id": "fitb-1017",
+    "difficulty": "easy",
+    "sentence": "Use thick mitts when pulling the hot roasting tray out of the {{blank}}.",
+    "blank": {
+      "word": "oven",
+      "prefix": "ov"
+    },
+    "explanation": "An oven is the enclosed heated box inside a cooker used for baking."
+  },
+  {
+    "id": "fitb-1018",
+    "difficulty": "easy",
+    "sentence": "Put the leftover soup inside the cold {{blank}} so it stays safe until tomorrow.",
+    "blank": {
+      "word": "fridge",
+      "prefix": "fri"
+    },
+    "explanation": "A fridge is an electric appliance that keeps drinks and food chilled."
+  },
+  {
+    "id": "fitb-1019",
+    "difficulty": "easy",
+    "sentence": "Store the tray of ice cubes inside the top {{blank}} until the party starts.",
+    "blank": {
+      "word": "freezer",
+      "prefix": "fre"
+    },
+    "explanation": "A freezer is a very cold compartment that keeps food and ice solid."
+  },
+  {
+    "id": "fitb-1020",
+    "difficulty": "easy",
+    "sentence": "Fill the electric {{blank}} with cold tap water to boil enough for two mugs.",
+    "blank": {
+      "word": "kettle",
+      "prefix": "ket"
+    },
+    "explanation": "A kettle is a spouted container designed specifically for boiling water quickly."
+  },
+  {
+    "id": "fitb-1021",
+    "difficulty": "easy",
+    "sentence": "Press the lever down on the {{blank}} so both slices turn crisp and warm.",
+    "blank": {
+      "word": "toaster",
+      "prefix": "toa"
+    },
+    "explanation": "A toaster is a small counter appliance that browns slices of bread using heat."
+  },
+  {
+    "id": "fitb-1022",
+    "difficulty": "easy",
+    "sentence": "Keep the plastic lid pressed tightly on the {{blank}} while the blades spin fast.",
+    "blank": {
+      "word": "blender",
+      "prefix": "ble"
+    },
+    "explanation": "A blender is an electric machine that mixes liquids and crushes soft ingredients."
+  },
+  {
+    "id": "fitb-1023",
+    "difficulty": "easy",
+    "sentence": "Reheat the cold bowl in the {{blank}} for one minute instead of using pans.",
+    "blank": {
+      "word": "microwave",
+      "prefix": "micr"
+    },
+    "explanation": "A microwave is a kitchen box that heats meals quickly using electric waves."
+  },
+  {
+    "id": "fitb-1024",
+    "difficulty": "easy",
+    "sentence": "Be very careful with that sharp chef {{blank}} while working on the cutting board.",
+    "blank": {
+      "word": "knife",
+      "prefix": "kn"
+    },
+    "explanation": "A knife is a sharp tool with a metal blade used for cutting."
+  },
+  {
+    "id": "fitb-1025",
+    "difficulty": "easy",
+    "sentence": "Set one clean ceramic {{blank}} in front of each chair around the dining table.",
+    "blank": {
+      "word": "plate",
+      "prefix": "pl"
+    },
+    "explanation": "A plate is a flat round dish used to serve a single meal."
+  },
+  {
+    "id": "fitb-1026",
+    "difficulty": "easy",
+    "sentence": "Tie the cotton {{blank}} around your waist so splatters never stain your clean shirt.",
+    "blank": {
+      "word": "apron",
+      "prefix": "ap"
+    },
+    "explanation": "An apron is a cloth cover worn over clothes while cooking or cleaning."
+  },
+  {
+    "id": "fitb-1027",
+    "difficulty": "easy",
+    "sentence": "Squeeze extra dish soap onto the yellow {{blank}} before scrubbing the greasy frying pan.",
+    "blank": {
+      "word": "sponge",
+      "prefix": "spo"
+    },
+    "explanation": "A sponge is a soft porous pad that absorbs water and soap for washing."
+  },
+  {
+    "id": "fitb-1028",
+    "difficulty": "easy",
+    "sentence": "Place a folded paper {{blank}} beside each fork so guests can wipe their mouths.",
+    "blank": {
+      "word": "napkin",
+      "prefix": "nap"
+    },
+    "explanation": "A napkin is a small cloth or paper square used during meals for wiping."
+  },
+  {
+    "id": "fitb-1029",
+    "difficulty": "easy",
+    "sentence": "Turn off the dripping metal {{blank}} tightly so water stops running down the drain.",
+    "blank": {
+      "word": "faucet",
+      "prefix": "fau"
+    },
+    "explanation": "A faucet is the spout and handle that controls water flow over a sink."
+  },
+  {
+    "id": "fitb-1030",
+    "difficulty": "easy",
+    "sentence": "Please wipe the crumbs off the long marble {{blank}} beside the kitchen sink.",
+    "blank": {
+      "word": "counter",
+      "prefix": "cou"
+    },
+    "explanation": "A counter is a flat raised surface used for preparing food and holding appliances."
+  },
+  {
+    "id": "fitb-1031",
+    "difficulty": "easy",
+    "sentence": "Dad fell asleep watching television inside his wide leather {{blank}} by the fireplace.",
+    "blank": {
+      "word": "armchair",
+      "prefix": "armc"
+    },
+    "explanation": "An armchair is a large comfortable chair with side supports for both arms."
+  },
+  {
+    "id": "fitb-1032",
+    "difficulty": "easy",
+    "sentence": "We all sat together on the long gray {{blank}} to watch a movie tonight.",
+    "blank": {
+      "word": "couch",
+      "prefix": "co"
+    },
+    "explanation": "A couch is a long upholstered seat made for several people in a living room."
+  },
+  {
+    "id": "fitb-1033",
+    "difficulty": "easy",
+    "sentence": "She organized her favorite novels neatly along the tall wooden {{blank}} in her study.",
+    "blank": {
+      "word": "bookshelf",
+      "prefix": "book"
+    },
+    "explanation": "A bookshelf is a piece of furniture with flat ledges designed for holding books."
+  },
+  {
+    "id": "fitb-1034",
+    "difficulty": "easy",
+    "sentence": "Reach up to the top wooden {{blank}} to grab two tall drinking glasses.",
+    "blank": {
+      "word": "cabinet",
+      "prefix": "cab"
+    },
+    "explanation": "A cabinet is a wall cupboard with doors used for storing dishes and supplies."
+  },
+  {
+    "id": "fitb-1035",
+    "difficulty": "easy",
+    "sentence": "Put your neatly folded sweaters inside the second drawer of the bedroom {{blank}}.",
+    "blank": {
+      "word": "dresser",
+      "prefix": "dre"
+    },
+    "explanation": "A dresser is a low bedroom chest fitted with drawers for storing folded clothing."
+  },
+  {
+    "id": "fitb-1036",
+    "difficulty": "easy",
+    "sentence": "Our tiny bedroom has a tall white wooden {{blank}} for hanging dresses and coats.",
+    "blank": {
+      "word": "wardrobe",
+      "prefix": "ward"
+    },
+    "explanation": "A wardrobe is a tall standing cupboard built for hanging clothes inside a bedroom."
+  },
+  {
+    "id": "fitb-1037",
+    "difficulty": "easy",
+    "sentence": "We bought a firm new {{blank}} because our old bed hurt our backs.",
+    "blank": {
+      "word": "mattress",
+      "prefix": "matt"
+    },
+    "explanation": "A mattress is the thick soft rectangular pad placed directly on a bed frame."
+  },
+  {
+    "id": "fitb-1038",
+    "difficulty": "easy",
+    "sentence": "She fluffed her soft white {{blank}} before laying her tired head down to sleep.",
+    "blank": {
+      "word": "pillow",
+      "prefix": "pil"
+    },
+    "explanation": "A pillow is a stuffed cloth cushion that supports the head during rest."
+  },
+  {
+    "id": "fitb-1039",
+    "difficulty": "easy",
+    "sentence": "Pull the heavy wool {{blank}} up to your chin when the bedroom gets cold.",
+    "blank": {
+      "word": "blanket",
+      "prefix": "bla"
+    },
+    "explanation": "A blanket is a thick warm cloth cover placed over a bed for warmth."
+  },
+  {
+    "id": "fitb-1040",
+    "difficulty": "easy",
+    "sentence": "Put the extra yellow decorative {{blank}} behind your back on the sofa for support.",
+    "blank": {
+      "word": "cushion",
+      "prefix": "cus"
+    },
+    "explanation": "A cushion is a small soft pad placed on chairs or sofas for comfort."
+  },
+  {
+    "id": "fitb-1041",
+    "difficulty": "easy",
+    "sentence": "Slide open the top wooden desk {{blank}} to find my extra pens and scissors.",
+    "blank": {
+      "word": "drawer",
+      "prefix": "dra"
+    },
+    "explanation": "A drawer is a sliding box built into furniture to hold small everyday items."
+  },
+  {
+    "id": "fitb-1042",
+    "difficulty": "easy",
+    "sentence": "He wiped steam off the bathroom {{blank}} so he could see his face clearly.",
+    "blank": {
+      "word": "mirror",
+      "prefix": "mir"
+    },
+    "explanation": "A mirror is a reflective glass panel hanging on a wall for checking appearance."
+  },
+  {
+    "id": "fitb-1043",
+    "difficulty": "easy",
+    "sentence": "Glance up at the round wall {{blank}} above the door to check the time.",
+    "blank": {
+      "word": "clock",
+      "prefix": "cl"
+    },
+    "explanation": "A clock is a household device with hands or numbers that displays the time."
+  },
+  {
+    "id": "fitb-1044",
+    "difficulty": "easy",
+    "sentence": "Switch on the small bedside {{blank}} if you want to read before falling asleep.",
+    "blank": {
+      "word": "lamp",
+      "prefix": "la"
+    },
+    "explanation": "A lamp is a portable electric light placed on a desk or bedside table."
+  },
+  {
+    "id": "fitb-1045",
+    "difficulty": "easy",
+    "sentence": "Stretch the clean white cotton {{blank}} tightly across every corner of the mattress.",
+    "blank": {
+      "word": "sheet",
+      "prefix": "sh"
+    },
+    "explanation": "A sheet is a thin flat piece of fabric laid directly over a mattress."
+  },
+  {
+    "id": "fitb-1046",
+    "difficulty": "easy",
+    "sentence": "He put on a crisp white cotton {{blank}} with neat buttons under his jacket.",
+    "blank": {
+      "word": "shirt",
+      "prefix": "sh"
+    },
+    "explanation": "A shirt is a clothing top worn on the upper body, often with buttons."
+  },
+  {
+    "id": "fitb-1047",
+    "difficulty": "easy",
+    "sentence": "Grab your light waterproof {{blank}} from the hook because chilly wind is blowing outside.",
+    "blank": {
+      "word": "jacket",
+      "prefix": "jac"
+    },
+    "explanation": "A jacket is a short outer coat worn over regular clothes for warmth."
+  },
+  {
+    "id": "fitb-1048",
+    "difficulty": "easy",
+    "sentence": "She pulled on a thick knitted wool {{blank}} when the living room felt chilly.",
+    "blank": {
+      "word": "sweater",
+      "prefix": "swe"
+    },
+    "explanation": "A sweater is a warm knitted garment worn over a shirt on cool days."
+  },
+  {
+    "id": "fitb-1049",
+    "difficulty": "easy",
+    "sentence": "Wrap that soft plaid {{blank}} around your neck before stepping into the cold hallway.",
+    "blank": {
+      "word": "scarf",
+      "prefix": "sc"
+    },
+    "explanation": "A scarf is a long strip of fabric wrapped around the neck for warmth."
+  },
+  {
+    "id": "fitb-1050",
+    "difficulty": "easy",
+    "sentence": "Wear your warm leather {{blank}} outside so your fingers stay comfortable in the cold.",
+    "blank": {
+      "word": "gloves",
+      "prefix": "glo"
+    },
+    "explanation": "Gloves are coverings fitted separately over each hand and finger against cold weather."
+  },
+  {
+    "id": "fitb-1051",
+    "difficulty": "easy",
+    "sentence": "I can never find two matching {{blank}} inside my messy bedroom drawer each morning.",
+    "blank": {
+      "word": "socks",
+      "prefix": "so"
+    },
+    "explanation": "Socks are soft fabric coverings pulled over the feet inside everyday shoes."
+  },
+  {
+    "id": "fitb-1052",
+    "difficulty": "easy",
+    "sentence": "Clean off your wet muddy {{blank}} outside before bringing them onto the hallway rug.",
+    "blank": {
+      "word": "boots",
+      "prefix": "bo"
+    },
+    "explanation": "Boots are sturdy tall shoes designed to cover and protect the feet and ankles."
+  },
+  {
+    "id": "fitb-1053",
+    "difficulty": "easy",
+    "sentence": "He tied the laces on his white running {{blank}} before heading out the door.",
+    "blank": {
+      "word": "sneakers",
+      "prefix": "snea"
+    },
+    "explanation": "Sneakers are casual lace-up shoes with soft rubber soles for comfortable walking."
+  },
+  {
+    "id": "fitb-1054",
+    "difficulty": "easy",
+    "sentence": "She wears comfortable dark blue denim {{blank}} almost every weekend while doing house chores.",
+    "blank": {
+      "word": "jeans",
+      "prefix": "je"
+    },
+    "explanation": "Jeans are strong trousers made from thick cotton denim fabric for daily wear."
+  },
+  {
+    "id": "fitb-1055",
+    "difficulty": "easy",
+    "sentence": "She wore a pleated gray wool {{blank}} with a black belt and tidy blouse.",
+    "blank": {
+      "word": "skirt",
+      "prefix": "sk"
+    },
+    "explanation": "A skirt is a bottom garment that hangs freely downward from the waist."
+  },
+  {
+    "id": "fitb-1056",
+    "difficulty": "easy",
+    "sentence": "The metal {{blank}} on my winter coat got stuck halfway up near my chest.",
+    "blank": {
+      "word": "zipper",
+      "prefix": "zip"
+    },
+    "explanation": "A zipper is a sliding fastener with interlocking teeth used to close garments."
+  },
+  {
+    "id": "fitb-1057",
+    "difficulty": "easy",
+    "sentence": "A tiny plastic {{blank}} fell off my favorite blue shirt while I got dressed.",
+    "blank": {
+      "word": "button",
+      "prefix": "but"
+    },
+    "explanation": "A button is a small round disk sewn onto clothing to fasten edges together."
+  },
+  {
+    "id": "fitb-1058",
+    "difficulty": "easy",
+    "sentence": "Remember to check every pants {{blank}} for tissues before starting the washing machine.",
+    "blank": {
+      "word": "pocket",
+      "prefix": "poc"
+    },
+    "explanation": "A pocket is a small sewn pouch inside clothing for holding keys or coins."
+  },
+  {
+    "id": "fitb-1059",
+    "difficulty": "easy",
+    "sentence": "The kids changed into soft striped cotton {{blank}} right after brushing their teeth tonight.",
+    "blank": {
+      "word": "pajamas",
+      "prefix": "paj"
+    },
+    "explanation": "Pajamas are a loose comfortable shirt and pants worn indoors while sleeping."
+  },
+  {
+    "id": "fitb-1060",
+    "difficulty": "easy",
+    "sentence": "Keep your warm furry {{blank}} beside the bed so your feet stay off cold tile.",
+    "blank": {
+      "word": "slippers",
+      "prefix": "slip"
+    },
+    "explanation": "Slippers are soft flat shoes worn comfortably only inside the house."
+  },
+  {
+    "id": "fitb-1061",
+    "difficulty": "easy",
+    "sentence": "She rolled up each long shirt {{blank}} past her elbows before washing the dishes.",
+    "blank": {
+      "word": "sleeve",
+      "prefix": "sle"
+    },
+    "explanation": "A sleeve is the tubular part of a garment that covers a person's arm."
+  },
+  {
+    "id": "fitb-1062",
+    "difficulty": "easy",
+    "sentence": "He takes a quick hot {{blank}} every morning right after his alarm rings loudly.",
+    "blank": {
+      "word": "shower",
+      "prefix": "sho"
+    },
+    "explanation": "A shower is a standing bathroom stall that sprays warm water from overhead."
+  },
+  {
+    "id": "fitb-1063",
+    "difficulty": "easy",
+    "sentence": "Fill the deep white ceramic {{blank}} halfway with warm water for an evening soak.",
+    "blank": {
+      "word": "bathtub",
+      "prefix": "bat"
+    },
+    "explanation": "A bathtub is a large long basin in a bathroom filled for soaking."
+  },
+  {
+    "id": "fitb-1064",
+    "difficulty": "easy",
+    "sentence": "Grab a dry fluffy cotton {{blank}} from the rack when you step out wet.",
+    "blank": {
+      "word": "towel",
+      "prefix": "to"
+    },
+    "explanation": "A towel is a thick absorbent cloth used to dry skin or wet dishes."
+  },
+  {
+    "id": "fitb-1065",
+    "difficulty": "easy",
+    "sentence": "Rub your wet hands together with scented bar {{blank}} for at least twenty seconds.",
+    "blank": {
+      "word": "soap",
+      "prefix": "so"
+    },
+    "explanation": "Soap is a cleansing bar or liquid mixed with water to wash away dirt."
+  },
+  {
+    "id": "fitb-1066",
+    "difficulty": "easy",
+    "sentence": "Pour a little lemon {{blank}} into your palm before washing your wet hair tonight.",
+    "blank": {
+      "word": "shampoo",
+      "prefix": "sha"
+    },
+    "explanation": "Shampoo is a foaming liquid cleanser specifically made for washing the scalp and hair."
+  },
+  {
+    "id": "fitb-1067",
+    "difficulty": "easy",
+    "sentence": "Replace the dull blade inside your shaving {{blank}} before cutting your chin by mistake.",
+    "blank": {
+      "word": "razor",
+      "prefix": "ra"
+    },
+    "explanation": "A razor is a small handheld tool with a sharp blade for removing hair."
+  },
+  {
+    "id": "fitb-1068",
+    "difficulty": "easy",
+    "sentence": "Rub soothing hand {{blank}} onto your dry skin after washing dishes in hot water.",
+    "blank": {
+      "word": "lotion",
+      "prefix": "lot"
+    },
+    "explanation": "Lotion is a smooth moisturizing cream applied to soften dry hands and skin."
+  },
+  {
+    "id": "fitb-1069",
+    "difficulty": "easy",
+    "sentence": "She sprayed a light drop of floral {{blank}} onto her wrists before leaving home.",
+    "blank": {
+      "word": "perfume",
+      "prefix": "per"
+    },
+    "explanation": "Perfume is a scented liquid applied lightly to the body for a pleasant smell."
+  },
+  {
+    "id": "fitb-1070",
+    "difficulty": "easy",
+    "sentence": "Keep a box of soft white {{blank}} on the nightstand for blowing your nose.",
+    "blank": {
+      "word": "tissues",
+      "prefix": "tis"
+    },
+    "explanation": "Tissues are thin disposable paper sheets kept handy for wiping the nose or face."
+  },
+  {
+    "id": "fitb-1071",
+    "difficulty": "easy",
+    "sentence": "After showering each morning, he applies stick {{blank}} under both arms before getting dressed.",
+    "blank": {
+      "word": "deodorant",
+      "prefix": "deod"
+    },
+    "explanation": "Deodorant is a daily care product used under arms to prevent body odor."
+  },
+  {
+    "id": "fitb-1072",
+    "difficulty": "easy",
+    "sentence": "Dentists remind us to {{blank}} carefully between every tooth before going to bed nightly.",
+    "blank": {
+      "word": "floss",
+      "prefix": "fl"
+    },
+    "explanation": "To floss means to clean between teeth using a thin piece of thread."
+  },
+  {
+    "id": "fitb-1073",
+    "difficulty": "easy",
+    "sentence": "He puts warm white foam on his chin to {{blank}} every weekday morning.",
+    "blank": {
+      "word": "shave",
+      "prefix": "sh"
+    },
+    "explanation": "To shave means to remove hair from the skin closely using a razor."
+  },
+  {
+    "id": "fitb-1074",
+    "difficulty": "easy",
+    "sentence": "Set your bedside {{blank}} for six thirty so you wake up on time tomorrow.",
+    "blank": {
+      "word": "alarm",
+      "prefix": "al"
+    },
+    "explanation": "An alarm is a ringing sound set on a clock to wake someone up."
+  },
+  {
+    "id": "fitb-1075",
+    "difficulty": "easy",
+    "sentence": "Every Saturday morning, we wash two huge baskets of dirty family {{blank}} downstairs.",
+    "blank": {
+      "word": "laundry",
+      "prefix": "lau"
+    },
+    "explanation": "Laundry refers to dirty clothes, towels, and sheets that need to be washed."
+  },
+  {
+    "id": "fitb-1076",
+    "difficulty": "easy",
+    "sentence": "Pour one cap of blue liquid {{blank}} into the top tray of the washer.",
+    "blank": {
+      "word": "detergent",
+      "prefix": "dete"
+    },
+    "explanation": "Detergent is a strong cleaning soap made for washing clothes or dirty dishes."
+  },
+  {
+    "id": "fitb-1077",
+    "difficulty": "easy",
+    "sentence": "Slide your clean ironed jacket onto a wooden {{blank}} inside the bedroom closet.",
+    "blank": {
+      "word": "hanger",
+      "prefix": "han"
+    },
+    "explanation": "A hanger is a curved frame with a hook used for suspending clothes neatly."
+  },
+  {
+    "id": "fitb-1078",
+    "difficulty": "easy",
+    "sentence": "Grab the straw {{blank}} from the corner to push crumbs off the kitchen tiles.",
+    "blank": {
+      "word": "broom",
+      "prefix": "br"
+    },
+    "explanation": "A broom is a long-handled sweeping brush used for clearing dust from floors."
+  },
+  {
+    "id": "fitb-1079",
+    "difficulty": "easy",
+    "sentence": "Fill the blue plastic {{blank}} with soapy warm water before mopping the hallway floor.",
+    "blank": {
+      "word": "bucket",
+      "prefix": "buc"
+    },
+    "explanation": "A bucket is a deep open container with a handle used for carrying water."
+  },
+  {
+    "id": "fitb-1080",
+    "difficulty": "easy",
+    "sentence": "Please {{blank}} the loose dry crumbs under the dining table before guests arrive.",
+    "blank": {
+      "word": "sweep",
+      "prefix": "sw"
+    },
+    "explanation": "To sweep means to brush dirt or dust away from a floor using a broom."
+  },
+  {
+    "id": "fitb-1081",
+    "difficulty": "easy",
+    "sentence": "You need to {{blank}} the burnt grease off the sink with extra soap today.",
+    "blank": {
+      "word": "scrub",
+      "prefix": "sc"
+    },
+    "explanation": "To scrub means to rub a dirty surface hard with a brush or sponge."
+  },
+  {
+    "id": "fitb-1082",
+    "difficulty": "easy",
+    "sentence": "Always {{blank}} all the white soap bubbles off every glass under clear running water.",
+    "blank": {
+      "word": "rinse",
+      "prefix": "ri"
+    },
+    "explanation": "To rinse means to wash remaining soap or dirt away using clean water."
+  },
+  {
+    "id": "fitb-1083",
+    "difficulty": "easy",
+    "sentence": "We usually {{blank}} the dusty living room rug on Sunday afternoons before resting.",
+    "blank": {
+      "word": "vacuum",
+      "prefix": "vac"
+    },
+    "explanation": "To vacuum means to clean carpets or floors using an electric suction machine."
+  },
+  {
+    "id": "fitb-1084",
+    "difficulty": "easy",
+    "sentence": "Use a soft cloth and wax to {{blank}} the wooden dining table until shiny.",
+    "blank": {
+      "word": "polish",
+      "prefix": "pol"
+    },
+    "explanation": "To polish means to rub a surface smoothly so it looks bright and glossy."
+  },
+  {
+    "id": "fitb-1085",
+    "difficulty": "easy",
+    "sentence": "Always {{blank}} the hot toaster cord from the wall outlet after finishing breakfast.",
+    "blank": {
+      "word": "unplug",
+      "prefix": "unp"
+    },
+    "explanation": "To unplug means to pull an electrical cord safely out of a wall socket."
+  },
+  {
+    "id": "fitb-1086",
+    "difficulty": "easy",
+    "sentence": "Help me neatly {{blank}} these dry warm towels before putting them in the closet.",
+    "blank": {
+      "word": "fold",
+      "prefix": "fo"
+    },
+    "explanation": "To fold means to bend cloth or clothes neatly into smaller flat stacks."
+  },
+  {
+    "id": "fitb-1087",
+    "difficulty": "easy",
+    "sentence": "He had to {{blank}} his wrinkled white work shirt flat before leaving the house.",
+    "blank": {
+      "word": "iron",
+      "prefix": "ir"
+    },
+    "explanation": "To iron means to press clothes with a heated metal tool to remove wrinkles."
+  },
+  {
+    "id": "fitb-1088",
+    "difficulty": "easy",
+    "sentence": "Let us {{blank}} the kitchen floor and wipe every mirror before our guests arrive.",
+    "blank": {
+      "word": "clean",
+      "prefix": "cl"
+    },
+    "explanation": "To clean means to remove dirt, spots, or clutter from a home surface."
+  },
+  {
+    "id": "fitb-1089",
+    "difficulty": "easy",
+    "sentence": "Remember to {{blank}} your teeth gently for two full minutes twice every day.",
+    "blank": {
+      "word": "brush",
+      "prefix": "br"
+    },
+    "explanation": "To brush means to scrub teeth or smooth hair using a bristle tool."
+  },
+  {
+    "id": "fitb-1090",
+    "difficulty": "easy",
+    "sentence": "We always {{blank}} the cotton bed sheets once a week for better sleep.",
+    "blank": {
+      "word": "change",
+      "prefix": "cha"
+    },
+    "explanation": "To change bed sheets means to replace used coverings with fresh washed ones."
+  },
+  {
+    "id": "fitb-1091",
+    "difficulty": "easy",
+    "sentence": "His teen bedroom looked very {{blank}} with clothes thrown everywhere across the unmade bed.",
+    "blank": {
+      "word": "messy",
+      "prefix": "me"
+    },
+    "explanation": "Messy describes a room or space that looks cluttered, untidy, and disorganized."
+  },
+  {
+    "id": "fitb-1092",
+    "difficulty": "easy",
+    "sentence": "Those high wooden bookshelves grew very {{blank}} because nobody wiped them for three months.",
+    "blank": {
+      "word": "dusty",
+      "prefix": "du"
+    },
+    "explanation": "Dusty describes furniture or surfaces covered in a fine gray layer of dirt."
+  },
+  {
+    "id": "fitb-1093",
+    "difficulty": "easy",
+    "sentence": "After drying on high heat, those jeans felt too {{blank}} around his waist.",
+    "blank": {
+      "word": "tight",
+      "prefix": "ti"
+    },
+    "explanation": "Tight describes clothing or shoes that fit too closely and feel uncomfortable."
+  },
+  {
+    "id": "fitb-1094",
+    "difficulty": "easy",
+    "sentence": "That oversized gray jacket looks far too {{blank}} and baggy around her narrow shoulders.",
+    "blank": {
+      "word": "loose",
+      "prefix": "lo"
+    },
+    "explanation": "Loose describes clothing that hangs widely and does not fit close to skin."
+  },
+  {
+    "id": "fitb-1095",
+    "difficulty": "easy",
+    "sentence": "Tall glass doors make the kitchen feel wonderfully {{blank}} during sunny morning hours.",
+    "blank": {
+      "word": "bright",
+      "prefix": "bri"
+    },
+    "explanation": "Bright describes a room filled with plenty of cheerful natural or electric light."
+  },
+  {
+    "id": "fitb-1096",
+    "difficulty": "easy",
+    "sentence": "Toss your mud-stained {{blank}} socks inside the laundry hamper instead of onto the floor.",
+    "blank": {
+      "word": "dirty",
+      "prefix": "di"
+    },
+    "explanation": "Dirty describes clothes or household items covered with stains, mud, or dust."
+  },
+  {
+    "id": "fitb-1097",
+    "difficulty": "easy",
+    "sentence": "Warm blankets and soft lamp light make the little living room feel very {{blank}}.",
+    "blank": {
+      "word": "cozy",
+      "prefix": "co"
+    },
+    "explanation": "Cozy describes a home space that feels warm, comfortable, and relaxing to enter."
+  },
+  {
+    "id": "fitb-1098",
+    "difficulty": "easy",
+    "sentence": "Nothing feels better than sleeping on crisp {{blank}} sheets straight from the dryer.",
+    "blank": {
+      "word": "fresh",
+      "prefix": "fr"
+    },
+    "explanation": "Fresh describes newly washed clothes or linens that smell clean and pleasant."
+  },
+  {
+    "id": "fitb-1099",
+    "difficulty": "easy",
+    "sentence": "After spending twenty minutes picking up clutter, the bedroom finally looked neat and {{blank}}.",
+    "blank": {
+      "word": "tidy",
+      "prefix": "ti"
+    },
+    "explanation": "Tidy describes a room or desk where everything sits neatly in its place."
+  },
+  {
+    "id": "fitb-1100",
+    "difficulty": "easy",
+    "sentence": "Please put the dishes away because the drying rack is never completely {{blank}} otherwise.",
+    "blank": {
+      "word": "empty",
+      "prefix": "em"
+    },
+    "explanation": "Empty describes a basket, shelf, or rack that has nothing left inside it."
+  },
+  {
+    "id": "fitb-1101",
+    "difficulty": "easy",
+    "sentence": "He peeled a ripe yellow {{blank}} and sliced it over his morning oatmeal.",
+    "blank": {
+      "word": "banana",
+      "prefix": "ban"
+    },
+    "explanation": "A banana is a long yellow fruit with soft sweet flesh inside."
+  },
+  {
+    "id": "fitb-1102",
+    "difficulty": "easy",
+    "sentence": "I squeezed two sweet {{blank}} halves into a glass for fresh breakfast juice.",
+    "blank": {
+      "word": "orange",
+      "prefix": "ora"
+    },
+    "explanation": "An orange is a round citrus fruit known for its sweet juice."
+  },
+  {
+    "id": "fitb-1103",
+    "difficulty": "easy",
+    "sentence": "Please add a slice of sour yellow {{blank}} to my glass of iced tea.",
+    "blank": {
+      "word": "lemon",
+      "prefix": "le"
+    },
+    "explanation": "A lemon is a bright yellow citrus fruit with sharp sour juice."
+  },
+  {
+    "id": "fitb-1104",
+    "difficulty": "easy",
+    "sentence": "My eyes always water whenever I chop a raw {{blank}} on the board.",
+    "blank": {
+      "word": "onion",
+      "prefix": "on"
+    },
+    "explanation": "An onion is a layered vegetable with a strong smell and sharp flavor."
+  },
+  {
+    "id": "fitb-1105",
+    "difficulty": "easy",
+    "sentence": "The chef cooked crushed cloves of {{blank}} in olive oil until they smelled wonderful.",
+    "blank": {
+      "word": "garlic",
+      "prefix": "gar"
+    },
+    "explanation": "Garlic is a small white bulb used to add strong savory flavor."
+  },
+  {
+    "id": "fitb-1106",
+    "difficulty": "easy",
+    "sentence": "She packed a crunchy raw {{blank}} stick next to her dip for lunch.",
+    "blank": {
+      "word": "carrot",
+      "prefix": "car"
+    },
+    "explanation": "A carrot is a sweet orange root vegetable that grows underground."
+  },
+  {
+    "id": "fitb-1107",
+    "difficulty": "easy",
+    "sentence": "We baked a large {{blank}} in the oven and topped it with melted butter.",
+    "blank": {
+      "word": "potato",
+      "prefix": "pot"
+    },
+    "explanation": "A potato is a soft starchy vegetable often baked, boiled, or fried."
+  },
+  {
+    "id": "fitb-1108",
+    "difficulty": "easy",
+    "sentence": "She placed a thick red {{blank}} slice inside her toasted turkey sandwich.",
+    "blank": {
+      "word": "tomato",
+      "prefix": "tom"
+    },
+    "explanation": "A tomato is a juicy red fruit commonly eaten like a vegetable."
+  },
+  {
+    "id": "fitb-1109",
+    "difficulty": "easy",
+    "sentence": "Wash the green {{blank}} leaves well before tossing them into the lunch bowl.",
+    "blank": {
+      "word": "lettuce",
+      "prefix": "let"
+    },
+    "explanation": "Lettuce is a crisp leafy vegetable used as the base of salads."
+  },
+  {
+    "id": "fitb-1110",
+    "difficulty": "easy",
+    "sentence": "He stirred dark green {{blank}} leaves into the hot pasta until they wilted.",
+    "blank": {
+      "word": "spinach",
+      "prefix": "spi"
+    },
+    "explanation": "Spinach is a healthy dark green leafy vegetable eaten raw or cooked."
+  },
+  {
+    "id": "fitb-1111",
+    "difficulty": "easy",
+    "sentence": "The baker topped the chocolate cake with one bright red {{blank}} in the center.",
+    "blank": {
+      "word": "cherry",
+      "prefix": "che"
+    },
+    "explanation": "A cherry is a small round red fruit with a hard pit inside."
+  },
+  {
+    "id": "fitb-1112",
+    "difficulty": "easy",
+    "sentence": "We blended sweet tropical {{blank}} chunks with yogurt to make a cold summer drink.",
+    "blank": {
+      "word": "mango",
+      "prefix": "ma"
+    },
+    "explanation": "A mango is a sweet tropical fruit with soft golden flesh."
+  },
+  {
+    "id": "fitb-1113",
+    "difficulty": "easy",
+    "sentence": "Juice ran down his chin when he bit into the soft fuzzy {{blank}}.",
+    "blank": {
+      "word": "peach",
+      "prefix": "pe"
+    },
+    "explanation": "A peach is a sweet juicy fruit with soft fuzzy skin."
+  },
+  {
+    "id": "fitb-1114",
+    "difficulty": "easy",
+    "sentence": "She added thin green {{blank}} circles to the pitcher of cold water.",
+    "blank": {
+      "word": "cucumber",
+      "prefix": "cucu"
+    },
+    "explanation": "A cucumber is a cool crisp green vegetable often sliced for salads."
+  },
+  {
+    "id": "fitb-1115",
+    "difficulty": "easy",
+    "sentence": "My daughter enjoys dipping warm steamed green {{blank}} pieces into melted cheese.",
+    "blank": {
+      "word": "broccoli",
+      "prefix": "broc"
+    },
+    "explanation": "Broccoli is a green vegetable with thick stems and small flower heads."
+  },
+  {
+    "id": "fitb-1116",
+    "difficulty": "easy",
+    "sentence": "We bought a warm loaf of freshly baked {{blank}} from the corner bakery.",
+    "blank": {
+      "word": "bread",
+      "prefix": "br"
+    },
+    "explanation": "Bread is a basic baked food made from flour, water, and yeast."
+  },
+  {
+    "id": "fitb-1117",
+    "difficulty": "easy",
+    "sentence": "Spread a thin layer of soft {{blank}} on your warm toast before eating.",
+    "blank": {
+      "word": "butter",
+      "prefix": "but"
+    },
+    "explanation": "Butter is a rich yellow dairy spread made by churning cream."
+  },
+  {
+    "id": "fitb-1118",
+    "difficulty": "easy",
+    "sentence": "He grated sharp yellow {{blank}} over the hot spaghetti just before serving dinner.",
+    "blank": {
+      "word": "cheese",
+      "prefix": "che"
+    },
+    "explanation": "Cheese is a solid savory food made from pressed and aged milk."
+  },
+  {
+    "id": "fitb-1119",
+    "difficulty": "easy",
+    "sentence": "Do you take one spoonful of white {{blank}} in your morning hot tea?",
+    "blank": {
+      "word": "sugar",
+      "prefix": "su"
+    },
+    "explanation": "Sugar is a sweet white crystal substance used in drinks and baking."
+  },
+  {
+    "id": "fitb-1120",
+    "difficulty": "easy",
+    "sentence": "The baker dusted the table with white {{blank}} before rolling out the dough.",
+    "blank": {
+      "word": "flour",
+      "prefix": "fl"
+    },
+    "explanation": "Flour is a fine powder made from grain used in baking bread."
+  },
+  {
+    "id": "fitb-1121",
+    "difficulty": "easy",
+    "sentence": "Stir a spoonful of golden {{blank}} into warm lemon water for your throat.",
+    "blank": {
+      "word": "honey",
+      "prefix": "ho"
+    },
+    "explanation": "Honey is a thick sweet liquid made by bees from flower nectar."
+  },
+  {
+    "id": "fitb-1122",
+    "difficulty": "easy",
+    "sentence": "Every weekday morning, my brother pours cold milk over a bowl of {{blank}}.",
+    "blank": {
+      "word": "cereal",
+      "prefix": "cer"
+    },
+    "explanation": "Cereal is a common breakfast food made from grains eaten with milk."
+  },
+  {
+    "id": "fitb-1123",
+    "difficulty": "easy",
+    "sentence": "We ordered a steaming bowl of chicken soup filled with long soft {{blank}}.",
+    "blank": {
+      "word": "noodles",
+      "prefix": "noo"
+    },
+    "explanation": "Noodles are thin strips of dough boiled in water, soup, or broth."
+  },
+  {
+    "id": "fitb-1124",
+    "difficulty": "easy",
+    "sentence": "Boil the dry Italian {{blank}} for nine minutes until it is softly cooked.",
+    "blank": {
+      "word": "pasta",
+      "prefix": "pa"
+    },
+    "explanation": "Pasta is an Italian food made from wheat dough shaped and boiled."
+  },
+  {
+    "id": "fitb-1125",
+    "difficulty": "easy",
+    "sentence": "For lunch I tossed cucumbers, greens, and olives together to make a light {{blank}}.",
+    "blank": {
+      "word": "salad",
+      "prefix": "sa"
+    },
+    "explanation": "A salad is a cold dish of mixed raw vegetables or greens."
+  },
+  {
+    "id": "fitb-1126",
+    "difficulty": "easy",
+    "sentence": "She put ham, greens, and mustard between two slices of soft bread for a {{blank}}.",
+    "blank": {
+      "word": "sandwich",
+      "prefix": "sand"
+    },
+    "explanation": "A sandwich consists of fillings placed between two slices of bread."
+  },
+  {
+    "id": "fitb-1127",
+    "difficulty": "easy",
+    "sentence": "The kids enjoyed a warm chocolate chip {{blank}} with a glass of milk.",
+    "blank": {
+      "word": "cookie",
+      "prefix": "coo"
+    },
+    "explanation": "A cookie is a small flat sweet baked treat, often crisp or chewy."
+  },
+  {
+    "id": "fitb-1128",
+    "difficulty": "easy",
+    "sentence": "After our main course, we shared a slice of apple pie for {{blank}}.",
+    "blank": {
+      "word": "dessert",
+      "prefix": "des"
+    },
+    "explanation": "Dessert is the sweet course eaten at the end of a meal."
+  },
+  {
+    "id": "fitb-1129",
+    "difficulty": "easy",
+    "sentence": "Pour the warm tomato {{blank}} over the meatballs right before serving the plates.",
+    "blank": {
+      "word": "sauce",
+      "prefix": "sa"
+    },
+    "explanation": "Sauce is a thick liquid served over food to add extra flavor."
+  },
+  {
+    "id": "fitb-1130",
+    "difficulty": "easy",
+    "sentence": "He twisted the grinder to sprinkle fresh black {{blank}} onto his fried eggs.",
+    "blank": {
+      "word": "pepper",
+      "prefix": "pep"
+    },
+    "explanation": "Pepper is a dark spicy seasoning often used alongside salt on food."
+  },
+  {
+    "id": "fitb-1131",
+    "difficulty": "easy",
+    "sentence": "She whipped the cold heavy {{blank}} until it became light, fluffy, and white.",
+    "blank": {
+      "word": "cream",
+      "prefix": "cr"
+    },
+    "explanation": "Cream is the thick rich layer of fat taken from milk."
+  },
+  {
+    "id": "fitb-1132",
+    "difficulty": "easy",
+    "sentence": "My sister likes thick plain {{blank}} topped with fresh berries and crunchy nuts.",
+    "blank": {
+      "word": "yogurt",
+      "prefix": "yog"
+    },
+    "explanation": "Yogurt is a smooth sour-sweet dairy food made by fermenting milk."
+  },
+  {
+    "id": "fitb-1133",
+    "difficulty": "easy",
+    "sentence": "Mix olive oil with sour apple {{blank}} to make a simple dressing.",
+    "blank": {
+      "word": "vinegar",
+      "prefix": "vin"
+    },
+    "explanation": "Vinegar is a sharp sour liquid used in dressings, cooking, and pickling."
+  },
+  {
+    "id": "fitb-1134",
+    "difficulty": "easy",
+    "sentence": "Most people in the office drink a hot cup of roasted {{blank}} each morning.",
+    "blank": {
+      "word": "coffee",
+      "prefix": "cof"
+    },
+    "explanation": "Coffee is a hot dark drink brewed from roasted ground beans."
+  },
+  {
+    "id": "fitb-1135",
+    "difficulty": "easy",
+    "sentence": "My daughter prefers cold apple {{blank}} with her breakfast instead of plain milk.",
+    "blank": {
+      "word": "juice",
+      "prefix": "ju"
+    },
+    "explanation": "Juice is the sweet liquid pressed from fresh fruits or vegetables."
+  },
+  {
+    "id": "fitb-1136",
+    "difficulty": "easy",
+    "sentence": "On hot summer afternoons, they sell cold sweet {{blank}} outside the park gate.",
+    "blank": {
+      "word": "lemonade",
+      "prefix": "lemo"
+    },
+    "explanation": "Lemonade is a refreshing sweet drink made from lemons, water, and sugar."
+  },
+  {
+    "id": "fitb-1137",
+    "difficulty": "easy",
+    "sentence": "He blended strawberries, yogurt, and ice together to make a thick morning {{blank}}.",
+    "blank": {
+      "word": "smoothie",
+      "prefix": "smoo"
+    },
+    "explanation": "A smoothie is a thick cold drink made from blended fruit."
+  },
+  {
+    "id": "fitb-1138",
+    "difficulty": "easy",
+    "sentence": "She used a metal {{blank}} to shred cheddar cheese over the hot pasta bowl.",
+    "blank": {
+      "word": "grater",
+      "prefix": "gra"
+    },
+    "explanation": "A grater is a kitchen tool with sharp holes used to shred cheese."
+  },
+  {
+    "id": "fitb-1139",
+    "difficulty": "easy",
+    "sentence": "We waved at the friendly {{blank}} to ask for extra glasses of cold water.",
+    "blank": {
+      "word": "waiter",
+      "prefix": "wai"
+    },
+    "explanation": "A waiter is a restaurant worker who takes orders and serves meals."
+  },
+  {
+    "id": "fitb-1140",
+    "difficulty": "easy",
+    "sentence": "She flipped the golden pancakes in the frying pan with a flat {{blank}}.",
+    "blank": {
+      "word": "spatula",
+      "prefix": "spa"
+    },
+    "explanation": "A spatula is a flat kitchen tool used for lifting or turning food in pans."
+  },
+  {
+    "id": "fitb-1141",
+    "difficulty": "easy",
+    "sentence": "My grandmother wrote down her secret soup {{blank}} on a small index card.",
+    "blank": {
+      "word": "recipe",
+      "prefix": "rec"
+    },
+    "explanation": "A recipe is a list of ingredients and steps for cooking something."
+  },
+  {
+    "id": "fitb-1142",
+    "difficulty": "easy",
+    "sentence": "We walk to the neighborhood {{blank}} every Sunday morning for fresh warm croissants.",
+    "blank": {
+      "word": "bakery",
+      "prefix": "bak"
+    },
+    "explanation": "A bakery is a shop where bread, cakes, and pastries are made."
+  },
+  {
+    "id": "fitb-1143",
+    "difficulty": "easy",
+    "sentence": "Could you bring us the dinner {{blank}} so we can choose our meals?",
+    "blank": {
+      "word": "menu",
+      "prefix": "me"
+    },
+    "explanation": "A menu is a printed list of food and drinks you can order."
+  },
+  {
+    "id": "fitb-1144",
+    "difficulty": "easy",
+    "sentence": "Use a deep metal {{blank}} instead of a fork to eat hot soup.",
+    "blank": {
+      "word": "spoon",
+      "prefix": "sp"
+    },
+    "explanation": "A spoon is an eating tool with a round bowl for liquids."
+  },
+  {
+    "id": "fitb-1145",
+    "difficulty": "easy",
+    "sentence": "Use a wire {{blank}} to beat the eggs and milk smoothly in the bowl.",
+    "blank": {
+      "word": "whisk",
+      "prefix": "wh"
+    },
+    "explanation": "A whisk is a kitchen tool used to beat eggs, cream, or sauces quickly."
+  },
+  {
+    "id": "fitb-1146",
+    "difficulty": "easy",
+    "sentence": "The waiter set each hot teacup on a matching small white {{blank}} carefully.",
+    "blank": {
+      "word": "saucer",
+      "prefix": "sau"
+    },
+    "explanation": "A saucer is a small shallow dish placed underneath a teacup or coffee cup."
+  },
+  {
+    "id": "fitb-1147",
+    "difficulty": "easy",
+    "sentence": "We ordered warm garlic mushrooms as a light {{blank}} before our main dishes.",
+    "blank": {
+      "word": "starter",
+      "prefix": "sta"
+    },
+    "explanation": "A starter is a small first dish served before the main meal."
+  },
+  {
+    "id": "fitb-1148",
+    "difficulty": "easy",
+    "sentence": "Our whole family sits together around the table for {{blank}} at seven o'clock.",
+    "blank": {
+      "word": "dinner",
+      "prefix": "din"
+    },
+    "explanation": "Dinner is the main evening meal eaten at the end of the day."
+  },
+  {
+    "id": "fitb-1149",
+    "difficulty": "easy",
+    "sentence": "I never skip {{blank}} because eating eggs and toast gives me morning energy.",
+    "blank": {
+      "word": "breakfast",
+      "prefix": "brea"
+    },
+    "explanation": "Breakfast is the first meal you eat shortly after waking up."
+  },
+  {
+    "id": "fitb-1150",
+    "difficulty": "easy",
+    "sentence": "We keep canned beans, rice, and dry pasta on the wooden {{blank}} shelves.",
+    "blank": {
+      "word": "pantry",
+      "prefix": "pan"
+    },
+    "explanation": "A pantry is a small room or cupboard used for storing dry food items."
+  },
+  {
+    "id": "fitb-1151",
+    "difficulty": "easy",
+    "sentence": "He poured orange juice from the tall glass {{blank}} into three small cups.",
+    "blank": {
+      "word": "pitcher",
+      "prefix": "pit"
+    },
+    "explanation": "A pitcher is a large container with a handle and spout for pouring drinks."
+  },
+  {
+    "id": "fitb-1152",
+    "difficulty": "easy",
+    "sentence": "Are you ready to {{blank}} your drinks now, or do you need longer?",
+    "blank": {
+      "word": "order",
+      "prefix": "or"
+    },
+    "explanation": "To order means to ask a waiter for the food you want."
+  },
+  {
+    "id": "fitb-1153",
+    "difficulty": "easy",
+    "sentence": "Restaurants usually {{blank}} hot meals within twenty minutes after taking your request.",
+    "blank": {
+      "word": "serve",
+      "prefix": "se"
+    },
+    "explanation": "To serve means to bring prepared food or drinks to guests."
+  },
+  {
+    "id": "fitb-1154",
+    "difficulty": "easy",
+    "sentence": "We plan to {{blank}} a fresh chocolate birthday cake in the oven tonight.",
+    "blank": {
+      "word": "bake",
+      "prefix": "ba"
+    },
+    "explanation": "To bake means to cook bread, cakes, or food using dry oven heat."
+  },
+  {
+    "id": "fitb-1155",
+    "difficulty": "easy",
+    "sentence": "You need to {{blank}} the water until bubbles rise before adding the noodles.",
+    "blank": {
+      "word": "boil",
+      "prefix": "bo"
+    },
+    "explanation": "To boil means to heat a liquid until it bubbles vigorously."
+  },
+  {
+    "id": "fitb-1156",
+    "difficulty": "easy",
+    "sentence": "Please {{blank}} the green herbs into tiny pieces using the large cutting board.",
+    "blank": {
+      "word": "chop",
+      "prefix": "ch"
+    },
+    "explanation": "To chop means to cut food quickly into small rough pieces."
+  },
+  {
+    "id": "fitb-1157",
+    "difficulty": "easy",
+    "sentence": "Always {{blank}} the thick brown skin off the apples before making the pie.",
+    "blank": {
+      "word": "peel",
+      "prefix": "pe"
+    },
+    "explanation": "To peel means to remove the outer skin from fruit or vegetables."
+  },
+  {
+    "id": "fitb-1158",
+    "difficulty": "easy",
+    "sentence": "My father likes to {{blank}} a whole chicken with rosemary in the oven.",
+    "blank": {
+      "word": "roast",
+      "prefix": "ro"
+    },
+    "explanation": "To roast means to cook meat or vegetables slowly in hot dry heat."
+  },
+  {
+    "id": "fitb-1159",
+    "difficulty": "easy",
+    "sentence": "Every sunny Saturday, we {{blank}} burgers and corn outside over glowing hot coals.",
+    "blank": {
+      "word": "grill",
+      "prefix": "gr"
+    },
+    "explanation": "To grill means to cook food directly over high heat or flames."
+  },
+  {
+    "id": "fitb-1160",
+    "difficulty": "easy",
+    "sentence": "Could you {{blank}} that warm baguette into even thin pieces for our guests?",
+    "blank": {
+      "word": "slice",
+      "prefix": "sl"
+    },
+    "explanation": "To slice means to cut food into flat thin pieces with a knife."
+  },
+  {
+    "id": "fitb-1161",
+    "difficulty": "easy",
+    "sentence": "It is healthier to {{blank}} fresh vegetables over hot water instead of frying.",
+    "blank": {
+      "word": "steam",
+      "prefix": "st"
+    },
+    "explanation": "To steam means to cook food using hot vapor from boiling water."
+  },
+  {
+    "id": "fitb-1162",
+    "difficulty": "easy",
+    "sentence": "Let's {{blank}} two thick slices of bread until they turn warm and golden.",
+    "blank": {
+      "word": "toast",
+      "prefix": "to"
+    },
+    "explanation": "To toast means to brown bread lightly using dry radiant heat."
+  },
+  {
+    "id": "fitb-1163",
+    "difficulty": "easy",
+    "sentence": "Put the soft berries and ice inside the machine to {{blank}} them smoothly.",
+    "blank": {
+      "word": "blend",
+      "prefix": "bl"
+    },
+    "explanation": "To blend means to mix ingredients thoroughly until completely smooth."
+  },
+  {
+    "id": "fitb-1164",
+    "difficulty": "easy",
+    "sentence": "Use a fork to {{blank}} the soft boiled potatoes together with warm butter and milk.",
+    "blank": {
+      "word": "mash",
+      "prefix": "ma"
+    },
+    "explanation": "To mash means to crush soft food like potatoes until it becomes smooth."
+  },
+  {
+    "id": "fitb-1165",
+    "difficulty": "easy",
+    "sentence": "Turn the stove burner down low and let the soup {{blank}} gently for hours.",
+    "blank": {
+      "word": "simmer",
+      "prefix": "sim"
+    },
+    "explanation": "To simmer means to cook liquid slowly just below the boiling point."
+  },
+  {
+    "id": "fitb-1166",
+    "difficulty": "easy",
+    "sentence": "If we cannot eat all these fresh berries soon, let us {{blank}} them.",
+    "blank": {
+      "word": "freeze",
+      "prefix": "fre"
+    },
+    "explanation": "To freeze means to store food below zero to keep it longer."
+  },
+  {
+    "id": "fitb-1167",
+    "difficulty": "easy",
+    "sentence": "Remember to {{blank}} the soup with salt and fresh herbs before serving dinner.",
+    "blank": {
+      "word": "season",
+      "prefix": "sea"
+    },
+    "explanation": "To season means to add salt, pepper, or spices to improve flavor."
+  },
+  {
+    "id": "fitb-1168",
+    "difficulty": "easy",
+    "sentence": "Always {{blank}} the chili with a clean spoon before adding any extra salt.",
+    "blank": {
+      "word": "taste",
+      "prefix": "ta"
+    },
+    "explanation": "To taste means to try a small amount of food to check flavor."
+  },
+  {
+    "id": "fitb-1169",
+    "difficulty": "easy",
+    "sentence": "These fresh summer strawberries are so naturally {{blank}} that they need no sugar.",
+    "blank": {
+      "word": "sweet",
+      "prefix": "sw"
+    },
+    "explanation": "Sweet describes food that tastes sugary, like ripe fruit or candy."
+  },
+  {
+    "id": "fitb-1170",
+    "difficulty": "easy",
+    "sentence": "I needed three glasses of water because the restaurant fries were far too {{blank}}.",
+    "blank": {
+      "word": "salty",
+      "prefix": "sa"
+    },
+    "explanation": "Salty describes food that has a strong flavor of sea salt."
+  },
+  {
+    "id": "fitb-1171",
+    "difficulty": "easy",
+    "sentence": "My face scrunched up after taking one bite of the very {{blank}} green lime.",
+    "blank": {
+      "word": "sour",
+      "prefix": "so"
+    },
+    "explanation": "Sour describes a sharp acidic taste, like lemons or unripe plums."
+  },
+  {
+    "id": "fitb-1172",
+    "difficulty": "easy",
+    "sentence": "Be careful with that red curry because the extra chilies make it really {{blank}}.",
+    "blank": {
+      "word": "spicy",
+      "prefix": "sp"
+    },
+    "explanation": "Spicy describes food with a hot peppery flavor that warms your mouth."
+  },
+  {
+    "id": "fitb-1173",
+    "difficulty": "easy",
+    "sentence": "Dark chocolate without milk often leaves a slightly {{blank}} taste on your tongue.",
+    "blank": {
+      "word": "bitter",
+      "prefix": "bit"
+    },
+    "explanation": "Bitter describes a sharp, unsweetened flavor found in coffee or dark cocoa."
+  },
+  {
+    "id": "fitb-1174",
+    "difficulty": "easy",
+    "sentence": "These yellow bananas are finally {{blank}}, sweet, and ready to eat for breakfast today.",
+    "blank": {
+      "word": "ripe",
+      "prefix": "ri"
+    },
+    "explanation": "Ripe fruit is fully grown, soft enough, and sweet enough to eat."
+  },
+  {
+    "id": "fitb-1175",
+    "difficulty": "easy",
+    "sentence": "Throw away that hard bag of crackers because they have turned dry and {{blank}}.",
+    "blank": {
+      "word": "stale",
+      "prefix": "st"
+    },
+    "explanation": "Stale describes old baked food that has lost its soft crisp texture."
+  },
+  {
+    "id": "fitb-1176",
+    "difficulty": "easy",
+    "sentence": "Everyone loved the fried chicken because the golden crust stayed light and {{blank}}.",
+    "blank": {
+      "word": "crispy",
+      "prefix": "cri"
+    },
+    "explanation": "Crispy describes food with a pleasantly crunchy, firm outer layer."
+  },
+  {
+    "id": "fitb-1177",
+    "difficulty": "easy",
+    "sentence": "After cooking slowly for four hours, the beef became very soft and {{blank}}.",
+    "blank": {
+      "word": "tender",
+      "prefix": "ten"
+    },
+    "explanation": "Tender describes cooked meat or vegetables that are easy to chew."
+  },
+  {
+    "id": "fitb-1178",
+    "difficulty": "easy",
+    "sentence": "Ripe summer peaches taste best when they are soft, sweet, and very {{blank}}.",
+    "blank": {
+      "word": "juicy",
+      "prefix": "ju"
+    },
+    "explanation": "Juicy describes fruit or meat that is full of rich liquid."
+  },
+  {
+    "id": "fitb-1179",
+    "difficulty": "easy",
+    "sentence": "Everyone praised the homemade lasagna because it smelled amazing and tasted truly {{blank}}.",
+    "blank": {
+      "word": "delicious",
+      "prefix": "deli"
+    },
+    "explanation": "Delicious means food has an extremely pleasant and enjoyable flavor."
+  },
+  {
+    "id": "fitb-1180",
+    "difficulty": "easy",
+    "sentence": "I skipped lunch today, so by six o'clock I felt very {{blank}} indeed.",
+    "blank": {
+      "word": "hungry",
+      "prefix": "hun"
+    },
+    "explanation": "Hungry means feeling a strong need or desire to eat food."
+  },
+  {
+    "id": "fitb-1181",
+    "difficulty": "easy",
+    "sentence": "After running outside in the warm sun, she felt extremely {{blank}} for water.",
+    "blank": {
+      "word": "thirsty",
+      "prefix": "thi"
+    },
+    "explanation": "Thirsty means feeling a strong need to drink water or liquid."
+  },
+  {
+    "id": "fitb-1182",
+    "difficulty": "easy",
+    "sentence": "That small farm grows {{blank}} apples without using any chemical sprays at all.",
+    "blank": {
+      "word": "organic",
+      "prefix": "org"
+    },
+    "explanation": "Organic describes food produced naturally without artificial chemicals or pesticides."
+  },
+  {
+    "id": "fitb-1183",
+    "difficulty": "easy",
+    "sentence": "Students love that tiny noodle shop because a huge meal is very {{blank}}.",
+    "blank": {
+      "word": "cheap",
+      "prefix": "ch"
+    },
+    "explanation": "Cheap describes food or goods that cost very little money."
+  },
+  {
+    "id": "fitb-1184",
+    "difficulty": "easy",
+    "sentence": "We only visit that fancy downtown steakhouse on birthdays because it is very {{blank}}.",
+    "blank": {
+      "word": "expensive",
+      "prefix": "expe"
+    },
+    "explanation": "Expensive describes items or meals that cost a large amount of money."
+  },
+  {
+    "id": "fitb-1185",
+    "difficulty": "easy",
+    "sentence": "Keep the printed paper {{blank}} from the store in case you return the item.",
+    "blank": {
+      "word": "receipt",
+      "prefix": "rec"
+    },
+    "explanation": "A receipt is a printed slip showing what you bought and paid."
+  },
+  {
+    "id": "fitb-1186",
+    "difficulty": "easy",
+    "sentence": "Every Saturday morning, shoppers visit the outdoor {{blank}} to buy fresh local produce.",
+    "blank": {
+      "word": "market",
+      "prefix": "mar"
+    },
+    "explanation": "A market is a place where stalls sell food and everyday goods."
+  },
+  {
+    "id": "fitb-1187",
+    "difficulty": "easy",
+    "sentence": "I stopped at the corner {{blank}} store on my way home for milk.",
+    "blank": {
+      "word": "grocery",
+      "prefix": "gro"
+    },
+    "explanation": "Grocery refers to food and household items sold in a supermarket."
+  },
+  {
+    "id": "fitb-1188",
+    "difficulty": "easy",
+    "sentence": "If you only need five items, grab a small hand {{blank}} instead.",
+    "blank": {
+      "word": "basket",
+      "prefix": "bas"
+    },
+    "explanation": "A basket is a lightweight container carried while shopping for small loads."
+  },
+  {
+    "id": "fitb-1189",
+    "difficulty": "easy",
+    "sentence": "You can find canned beans and dried rice halfway down the fourth {{blank}}.",
+    "blank": {
+      "word": "aisle",
+      "prefix": "ai"
+    },
+    "explanation": "An aisle is a long narrow walkway between shelves in a shop."
+  },
+  {
+    "id": "fitb-1190",
+    "difficulty": "easy",
+    "sentence": "The friendly {{blank}} scanned every barcode quickly and handed me two paper bags.",
+    "blank": {
+      "word": "cashier",
+      "prefix": "cas"
+    },
+    "explanation": "A cashier is the store worker who takes payment at checkout."
+  },
+  {
+    "id": "fitb-1191",
+    "difficulty": "easy",
+    "sentence": "She handed over a paper {{blank}} at the register to save two dollars.",
+    "blank": {
+      "word": "coupon",
+      "prefix": "cou"
+    },
+    "explanation": "A coupon is a printed voucher that lowers the price of goods."
+  },
+  {
+    "id": "fitb-1192",
+    "difficulty": "easy",
+    "sentence": "All boxed snacks are offered at a twenty percent {{blank}} this entire weekend.",
+    "blank": {
+      "word": "discount",
+      "prefix": "disc"
+    },
+    "explanation": "A discount is a reduction taken off the regular selling price."
+  },
+  {
+    "id": "fitb-1193",
+    "difficulty": "easy",
+    "sentence": "When the blender broke on day one, the shop gave a full {{blank}}.",
+    "blank": {
+      "word": "refund",
+      "prefix": "ref"
+    },
+    "explanation": "A refund is money returned to a customer for a faulty item."
+  },
+  {
+    "id": "fitb-1194",
+    "difficulty": "easy",
+    "sentence": "Buying this sturdy cast-iron skillet for ten dollars was truly a wonderful {{blank}}.",
+    "blank": {
+      "word": "bargain",
+      "prefix": "bar"
+    },
+    "explanation": "A bargain is an item purchased for much less than its worth."
+  },
+  {
+    "id": "fitb-1195",
+    "difficulty": "easy",
+    "sentence": "The line at the express {{blank}} moved fast because everyone had few items.",
+    "blank": {
+      "word": "checkout",
+      "prefix": "chec"
+    },
+    "explanation": "A checkout is the counter where shoppers pay for their chosen items."
+  },
+  {
+    "id": "fitb-1196",
+    "difficulty": "easy",
+    "sentence": "The baker smiled warmly and greeted every morning {{blank}} by their first name.",
+    "blank": {
+      "word": "customer",
+      "prefix": "cust"
+    },
+    "explanation": "A customer is a person who buys goods or meals from a business."
+  },
+  {
+    "id": "fitb-1197",
+    "difficulty": "easy",
+    "sentence": "We check prices carefully to stay within our weekly grocery shopping {{blank}}.",
+    "blank": {
+      "word": "budget",
+      "prefix": "bud"
+    },
+    "explanation": "A budget is a planned limit on how much money to spend."
+  },
+  {
+    "id": "fitb-1198",
+    "difficulty": "easy",
+    "sentence": "Please inspect the fresh berries carefully before you decide to {{blank}} the box.",
+    "blank": {
+      "word": "purchase",
+      "prefix": "purc"
+    },
+    "explanation": "To purchase means to buy an item by paying money for it."
+  },
+  {
+    "id": "fitb-1199",
+    "difficulty": "easy",
+    "sentence": "Those fancy restaurant steaks cost too much, so we cannot {{blank}} them tonight.",
+    "blank": {
+      "word": "afford",
+      "prefix": "aff"
+    },
+    "explanation": "To afford means to have enough money available to buy something."
+  },
+  {
+    "id": "fitb-1200",
+    "difficulty": "easy",
+    "sentence": "I love to {{blank}} the spice shelves slowly before choosing anything to buy.",
+    "blank": {
+      "word": "browse",
+      "prefix": "bro"
+    },
+    "explanation": "To browse means to look casually around a shop without rushing."
+  },
+  {
+    "id": "fitb-1201",
+    "difficulty": "easy",
+    "sentence": "Please show your paper {{blank}} to the conductor before the express train leaves.",
+    "blank": {
+      "word": "ticket",
+      "prefix": "tic"
+    },
+    "explanation": "A ticket is a pass that proves you have paid for a journey."
+  },
+  {
+    "id": "fitb-1202",
+    "difficulty": "easy",
+    "sentence": "Travelers must present a valid {{blank}} at the immigration desk before entering another country.",
+    "blank": {
+      "word": "passport",
+      "prefix": "pass"
+    },
+    "explanation": "A passport is an official document used for crossing international borders during travel."
+  },
+  {
+    "id": "fitb-1203",
+    "difficulty": "easy",
+    "sentence": "We took a taxi to the {{blank}} two hours early to check in safely.",
+    "blank": {
+      "word": "airport",
+      "prefix": "air"
+    },
+    "explanation": "An airport is a large place where passenger planes take off and land."
+  },
+  {
+    "id": "fitb-1204",
+    "difficulty": "easy",
+    "sentence": "Our morning {{blank}} to Rome was very smooth and landed ten minutes early.",
+    "blank": {
+      "word": "flight",
+      "prefix": "fli"
+    },
+    "explanation": "A flight is a trip made through the air in an airplane."
+  },
+  {
+    "id": "fitb-1205",
+    "difficulty": "easy",
+    "sentence": "Wait beside the moving belt to collect your heavy {{blank}} after landing.",
+    "blank": {
+      "word": "luggage",
+      "prefix": "lug"
+    },
+    "explanation": "Luggage refers to all the bags and cases you carry while traveling."
+  },
+  {
+    "id": "fitb-1206",
+    "difficulty": "easy",
+    "sentence": "Before leaving for the terminal, she zipped her big wheeled {{blank}} firmly closed.",
+    "blank": {
+      "word": "suitcase",
+      "prefix": "suit"
+    },
+    "explanation": "A suitcase is a rectangular travel bag with a handle for carrying items."
+  },
+  {
+    "id": "fitb-1207",
+    "difficulty": "easy",
+    "sentence": "The long train {{blank}} across the snowy countryside took nearly eight peaceful hours.",
+    "blank": {
+      "word": "journey",
+      "prefix": "jou"
+    },
+    "explanation": "A journey is the act of traveling from one place to another place."
+  },
+  {
+    "id": "fitb-1208",
+    "difficulty": "easy",
+    "sentence": "After driving all day, we booked a quiet room at a seaside {{blank}}.",
+    "blank": {
+      "word": "hotel",
+      "prefix": "ho"
+    },
+    "explanation": "A hotel is a building where travelers pay to stay overnight in rooms."
+  },
+  {
+    "id": "fitb-1209",
+    "difficulty": "easy",
+    "sentence": "Every summer, a curious {{blank}} stops here to photograph the famous stone lighthouse.",
+    "blank": {
+      "word": "tourist",
+      "prefix": "tou"
+    },
+    "explanation": "A tourist is a person who visits another place for pleasure and sightseeing."
+  },
+  {
+    "id": "fitb-1210",
+    "difficulty": "easy",
+    "sentence": "Cars slowed down near the northern {{blank}} so officers could inspect their travel papers.",
+    "blank": {
+      "word": "border",
+      "prefix": "bor"
+    },
+    "explanation": "A border is the dividing line separating two different countries or regions."
+  },
+  {
+    "id": "fitb-1211",
+    "difficulty": "easy",
+    "sentence": "The overnight ferry will {{blank}} at the busy island port just after sunrise.",
+    "blank": {
+      "word": "arrive",
+      "prefix": "arr"
+    },
+    "explanation": "To arrive means to reach a planned destination at the end of travel."
+  },
+  {
+    "id": "fitb-1212",
+    "difficulty": "easy",
+    "sentence": "All buses to the valley {{blank}} from gate four every thirty minutes today.",
+    "blank": {
+      "word": "depart",
+      "prefix": "dep"
+    },
+    "explanation": "To depart means to leave a station or place to begin a trip."
+  },
+  {
+    "id": "fitb-1213",
+    "difficulty": "easy",
+    "sentence": "Because of thick ice on the runway, the airline had to {{blank}} our trip.",
+    "blank": {
+      "word": "cancel",
+      "prefix": "can"
+    },
+    "explanation": "To cancel means to decide that a planned trip will not take place."
+  },
+  {
+    "id": "fitb-1214",
+    "difficulty": "easy",
+    "sentence": "Tomorrow morning we plan to {{blank}} the quiet wooden paths around the hidden lake.",
+    "blank": {
+      "word": "explore",
+      "prefix": "exp"
+    },
+    "explanation": "To explore means to travel around an unfamiliar area to discover new things."
+  },
+  {
+    "id": "fitb-1215",
+    "difficulty": "easy",
+    "sentence": "You should {{blank}} your window seat online before all the cheap fares sell out.",
+    "blank": {
+      "word": "reserve",
+      "prefix": "res"
+    },
+    "explanation": "To reserve means to arrange for a seat or room ahead of time."
+  },
+  {
+    "id": "fitb-1216",
+    "difficulty": "easy",
+    "sentence": "She brought a handy pocket dictionary before visiting a {{blank}} country for the summer.",
+    "blank": {
+      "word": "foreign",
+      "prefix": "for"
+    },
+    "explanation": "Foreign describes a country or language that is outside your own home nation."
+  },
+  {
+    "id": "fitb-1217",
+    "difficulty": "easy",
+    "sentence": "The fast silver {{blank}} glides smoothly along steel rails between the two valleys.",
+    "blank": {
+      "word": "train",
+      "prefix": "tr"
+    },
+    "explanation": "A train is a long vehicle of connected cars that travels on rails."
+  },
+  {
+    "id": "fitb-1218",
+    "difficulty": "easy",
+    "sentence": "We waited inside the warm {{blank}} until the evening express pulled in outside.",
+    "blank": {
+      "word": "station",
+      "prefix": "sta"
+    },
+    "explanation": "A station is a building where buses or trains stop for waiting passengers."
+  },
+  {
+    "id": "fitb-1219",
+    "difficulty": "easy",
+    "sentence": "Please stand behind the yellow line on {{blank}} six until the doors open.",
+    "blank": {
+      "word": "platform",
+      "prefix": "plat"
+    },
+    "explanation": "A platform is the raised flat area beside the tracks where travelers board."
+  },
+  {
+    "id": "fitb-1220",
+    "difficulty": "easy",
+    "sentence": "Taking the underground {{blank}} is much faster than driving across town during rush hour.",
+    "blank": {
+      "word": "subway",
+      "prefix": "sub"
+    },
+    "explanation": "A subway is an electric railway system that runs beneath the ground surface."
+  },
+  {
+    "id": "fitb-1221",
+    "difficulty": "easy",
+    "sentence": "Cars and passengers rode the large white {{blank}} across the calm blue bay.",
+    "blank": {
+      "word": "ferry",
+      "prefix": "fe"
+    },
+    "explanation": "A ferry is a boat that carries people and vehicles across short waterways."
+  },
+  {
+    "id": "fitb-1222",
+    "difficulty": "easy",
+    "sentence": "Small wooden fishing boats rested quietly inside the sheltered {{blank}} during the rough tide.",
+    "blank": {
+      "word": "harbor",
+      "prefix": "har"
+    },
+    "explanation": "A harbor is a protected area of water where ships can anchor safely."
+  },
+  {
+    "id": "fitb-1223",
+    "difficulty": "easy",
+    "sentence": "He pedaled his blue {{blank}} down the flat coastal lane to enjoy the breeze.",
+    "blank": {
+      "word": "bicycle",
+      "prefix": "bic"
+    },
+    "explanation": "A bicycle is a two-wheeled vehicle that you move forward by turning pedals."
+  },
+  {
+    "id": "fitb-1224",
+    "difficulty": "easy",
+    "sentence": "Always fasten a sturdy {{blank}} over your head before riding on busy roads.",
+    "blank": {
+      "word": "helmet",
+      "prefix": "hel"
+    },
+    "explanation": "A helmet is a hard protective covering worn to keep your head safe."
+  },
+  {
+    "id": "fitb-1225",
+    "difficulty": "easy",
+    "sentence": "The careful bus {{blank}} slowed down around the wet bend along the hillside.",
+    "blank": {
+      "word": "driver",
+      "prefix": "dri"
+    },
+    "explanation": "A driver is the person who controls and steers a road vehicle safely."
+  },
+  {
+    "id": "fitb-1226",
+    "difficulty": "easy",
+    "sentence": "A mechanic opened the front hood because the boat {{blank}} stopped running suddenly.",
+    "blank": {
+      "word": "engine",
+      "prefix": "eng"
+    },
+    "explanation": "An engine is the machine that creates power to make a vehicle move."
+  },
+  {
+    "id": "fitb-1227",
+    "difficulty": "easy",
+    "sentence": "The experienced {{blank}} guided the plane carefully above the dark storm clouds tonight.",
+    "blank": {
+      "word": "pilot",
+      "prefix": "pi"
+    },
+    "explanation": "A pilot is the trained person who flies an aircraft through the sky."
+  },
+  {
+    "id": "fitb-1228",
+    "difficulty": "easy",
+    "sentence": "She rented a small electric {{blank}} to zip smoothly along the wide seaside path.",
+    "blank": {
+      "word": "scooter",
+      "prefix": "sco"
+    },
+    "explanation": "A scooter is a light two-wheeled vehicle designed for short everyday trips outdoors."
+  },
+  {
+    "id": "fitb-1229",
+    "difficulty": "easy",
+    "sentence": "Heavy morning {{blank}} moved slowly down the road after an unexpected overnight snowfall.",
+    "blank": {
+      "word": "traffic",
+      "prefix": "tra"
+    },
+    "explanation": "Traffic is the collection of cars, buses, and trucks moving along a road."
+  },
+  {
+    "id": "fitb-1230",
+    "difficulty": "easy",
+    "sentence": "On sunny weekends, local captains love to {{blank}} white boats around the quiet cove.",
+    "blank": {
+      "word": "sail",
+      "prefix": "sa"
+    },
+    "explanation": "To sail means to travel across water in a boat moved by wind."
+  },
+  {
+    "id": "fitb-1231",
+    "difficulty": "easy",
+    "sentence": "Passengers in row twenty may now {{blank}} the waiting airplane through the front gate.",
+    "blank": {
+      "word": "board",
+      "prefix": "bo"
+    },
+    "explanation": "To board means to get onto a plane, ship, bus, or train officially."
+  },
+  {
+    "id": "fitb-1232",
+    "difficulty": "easy",
+    "sentence": "The evening ferry was so {{blank}} that late travelers had to stand outside together.",
+    "blank": {
+      "word": "crowded",
+      "prefix": "cro"
+    },
+    "explanation": "Crowded means completely full of people with very little extra space to move."
+  },
+  {
+    "id": "fitb-1233",
+    "difficulty": "easy",
+    "sentence": "Look straight toward the cold {{blank}} pole where the dark winter nights last longest.",
+    "blank": {
+      "word": "north",
+      "prefix": "no"
+    },
+    "explanation": "North is the direction located at the top of most standard geographic maps."
+  },
+  {
+    "id": "fitb-1234",
+    "difficulty": "easy",
+    "sentence": "In autumn, huge flocks of geese fly {{blank}} to reach warmer coastal wetlands.",
+    "blank": {
+      "word": "south",
+      "prefix": "so"
+    },
+    "explanation": "South is the direction opposite north and toward the bottom of most maps."
+  },
+  {
+    "id": "fitb-1235",
+    "difficulty": "easy",
+    "sentence": "Every clear morning, the golden sun slowly rises in the {{blank}} over the ocean.",
+    "blank": {
+      "word": "east",
+      "prefix": "ea"
+    },
+    "explanation": "East is the compass direction where the sun first appears every morning."
+  },
+  {
+    "id": "fitb-1236",
+    "difficulty": "easy",
+    "sentence": "We watched the orange sun sink low in the {{blank}} behind the ridge.",
+    "blank": {
+      "word": "west",
+      "prefix": "we"
+    },
+    "explanation": "West is the compass direction where the sun sets at the end of day."
+  },
+  {
+    "id": "fitb-1237",
+    "difficulty": "easy",
+    "sentence": "The hiker checked her magnetic {{blank}} to confirm which direction led back toward camp.",
+    "blank": {
+      "word": "compass",
+      "prefix": "com"
+    },
+    "explanation": "A compass is a navigation tool with a needle that always points north."
+  },
+  {
+    "id": "fitb-1238",
+    "difficulty": "easy",
+    "sentence": "Our map showed a scenic {{blank}} passing beside two clear rivers and rolling hills.",
+    "blank": {
+      "word": "route",
+      "prefix": "ro"
+    },
+    "explanation": "A route is the specific way or path chosen to reach a destination."
+  },
+  {
+    "id": "fitb-1239",
+    "difficulty": "easy",
+    "sentence": "A wide stone {{blank}} lets cars pass safely high above the rushing green river.",
+    "blank": {
+      "word": "bridge",
+      "prefix": "bri"
+    },
+    "explanation": "A bridge is a structure built over water or valleys so travelers can cross."
+  },
+  {
+    "id": "fitb-1240",
+    "difficulty": "easy",
+    "sentence": "The mountain road enters a long lighted {{blank}} cut straight through solid gray rock.",
+    "blank": {
+      "word": "tunnel",
+      "prefix": "tun"
+    },
+    "explanation": "A tunnel is an underground passage built through hills or beneath bodies of water."
+  },
+  {
+    "id": "fitb-1241",
+    "difficulty": "easy",
+    "sentence": "Drivers travel quickly along the smooth four-lane {{blank}} connecting both coastal regions together.",
+    "blank": {
+      "word": "highway",
+      "prefix": "hig"
+    },
+    "explanation": "A highway is a major main road built for fast long-distance vehicle travel."
+  },
+  {
+    "id": "fitb-1242",
+    "difficulty": "easy",
+    "sentence": "A wooden {{blank}} at the fork pointed hikers left toward the quiet pine lake.",
+    "blank": {
+      "word": "signpost",
+      "prefix": "sign"
+    },
+    "explanation": "A signpost is a pole with flat boards showing directions and distances outdoors."
+  },
+  {
+    "id": "fitb-1243",
+    "difficulty": "easy",
+    "sentence": "Always look both ways before you {{blank}} the busy intersection near the main harbor.",
+    "blank": {
+      "word": "cross",
+      "prefix": "cr"
+    },
+    "explanation": "To cross means to move safely from one side of something to the other."
+  },
+  {
+    "id": "fitb-1244",
+    "difficulty": "easy",
+    "sentence": "Only one small car could fit through the {{blank}} stone lane beside the cliff.",
+    "blank": {
+      "word": "narrow",
+      "prefix": "nar"
+    },
+    "explanation": "Narrow describes a road or path that has very little width between sides."
+  },
+  {
+    "id": "fitb-1245",
+    "difficulty": "easy",
+    "sentence": "Please {{blank}} the painted yellow arrows along the rocks so you stay on course.",
+    "blank": {
+      "word": "follow",
+      "prefix": "fol"
+    },
+    "explanation": "To follow means to go along a marked path or behind chosen directions."
+  },
+  {
+    "id": "fitb-1246",
+    "difficulty": "easy",
+    "sentence": "The sky looks completely gray and {{blank}} today, so bright sunlight will stay hidden.",
+    "blank": {
+      "word": "cloudy",
+      "prefix": "clo"
+    },
+    "explanation": "Cloudy describes a sky mostly covered by thick white or gray clouds."
+  },
+  {
+    "id": "fitb-1247",
+    "difficulty": "easy",
+    "sentence": "It is warm and {{blank}} outside today, with bright golden light filling the sky.",
+    "blank": {
+      "word": "sunny",
+      "prefix": "su"
+    },
+    "explanation": "Sunny describes bright clear weather filled with direct light from the sky."
+  },
+  {
+    "id": "fitb-1248",
+    "difficulty": "easy",
+    "sentence": "Tall beach grass bent sharply sideways during the wild and {{blank}} afternoon gale.",
+    "blank": {
+      "word": "windy",
+      "prefix": "wi"
+    },
+    "explanation": "Windy describes weather with strong currents of air blowing across the land."
+  },
+  {
+    "id": "fitb-1249",
+    "difficulty": "easy",
+    "sentence": "Boats remained tied securely at the dock throughout the dark and {{blank}} night.",
+    "blank": {
+      "word": "stormy",
+      "prefix": "sto"
+    },
+    "explanation": "Stormy describes rough bad weather bringing heavy rain, strong gusts, and dark skies."
+  },
+  {
+    "id": "fitb-1250",
+    "difficulty": "easy",
+    "sentence": "Drivers turned on bright headlights along the {{blank}} coastal road at early dawn.",
+    "blank": {
+      "word": "foggy",
+      "prefix": "fo"
+    },
+    "explanation": "Foggy describes thick low mist in the air that makes distant things hard to see."
+  },
+  {
+    "id": "fitb-1251",
+    "difficulty": "easy",
+    "sentence": "The tropical jungle air felt heavy, wet, and very {{blank}} right after noon.",
+    "blank": {
+      "word": "humid",
+      "prefix": "hu"
+    },
+    "explanation": "Humid describes warm air that holds a large amount of damp sticky moisture."
+  },
+  {
+    "id": "fitb-1252",
+    "difficulty": "easy",
+    "sentence": "The early autumn breeze turned slightly {{blank}} once the sun dipped behind the trees.",
+    "blank": {
+      "word": "chilly",
+      "prefix": "chi"
+    },
+    "explanation": "Chilly describes air that feels uncomfortably cool but not quite freezing cold yet."
+  },
+  {
+    "id": "fitb-1253",
+    "difficulty": "easy",
+    "sentence": "Loud rolling {{blank}} shook the hills right after lightning flashed across the sky.",
+    "blank": {
+      "word": "thunder",
+      "prefix": "thu"
+    },
+    "explanation": "Thunder is the deep booming sound heard in the sky after lightning strikes."
+  },
+  {
+    "id": "fitb-1254",
+    "difficulty": "easy",
+    "sentence": "A gentle cool {{blank}} drifted off the calm lake and cooled the hikers.",
+    "blank": {
+      "word": "breeze",
+      "prefix": "bre"
+    },
+    "explanation": "A breeze is a light pleasant current of moving air on mild days."
+  },
+  {
+    "id": "fitb-1255",
+    "difficulty": "easy",
+    "sentence": "By sunrise, thin white {{blank}} covered every blade of green grass across the field.",
+    "blank": {
+      "word": "frost",
+      "prefix": "fr"
+    },
+    "explanation": "Frost is a thin layer of tiny ice crystals formed on cold surfaces overnight."
+  },
+  {
+    "id": "fitb-1256",
+    "difficulty": "easy",
+    "sentence": "She quickly opened her folding {{blank}} when heavy raindrops began tapping the paved path.",
+    "blank": {
+      "word": "umbrella",
+      "prefix": "umbr"
+    },
+    "explanation": "An umbrella is a handheld curved cover used to stay dry in wet weather."
+  },
+  {
+    "id": "fitb-1257",
+    "difficulty": "easy",
+    "sentence": "After the brief afternoon shower passed, a colorful {{blank}} arched high above the valley.",
+    "blank": {
+      "word": "rainbow",
+      "prefix": "rai"
+    },
+    "explanation": "A rainbow is a bright curved band of colors seen after rain and sunlight."
+  },
+  {
+    "id": "fitb-1258",
+    "difficulty": "easy",
+    "sentence": "The morning weather {{blank}} promised clear blue skies for our entire weekend camping trip.",
+    "blank": {
+      "word": "forecast",
+      "prefix": "fore"
+    },
+    "explanation": "A forecast is a prediction telling people what future weather conditions are expected."
+  },
+  {
+    "id": "fitb-1259",
+    "difficulty": "easy",
+    "sentence": "Three days of nonstop rainfall caused a sudden {{blank}} across the low riverbank trail.",
+    "blank": {
+      "word": "flood",
+      "prefix": "fl"
+    },
+    "explanation": "A flood happens when overflowing water rises and covers normally dry ground areas."
+  },
+  {
+    "id": "fitb-1260",
+    "difficulty": "easy",
+    "sentence": "A thick gray {{blank}} rolled over the valley, making it hard to see cars.",
+    "blank": {
+      "word": "mist",
+      "prefix": "mi"
+    },
+    "explanation": "Mist is a thin cloud of tiny water drops near the ground that reduces vision."
+  },
+  {
+    "id": "fitb-1261",
+    "difficulty": "easy",
+    "sentence": "Warm April sunshine causes deep mountain snowdrifts to slowly {{blank}} into rushing streams.",
+    "blank": {
+      "word": "melt",
+      "prefix": "me"
+    },
+    "explanation": "To melt means to change from solid ice or snow into liquid water."
+  },
+  {
+    "id": "fitb-1262",
+    "difficulty": "easy",
+    "sentence": "Fresh green buds open across the orchard every {{blank}} as warm days return.",
+    "blank": {
+      "word": "spring",
+      "prefix": "spr"
+    },
+    "explanation": "Spring is the cool warming season that comes between winter and hot summer."
+  },
+  {
+    "id": "fitb-1263",
+    "difficulty": "easy",
+    "sentence": "Long bright afternoons make {{blank}} the best time for swimming in the clear lake.",
+    "blank": {
+      "word": "summer",
+      "prefix": "sum"
+    },
+    "explanation": "Summer is the warmest season of the year with the longest daylight hours."
+  },
+  {
+    "id": "fitb-1264",
+    "difficulty": "easy",
+    "sentence": "Gold and orange leaves drift softly from tall maples during crisp {{blank}} mornings.",
+    "blank": {
+      "word": "autumn",
+      "prefix": "aut"
+    },
+    "explanation": "Autumn is the cooling season when leaves change color and fall before winter."
+  },
+  {
+    "id": "fitb-1265",
+    "difficulty": "easy",
+    "sentence": "Thick drifts of quiet white snow blanket the pine woods all {{blank}} long.",
+    "blank": {
+      "word": "winter",
+      "prefix": "win"
+    },
+    "explanation": "Winter is the coldest season of the year with short days and snowy weather."
+  },
+  {
+    "id": "fitb-1266",
+    "difficulty": "easy",
+    "sentence": "The heavy summer {{blank}} knocked over two old wooden fences near the park.",
+    "blank": {
+      "word": "gale",
+      "prefix": "ga"
+    },
+    "explanation": "A gale is a very strong wind that can move heavy objects outdoors."
+  },
+  {
+    "id": "fitb-1267",
+    "difficulty": "easy",
+    "sentence": "Island winters stay wonderfully {{blank}}, so temperatures rarely fall low enough for heavy frost.",
+    "blank": {
+      "word": "mild",
+      "prefix": "mi"
+    },
+    "explanation": "Mild describes gentle pleasant weather that is neither bitterly cold nor fiercely hot."
+  },
+  {
+    "id": "fitb-1268",
+    "difficulty": "easy",
+    "sentence": "Sunlight filtered softly down through tall oak trees in the quiet green {{blank}}.",
+    "blank": {
+      "word": "forest",
+      "prefix": "for"
+    },
+    "explanation": "A forest is a very large outdoor area densely covered with wild trees."
+  },
+  {
+    "id": "fitb-1269",
+    "difficulty": "easy",
+    "sentence": "Vines hung down from giant wet trees deep inside the thick tropical {{blank}}.",
+    "blank": {
+      "word": "jungle",
+      "prefix": "jun"
+    },
+    "explanation": "A jungle is a dense rainy forest packed tightly with tall tropical plants."
+  },
+  {
+    "id": "fitb-1270",
+    "difficulty": "easy",
+    "sentence": "Very little rain ever reaches the wide golden sands of the hot {{blank}}.",
+    "blank": {
+      "word": "desert",
+      "prefix": "des"
+    },
+    "explanation": "A desert is an extremely dry outdoor region covered mostly by sand or rock."
+  },
+  {
+    "id": "fitb-1271",
+    "difficulty": "easy",
+    "sentence": "Climbers reached the snowy top of the highest {{blank}} just before midday clouds arrived.",
+    "blank": {
+      "word": "mountain",
+      "prefix": "moun"
+    },
+    "explanation": "A mountain is a very tall natural landform rising high above surrounding ground."
+  },
+  {
+    "id": "fitb-1272",
+    "difficulty": "easy",
+    "sentence": "A quiet clear stream wound along the grassy bottom of the deep green {{blank}}.",
+    "blank": {
+      "word": "valley",
+      "prefix": "val"
+    },
+    "explanation": "A valley is the low flat land stretching between high hills or ridges."
+  },
+  {
+    "id": "fitb-1273",
+    "difficulty": "easy",
+    "sentence": "You can only reach that peaceful rocky {{blank}} by taking a boat across water.",
+    "blank": {
+      "word": "island",
+      "prefix": "isl"
+    },
+    "explanation": "An island is a piece of land surrounded completely by sea or lake water."
+  },
+  {
+    "id": "fitb-1274",
+    "difficulty": "easy",
+    "sentence": "Children built tall sandy castles along the sunny {{blank}} while gentle waves rolled in.",
+    "blank": {
+      "word": "beach",
+      "prefix": "be"
+    },
+    "explanation": "A beach is the flat sandy or stony shore lying right beside water."
+  },
+  {
+    "id": "fitb-1275",
+    "difficulty": "easy",
+    "sentence": "Tall stone cliffs stretch for miles along the wild windy western {{blank}} of Scotland.",
+    "blank": {
+      "word": "coast",
+      "prefix": "co"
+    },
+    "explanation": "The coast is the long edge of land meeting the open sea or ocean."
+  },
+  {
+    "id": "fitb-1276",
+    "difficulty": "easy",
+    "sentence": "Kayakers paddled swiftly down the winding blue {{blank}} flowing toward the distant sea.",
+    "blank": {
+      "word": "river",
+      "prefix": "ri"
+    },
+    "explanation": "A river is a wide natural stream of fresh water moving across land."
+  },
+  {
+    "id": "fitb-1277",
+    "difficulty": "easy",
+    "sentence": "White spray drifted upward where a roaring {{blank}} dropped sixty feet over dark rocks.",
+    "blank": {
+      "word": "waterfall",
+      "prefix": "wate"
+    },
+    "explanation": "A waterfall is a place where flowing stream water plunges steeply downward."
+  },
+  {
+    "id": "fitb-1278",
+    "difficulty": "easy",
+    "sentence": "Explorers carried bright flashlights inside the cool dark {{blank}} carved beneath the limestone hill.",
+    "blank": {
+      "word": "cave",
+      "prefix": "ca"
+    },
+    "explanation": "A cave is a large hollow opening formed naturally inside solid rock underground."
+  },
+  {
+    "id": "fitb-1279",
+    "difficulty": "easy",
+    "sentence": "Purple daisies covered the open sunny {{blank}} beside the old wooden pasture fence.",
+    "blank": {
+      "word": "meadow",
+      "prefix": "mea"
+    },
+    "explanation": "A meadow is a peaceful open grassy field filled with growing wild plants."
+  },
+  {
+    "id": "fitb-1280",
+    "difficulty": "easy",
+    "sentence": "Red rock walls rose steeply on both sides of the deep winding {{blank}}.",
+    "blank": {
+      "word": "canyon",
+      "prefix": "can"
+    },
+    "explanation": "A canyon is a deep narrow gorge cut through rock by flowing water."
+  },
+  {
+    "id": "fitb-1281",
+    "difficulty": "easy",
+    "sentence": "Seabirds nested safely on the high flat {{blank}} overlooking crashing ocean waves below.",
+    "blank": {
+      "word": "cliff",
+      "prefix": "cl"
+    },
+    "explanation": "A cliff is a tall vertical wall of rock beside the sea or hills."
+  },
+  {
+    "id": "fitb-1282",
+    "difficulty": "easy",
+    "sentence": "Hikers breathed heavily while walking up the rocky {{blank}} slope above the tree line.",
+    "blank": {
+      "word": "steep",
+      "prefix": "st"
+    },
+    "explanation": "Steep describes a hill or path that rises or drops at a sharp angle."
+  },
+  {
+    "id": "fitb-1283",
+    "difficulty": "easy",
+    "sentence": "We stayed strictly on the dirt hiking {{blank}} so we would not harm rare plants.",
+    "blank": {
+      "word": "trail",
+      "prefix": "tr"
+    },
+    "explanation": "A trail is a narrow rough path made for walking through wild countryside."
+  },
+  {
+    "id": "fitb-1284",
+    "difficulty": "easy",
+    "sentence": "A busy gray {{blank}} buried acorns beneath the oak tree before cold weather started.",
+    "blank": {
+      "word": "squirrel",
+      "prefix": "squi"
+    },
+    "explanation": "A squirrel is a small furry animal with a bushy tail that climbs trees."
+  },
+  {
+    "id": "fitb-1285",
+    "difficulty": "easy",
+    "sentence": "A playful silver {{blank}} leaped cleanly through the ocean waves beside our sailing boat.",
+    "blank": {
+      "word": "dolphin",
+      "prefix": "dol"
+    },
+    "explanation": "A dolphin is an intelligent friendly sea mammal known for leaping above waves."
+  },
+  {
+    "id": "fitb-1286",
+    "difficulty": "easy",
+    "sentence": "That black and white {{blank}} waddled across the ice before diving underwater for fish.",
+    "blank": {
+      "word": "penguin",
+      "prefix": "pen"
+    },
+    "explanation": "A penguin is a flightless seabird that swims swiftly through very cold southern oceans."
+  },
+  {
+    "id": "fitb-1287",
+    "difficulty": "easy",
+    "sentence": "A slow green {{blank}} pulled its head inside its hard shell near the pond.",
+    "blank": {
+      "word": "turtle",
+      "prefix": "tur"
+    },
+    "explanation": "A turtle is a reptile protected by a thick hard shell covering its body."
+  },
+  {
+    "id": "fitb-1288",
+    "difficulty": "easy",
+    "sentence": "The giant blue {{blank}} blew a tall misty fountain before diving into deep water.",
+    "blank": {
+      "word": "whale",
+      "prefix": "wh"
+    },
+    "explanation": "A whale is an enormous mammal that spends its whole life swimming in oceans."
+  },
+  {
+    "id": "fitb-1289",
+    "difficulty": "easy",
+    "sentence": "A fierce brown {{blank}} circled slowly on wide wings far above the pine ridge.",
+    "blank": {
+      "word": "eagle",
+      "prefix": "ea"
+    },
+    "explanation": "An eagle is a large powerful bird with sharp eyes and broad gliding wings."
+  },
+  {
+    "id": "fitb-1290",
+    "difficulty": "easy",
+    "sentence": "A shy white {{blank}} twitched its long ears before hopping quickly under the bushes.",
+    "blank": {
+      "word": "rabbit",
+      "prefix": "rab"
+    },
+    "explanation": "A rabbit is a soft furry animal with long ears that hops across fields."
+  },
+  {
+    "id": "fitb-1291",
+    "difficulty": "easy",
+    "sentence": "A lively brown {{blank}} swung from vine to vine using its long curling tail.",
+    "blank": {
+      "word": "monkey",
+      "prefix": "mon"
+    },
+    "explanation": "A monkey is a clever climbing animal that lives mostly among high forest trees."
+  },
+  {
+    "id": "fitb-1292",
+    "difficulty": "easy",
+    "sentence": "The sturdy desert {{blank}} carried supplies across dry dunes for days without drinking water.",
+    "blank": {
+      "word": "camel",
+      "prefix": "ca"
+    },
+    "explanation": "A camel is a tall animal with humps built to survive hot sandy lands."
+  },
+  {
+    "id": "fitb-1293",
+    "difficulty": "easy",
+    "sentence": "A tiny garden {{blank}} spun a delicate silver web between two damp fence posts.",
+    "blank": {
+      "word": "spider",
+      "prefix": "spi"
+    },
+    "explanation": "A spider is an eight-legged creature that weaves thin sticky silk webs outdoors."
+  },
+  {
+    "id": "fitb-1294",
+    "difficulty": "easy",
+    "sentence": "Honeybees buzzed happily around every bright yellow {{blank}} growing beside the country footpath.",
+    "blank": {
+      "word": "flower",
+      "prefix": "flo"
+    },
+    "explanation": "A flower is the colorful blooming part of a plant that attracts passing insects."
+  },
+  {
+    "id": "fitb-1295",
+    "difficulty": "easy",
+    "sentence": "Two small songbirds rested quietly on a high mossy {{blank}} above our tent.",
+    "blank": {
+      "word": "branch",
+      "prefix": "bra"
+    },
+    "explanation": "A branch is a woody arm growing outward from the main trunk of a tree."
+  },
+  {
+    "id": "fitb-1296",
+    "difficulty": "easy",
+    "sentence": "A single red maple {{blank}} drifted slowly down onto the calm pond surface.",
+    "blank": {
+      "word": "leaf",
+      "prefix": "le"
+    },
+    "explanation": "A leaf is a flat thin green or colorful blade growing on plant stems."
+  },
+  {
+    "id": "fitb-1297",
+    "difficulty": "easy",
+    "sentence": "She found a smooth spiral pink {{blank}} left on the wet sand after low tide.",
+    "blank": {
+      "word": "shell",
+      "prefix": "sh"
+    },
+    "explanation": "A shell is the hard protective outer covering left behind by sea creatures."
+  },
+  {
+    "id": "fitb-1298",
+    "difficulty": "easy",
+    "sentence": "Pink cherry buds start to {{blank}} across the orchard paths every early April.",
+    "blank": {
+      "word": "bloom",
+      "prefix": "bl"
+    },
+    "explanation": "To bloom means for bright plant buds to open fully into colorful petals."
+  },
+  {
+    "id": "fitb-1299",
+    "difficulty": "easy",
+    "sentence": "Brave goats easily {{blank}} high rocky walls to graze on sparse alpine grass.",
+    "blank": {
+      "word": "climb",
+      "prefix": "cl"
+    },
+    "explanation": "To climb means to move upward over steep ground, rocks, or tall trees."
+  },
+  {
+    "id": "fitb-1300",
+    "difficulty": "easy",
+    "sentence": "Keep your distance whenever you spot {{blank}} animals living freely inside national parks.",
+    "blank": {
+      "word": "wild",
+      "prefix": "wi"
+    },
+    "explanation": "Wild describes natural untamed animals or plants living without human care outdoors."
+  },
+  {
+    "id": "fitb-1301",
+    "difficulty": "easy",
+    "sentence": "She opened her lined {{blank}} and wrote down every date from the history lecture.",
+    "blank": {
+      "word": "notebook",
+      "prefix": "note"
+    },
+    "explanation": "A notebook is a book of blank or lined pages for writing class notes."
+  },
+  {
+    "id": "fitb-1302",
+    "difficulty": "easy",
+    "sentence": "Please sharpen your wooden {{blank}} before you begin drawing the geometry diagram.",
+    "blank": {
+      "word": "pencil",
+      "prefix": "pen"
+    },
+    "explanation": "A pencil is a thin writing tool with graphite inside a wooden body."
+  },
+  {
+    "id": "fitb-1303",
+    "difficulty": "easy",
+    "sentence": "He rubbed the pink {{blank}} across the paper to remove the wrong math answer.",
+    "blank": {
+      "word": "eraser",
+      "prefix": "era"
+    },
+    "explanation": "An eraser is a soft rubber tool used to remove pencil marks from paper."
+  },
+  {
+    "id": "fitb-1304",
+    "difficulty": "easy",
+    "sentence": "The teacher picked up white {{blank}} to write the spelling list on the blackboard.",
+    "blank": {
+      "word": "chalk",
+      "prefix": "ch"
+    },
+    "explanation": "Chalk is a soft white stick used for writing on a classroom blackboard."
+  },
+  {
+    "id": "fitb-1305",
+    "difficulty": "easy",
+    "sentence": "After gym class, Leo hung his jacket inside his numbered metal {{blank}}.",
+    "blank": {
+      "word": "locker",
+      "prefix": "loc"
+    },
+    "explanation": "A locker is a small metal cabinet at school where students store belongings."
+  },
+  {
+    "id": "fitb-1306",
+    "difficulty": "easy",
+    "sentence": "Maya clicked three metal rings open to add handouts to her plastic {{blank}}.",
+    "blank": {
+      "word": "binder",
+      "prefix": "bin"
+    },
+    "explanation": "A binder is a cover with metal rings that holds loose worksheets together."
+  },
+  {
+    "id": "fitb-1307",
+    "difficulty": "easy",
+    "sentence": "Use your flat plastic {{blank}} to draw a straight twelve-centimeter line in math class.",
+    "blank": {
+      "word": "ruler",
+      "prefix": "ru"
+    },
+    "explanation": "A ruler is a straight measuring strip used to measure length or draw lines."
+  },
+  {
+    "id": "fitb-1308",
+    "difficulty": "easy",
+    "sentence": "The youngest student colored the bright blue sky with a thick wax {{blank}}.",
+    "blank": {
+      "word": "crayon",
+      "prefix": "cra"
+    },
+    "explanation": "A crayon is a stick of colored wax used for drawing and coloring pictures."
+  },
+  {
+    "id": "fitb-1309",
+    "difficulty": "easy",
+    "sentence": "Use the thick black {{blank}} so everyone can read your poster from the back.",
+    "blank": {
+      "word": "marker",
+      "prefix": "mar"
+    },
+    "explanation": "A marker is a felt-tip pen that makes bold, bright lines on paper."
+  },
+  {
+    "id": "fitb-1310",
+    "difficulty": "easy",
+    "sentence": "Place all your finished English worksheets inside the yellow paper {{blank}}.",
+    "blank": {
+      "word": "folder",
+      "prefix": "fol"
+    },
+    "explanation": "A folder is a folded paper or plastic cover for keeping loose documents neat."
+  },
+  {
+    "id": "fitb-1311",
+    "difficulty": "easy",
+    "sentence": "Our geography teacher spun the round {{blank}} on her desk to point at Brazil.",
+    "blank": {
+      "word": "globe",
+      "prefix": "gl"
+    },
+    "explanation": "A globe is a round model of Earth showing continents, countries, and oceans."
+  },
+  {
+    "id": "fitb-1312",
+    "difficulty": "easy",
+    "sentence": "Open your world {{blank}} to page forty to find the capital city of Peru.",
+    "blank": {
+      "word": "atlas",
+      "prefix": "at"
+    },
+    "explanation": "An atlas is a bound book of maps showing countries, cities, and landforms."
+  },
+  {
+    "id": "fitb-1313",
+    "difficulty": "easy",
+    "sentence": "Every young {{blank}} in the third grade raised a hand to answer the riddle.",
+    "blank": {
+      "word": "pupil",
+      "prefix": "pu"
+    },
+    "explanation": "A pupil is a student, especially a child attending an elementary or middle school."
+  },
+  {
+    "id": "fitb-1314",
+    "difficulty": "easy",
+    "sentence": "The university {{blank}} has red brick buildings, shady trees, and a huge central lawn.",
+    "blank": {
+      "word": "campus",
+      "prefix": "cam"
+    },
+    "explanation": "A campus is the land and buildings belonging to a college or university."
+  },
+  {
+    "id": "fitb-1315",
+    "difficulty": "easy",
+    "sentence": "Thirty students sat quietly in the sunny {{blank}} waiting for the morning bell.",
+    "blank": {
+      "word": "classroom",
+      "prefix": "clas"
+    },
+    "explanation": "A classroom is a room in a school where teachers lead student lessons."
+  },
+  {
+    "id": "fitb-1316",
+    "difficulty": "easy",
+    "sentence": "Students at that private school must wear a navy blue {{blank}} with a badge.",
+    "blank": {
+      "word": "uniform",
+      "prefix": "uni"
+    },
+    "explanation": "A uniform is a matching set of clothing that every student wears at school."
+  },
+  {
+    "id": "fitb-1317",
+    "difficulty": "easy",
+    "sentence": "When the bell rang for {{blank}}, the children rushed onto the playground to swing.",
+    "blank": {
+      "word": "recess",
+      "prefix": "rec"
+    },
+    "explanation": "Recess is a short break during the school day for outdoor play and rest."
+  },
+  {
+    "id": "fitb-1318",
+    "difficulty": "easy",
+    "sentence": "Our math teacher is very {{blank}} about deadlines and never accepts late assignments.",
+    "blank": {
+      "word": "strict",
+      "prefix": "str"
+    },
+    "explanation": "A strict person enforces clear rules firmly and expects others to follow them."
+  },
+  {
+    "id": "fitb-1319",
+    "difficulty": "easy",
+    "sentence": "Sam was {{blank}} from science class yesterday because he had a bad fever.",
+    "blank": {
+      "word": "absent",
+      "prefix": "abs"
+    },
+    "explanation": "Absent means not present in class or at a scheduled school event."
+  },
+  {
+    "id": "fitb-1320",
+    "difficulty": "easy",
+    "sentence": "All club members must {{blank}} the Tuesday meeting to vote for next year's captain.",
+    "blank": {
+      "word": "attend",
+      "prefix": "att"
+    },
+    "explanation": "To attend means to go to and be present at a class or meeting."
+  },
+  {
+    "id": "fitb-1321",
+    "difficulty": "easy",
+    "sentence": "Sara finishes her math {{blank}} every afternoon before turning on her favorite cartoon.",
+    "blank": {
+      "word": "homework",
+      "prefix": "home"
+    },
+    "explanation": "Homework is schoolwork assigned by a teacher for students to complete outside class."
+  },
+  {
+    "id": "fitb-1322",
+    "difficulty": "easy",
+    "sentence": "Students must leave their phones in their bags during the final history {{blank}}.",
+    "blank": {
+      "word": "exam",
+      "prefix": "ex"
+    },
+    "explanation": "An exam is a formal written or spoken test that checks student knowledge."
+  },
+  {
+    "id": "fitb-1323",
+    "difficulty": "easy",
+    "sentence": "Our teacher gave a quick five-question vocabulary {{blank}} at the start of class.",
+    "blank": {
+      "word": "quiz",
+      "prefix": "qu"
+    },
+    "explanation": "A quiz is a short, simple test used to check recent classroom learning."
+  },
+  {
+    "id": "fitb-1324",
+    "difficulty": "easy",
+    "sentence": "Ben earned the highest {{blank}} in the whole class on his biology report.",
+    "blank": {
+      "word": "grade",
+      "prefix": "gr"
+    },
+    "explanation": "A grade is a letter or number mark showing how well a student performed."
+  },
+  {
+    "id": "fitb-1325",
+    "difficulty": "easy",
+    "sentence": "I need a quiet corner to {{blank}} for tomorrow's difficult chemistry test.",
+    "blank": {
+      "word": "study",
+      "prefix": "st"
+    },
+    "explanation": "To study means to spend time reading and reviewing information to remember it."
+  },
+  {
+    "id": "fitb-1326",
+    "difficulty": "easy",
+    "sentence": "You can {{blank}} many new English phrases by reading simple news articles daily.",
+    "blank": {
+      "word": "learn",
+      "prefix": "le"
+    },
+    "explanation": "To learn means to gain new knowledge or a new skill through practice."
+  },
+  {
+    "id": "fitb-1327",
+    "difficulty": "easy",
+    "sentence": "Ms. Patel loves to {{blank}} algebra because she enjoys explaining tricky equations clearly.",
+    "blank": {
+      "word": "teach",
+      "prefix": "te"
+    },
+    "explanation": "To teach means to help students understand a subject by showing and explaining."
+  },
+  {
+    "id": "fitb-1328",
+    "difficulty": "easy",
+    "sentence": "Can you {{blank}} the word bicycle out loud using every letter in order?",
+    "blank": {
+      "word": "spell",
+      "prefix": "sp"
+    },
+    "explanation": "To spell means to say or write the letters of a word correctly."
+  },
+  {
+    "id": "fitb-1329",
+    "difficulty": "easy",
+    "sentence": "For English class, we wrote a two-page {{blank}} about our favorite childhood book.",
+    "blank": {
+      "word": "essay",
+      "prefix": "es"
+    },
+    "explanation": "An essay is a short piece of writing explaining your ideas on one subject."
+  },
+  {
+    "id": "fitb-1330",
+    "difficulty": "easy",
+    "sentence": "Our teacher asked each group to pick an interesting {{blank}} for the science presentation.",
+    "blank": {
+      "word": "topic",
+      "prefix": "to"
+    },
+    "explanation": "A topic is the main subject that a lesson, report, or discussion covers."
+  },
+  {
+    "id": "fitb-1331",
+    "difficulty": "easy",
+    "sentence": "Before Friday's test, let us {{blank}} the past-tense verbs from last week's lesson.",
+    "blank": {
+      "word": "review",
+      "prefix": "rev"
+    },
+    "explanation": "To review means to look over material again so you remember it better."
+  },
+  {
+    "id": "fitb-1332",
+    "difficulty": "easy",
+    "sentence": "Mia practiced every evening so she could easily {{blank}} her final driving test.",
+    "blank": {
+      "word": "pass",
+      "prefix": "pa"
+    },
+    "explanation": "To pass means to succeed in a test or course by scoring high enough."
+  },
+  {
+    "id": "fitb-1333",
+    "difficulty": "easy",
+    "sentence": "If you skip every lecture all semester, you might {{blank}} the final course.",
+    "blank": {
+      "word": "fail",
+      "prefix": "fa"
+    },
+    "explanation": "To fail means to not score high enough to succeed on an exam."
+  },
+  {
+    "id": "fitb-1334",
+    "difficulty": "easy",
+    "sentence": "It took Noah ten careful minutes to {{blank}} the hardest division problem on the board.",
+    "blank": {
+      "word": "solve",
+      "prefix": "so"
+    },
+    "explanation": "To solve means to work through a problem and find the right answer."
+  },
+  {
+    "id": "fitb-1335",
+    "difficulty": "easy",
+    "sentence": "Checking your {{blank}} helps you fix verb tenses and missing commas before turning work in.",
+    "blank": {
+      "word": "grammar",
+      "prefix": "gra"
+    },
+    "explanation": "Grammar is the set of rules explaining how words form clear sentences."
+  },
+  {
+    "id": "fitb-1336",
+    "difficulty": "easy",
+    "sentence": "In {{blank}} class, we learned how ancient Egyptians built tall stone pyramids along the Nile.",
+    "blank": {
+      "word": "history",
+      "prefix": "his"
+    },
+    "explanation": "History is the school subject that studies important past events and human societies."
+  },
+  {
+    "id": "fitb-1337",
+    "difficulty": "easy",
+    "sentence": "Our {{blank}} experiment used baking soda and vinegar to make a foaming model volcano.",
+    "blank": {
+      "word": "science",
+      "prefix": "sci"
+    },
+    "explanation": "Science is the study of nature through careful observation and classroom experiments."
+  },
+  {
+    "id": "fitb-1338",
+    "difficulty": "easy",
+    "sentence": "The {{blank}} student found a fast shortcut to finish the logic puzzle first.",
+    "blank": {
+      "word": "clever",
+      "prefix": "cle"
+    },
+    "explanation": "Clever describes someone who thinks quickly and finds smart, simple solutions to problems."
+  },
+  {
+    "id": "fitb-1339",
+    "difficulty": "easy",
+    "sentence": "After living in Madrid for two years, Hannah became completely {{blank}} in Spanish.",
+    "blank": {
+      "word": "fluent",
+      "prefix": "flu"
+    },
+    "explanation": "Fluent means able to speak or write a language smoothly and naturally."
+  },
+  {
+    "id": "fitb-1340",
+    "difficulty": "easy",
+    "sentence": "Please circle the {{blank}} answer among the four choices listed below each question.",
+    "blank": {
+      "word": "correct",
+      "prefix": "cor"
+    },
+    "explanation": "Correct means completely accurate and free from any mistakes or errors."
+  },
+  {
+    "id": "fitb-1341",
+    "difficulty": "easy",
+    "sentence": "In {{blank}}, players cannot touch the ball with their hands during normal play.",
+    "blank": {
+      "word": "soccer",
+      "prefix": "soc"
+    },
+    "explanation": "Soccer is a team sport played by kicking a ball toward a net."
+  },
+  {
+    "id": "fitb-1342",
+    "difficulty": "easy",
+    "sentence": "They met at the outdoor court every Saturday to play a match of {{blank}}.",
+    "blank": {
+      "word": "tennis",
+      "prefix": "ten"
+    },
+    "explanation": "Tennis is a sport where players hit a small ball across a net."
+  },
+  {
+    "id": "fitb-1343",
+    "difficulty": "easy",
+    "sentence": "Ice {{blank}} players skate quickly across the rink using curved wooden or composite sticks.",
+    "blank": {
+      "word": "hockey",
+      "prefix": "hoc"
+    },
+    "explanation": "Hockey is a fast team sport played with sticks to shoot a puck."
+  },
+  {
+    "id": "fitb-1344",
+    "difficulty": "easy",
+    "sentence": "Our basketball {{blank}} drew a winning play on the whiteboard during the timeout.",
+    "blank": {
+      "word": "coach",
+      "prefix": "co"
+    },
+    "explanation": "A coach is the person who trains athletes and guides a sports team."
+  },
+  {
+    "id": "fitb-1345",
+    "difficulty": "easy",
+    "sentence": "The crowd jumped up to cheer when our team managed to {{blank}} twice.",
+    "blank": {
+      "word": "score",
+      "prefix": "sc"
+    },
+    "explanation": "To score means to win a point or goal during a sports match."
+  },
+  {
+    "id": "fitb-1346",
+    "difficulty": "easy",
+    "sentence": "Their forward kicked the ball past the keeper for the winning {{blank}}.",
+    "blank": {
+      "word": "goal",
+      "prefix": "go"
+    },
+    "explanation": "A goal is a point earned when the ball enters the opponent's net."
+  },
+  {
+    "id": "fitb-1347",
+    "difficulty": "easy",
+    "sentence": "Stand behind the white penalty line and {{blank}} the ball hard toward the corner.",
+    "blank": {
+      "word": "kick",
+      "prefix": "ki"
+    },
+    "explanation": "To kick means to strike a ball forcefully using your foot."
+  },
+  {
+    "id": "fitb-1348",
+    "difficulty": "easy",
+    "sentence": "The pitcher stepped forward to {{blank}} the baseball straight toward the batter's plate.",
+    "blank": {
+      "word": "throw",
+      "prefix": "th"
+    },
+    "explanation": "To throw means to send a ball through the air using your hand."
+  },
+  {
+    "id": "fitb-1349",
+    "difficulty": "easy",
+    "sentence": "She ran across the grass and stretched both gloves to {{blank}} the fly ball.",
+    "blank": {
+      "word": "catch",
+      "prefix": "ca"
+    },
+    "explanation": "To catch means to grab and hold a moving ball out of the air."
+  },
+  {
+    "id": "fitb-1350",
+    "difficulty": "easy",
+    "sentence": "Every morning at six, Owen goes to the pool to {{blank}} twenty laps.",
+    "blank": {
+      "word": "swim",
+      "prefix": "sw"
+    },
+    "explanation": "To swim means to move through water using your arms and legs."
+  },
+  {
+    "id": "fitb-1351",
+    "difficulty": "easy",
+    "sentence": "Basketball players must {{blank}} very high to reach the metal hoop and dunk.",
+    "blank": {
+      "word": "jump",
+      "prefix": "ju"
+    },
+    "explanation": "To jump means to push yourself upward off the ground into the air."
+  },
+  {
+    "id": "fitb-1352",
+    "difficulty": "easy",
+    "sentence": "All eight runners crouched at the starting line waiting for the five-kilometer {{blank}}.",
+    "blank": {
+      "word": "race",
+      "prefix": "ra"
+    },
+    "explanation": "A race is a contest to see who can move fastest over a distance."
+  },
+  {
+    "id": "fitb-1353",
+    "difficulty": "easy",
+    "sentence": "The fastest swimmer stood proudly on the podium wearing a shiny gold {{blank}}.",
+    "blank": {
+      "word": "medal",
+      "prefix": "me"
+    },
+    "explanation": "A medal is a round metal award given to winners in a sports event."
+  },
+  {
+    "id": "fitb-1354",
+    "difficulty": "easy",
+    "sentence": "After winning the championship, the captain lifted the heavy silver {{blank}} overhead.",
+    "blank": {
+      "word": "trophy",
+      "prefix": "tro"
+    },
+    "explanation": "A trophy is a decorative cup or statue awarded for winning a competition."
+  },
+  {
+    "id": "fitb-1355",
+    "difficulty": "easy",
+    "sentence": "Forty thousand cheering fans packed the outdoor {{blank}} for the big championship final.",
+    "blank": {
+      "word": "stadium",
+      "prefix": "sta"
+    },
+    "explanation": "A stadium is a large arena with tiered seating built for major sports games."
+  },
+  {
+    "id": "fitb-1356",
+    "difficulty": "easy",
+    "sentence": "Remember to pack your own tennis {{blank}} and a fresh can of balls.",
+    "blank": {
+      "word": "racket",
+      "prefix": "rac"
+    },
+    "explanation": "A racket is a stringed paddle used to hit balls in tennis or badminton."
+  },
+  {
+    "id": "fitb-1357",
+    "difficulty": "easy",
+    "sentence": "The runner passed the plastic {{blank}} cleanly to her teammate during the relay race.",
+    "blank": {
+      "word": "baton",
+      "prefix": "ba"
+    },
+    "explanation": "A baton is a short stick passed between teammates during a running relay race."
+  },
+  {
+    "id": "fitb-1358",
+    "difficulty": "easy",
+    "sentence": "The referee blew her silver {{blank}} loudly to stop play after the foul.",
+    "blank": {
+      "word": "whistle",
+      "prefix": "whi"
+    },
+    "explanation": "A whistle is a small tube that makes a sharp sound when blown."
+  },
+  {
+    "id": "fitb-1359",
+    "difficulty": "easy",
+    "sentence": "Young athletes from ten countries traveled here to {{blank}} in the summer games.",
+    "blank": {
+      "word": "compete",
+      "prefix": "com"
+    },
+    "explanation": "To compete means to take part in a contest and try to win."
+  },
+  {
+    "id": "fitb-1360",
+    "difficulty": "easy",
+    "sentence": "Running and biking every day kept the young gymnast strong and very {{blank}}.",
+    "blank": {
+      "word": "athletic",
+      "prefix": "athl"
+    },
+    "explanation": "Athletic describes someone who is physically strong, fit, and skilled at sports."
+  },
+  {
+    "id": "fitb-1361",
+    "difficulty": "easy",
+    "sentence": "My grandfather taught me how to protect the king while playing {{blank}}.",
+    "blank": {
+      "word": "chess",
+      "prefix": "ch"
+    },
+    "explanation": "Chess is a classic board game for two players using sixteen pieces each."
+  },
+  {
+    "id": "fitb-1362",
+    "difficulty": "easy",
+    "sentence": "We spent a rainy Sunday putting together a thousand-piece landscape {{blank}}.",
+    "blank": {
+      "word": "puzzle",
+      "prefix": "puz"
+    },
+    "explanation": "A puzzle is a game made of separate pieces that fit together properly."
+  },
+  {
+    "id": "fitb-1363",
+    "difficulty": "easy",
+    "sentence": "Building tiny wooden boats is his favorite relaxing {{blank}} on quiet weekends.",
+    "blank": {
+      "word": "hobby",
+      "prefix": "ho"
+    },
+    "explanation": "A hobby is an activity you enjoy doing regularly in your free time."
+  },
+  {
+    "id": "fitb-1364",
+    "difficulty": "easy",
+    "sentence": "She set up a canvas and used bright watercolors to {{blank}} the harbor.",
+    "blank": {
+      "word": "paint",
+      "prefix": "pa"
+    },
+    "explanation": "To paint means to make a picture by brushing colors onto a surface."
+  },
+  {
+    "id": "fitb-1365",
+    "difficulty": "easy",
+    "sentence": "He likes to sit on the bench and {{blank}} birds quickly in charcoal.",
+    "blank": {
+      "word": "sketch",
+      "prefix": "ske"
+    },
+    "explanation": "To sketch means to make a quick, simple drawing using pencils or pens."
+  },
+  {
+    "id": "fitb-1366",
+    "difficulty": "easy",
+    "sentence": "Since childhood, Ravi has loved to {{blank}} rare postage stamps from around Asia.",
+    "blank": {
+      "word": "collect",
+      "prefix": "col"
+    },
+    "explanation": "To collect means to gather and keep similar items together as a hobby."
+  },
+  {
+    "id": "fitb-1367",
+    "difficulty": "easy",
+    "sentence": "Roll both spotted {{blank}} and move your plastic token forward across the board.",
+    "blank": {
+      "word": "dice",
+      "prefix": "di"
+    },
+    "explanation": "Dice are small numbered cubes rolled during board games to determine moves."
+  },
+  {
+    "id": "fitb-1368",
+    "difficulty": "easy",
+    "sentence": "Each {{blank}} receives seven colored cards before the first round of the game starts.",
+    "blank": {
+      "word": "player",
+      "prefix": "pla"
+    },
+    "explanation": "A player is a person who takes part in a game or sport."
+  },
+  {
+    "id": "fitb-1369",
+    "difficulty": "easy",
+    "sentence": "The lucky {{blank}} of the weekend card tournament took home a board game set.",
+    "blank": {
+      "word": "winner",
+      "prefix": "win"
+    },
+    "explanation": "A winner is the person or team that finishes first in a contest."
+  },
+  {
+    "id": "fitb-1370",
+    "difficulty": "easy",
+    "sentence": "Origami paper folding is a peaceful {{blank}} that needs only square sheets of paper.",
+    "blank": {
+      "word": "craft",
+      "prefix": "cr"
+    },
+    "explanation": "A craft is an enjoyable skill involving making decorative things by hand."
+  },
+  {
+    "id": "fitb-1371",
+    "difficulty": "easy",
+    "sentence": "Good sportsmanship means you never peek at hidden cards or {{blank}} during games.",
+    "blank": {
+      "word": "cheat",
+      "prefix": "ch"
+    },
+    "explanation": "To cheat means to break the rules unfairly to win a game."
+  },
+  {
+    "id": "fitb-1372",
+    "difficulty": "easy",
+    "sentence": "Her very {{blank}} mind turns old cardboard boxes into amazing toy castles.",
+    "blank": {
+      "word": "creative",
+      "prefix": "crea"
+    },
+    "explanation": "Creative describes someone who uses imagination to make new and original things."
+  },
+  {
+    "id": "fitb-1373",
+    "difficulty": "easy",
+    "sentence": "Juggling three oranges at once takes patience, balance, and lots of daily {{blank}}.",
+    "blank": {
+      "word": "skill",
+      "prefix": "sk"
+    },
+    "explanation": "Skill is the ability to do something well through training and practice."
+  },
+  {
+    "id": "fitb-1374",
+    "difficulty": "easy",
+    "sentence": "Everyone noticed Ella's natural {{blank}} for acting the moment she stepped onto stage.",
+    "blank": {
+      "word": "talent",
+      "prefix": "tal"
+    },
+    "explanation": "Talent is a natural ability to do a creative or physical activity well."
+  },
+  {
+    "id": "fitb-1375",
+    "difficulty": "easy",
+    "sentence": "Joining the hiking and cycling clubs helped him stay healthy and {{blank}}.",
+    "blank": {
+      "word": "active",
+      "prefix": "act"
+    },
+    "explanation": "Active describes someone who moves around regularly and enjoys energetic hobbies."
+  },
+  {
+    "id": "fitb-1376",
+    "difficulty": "easy",
+    "sentence": "Marcus practiced strumming simple chords on his wooden acoustic {{blank}} every night.",
+    "blank": {
+      "word": "guitar",
+      "prefix": "gui"
+    },
+    "explanation": "A guitar is a six-string musical instrument played by strumming or plucking."
+  },
+  {
+    "id": "fitb-1377",
+    "difficulty": "easy",
+    "sentence": "She gently pressed the black and white keys of the grand {{blank}}.",
+    "blank": {
+      "word": "piano",
+      "prefix": "pi"
+    },
+    "explanation": "A piano is a large keyboard instrument that produces music when keys are pressed."
+  },
+  {
+    "id": "fitb-1378",
+    "difficulty": "easy",
+    "sentence": "Clara rested the wooden {{blank}} beneath her chin and lifted the bow.",
+    "blank": {
+      "word": "violin",
+      "prefix": "vio"
+    },
+    "explanation": "A violin is a small four-string instrument played by drawing a bow across strings."
+  },
+  {
+    "id": "fitb-1379",
+    "difficulty": "easy",
+    "sentence": "The young musician tapped a fast beat on the shiny {{blank}} with sticks.",
+    "blank": {
+      "word": "drums",
+      "prefix": "dr"
+    },
+    "explanation": "Drums are round percussion instruments hit with sticks to keep musical rhythm."
+  },
+  {
+    "id": "fitb-1380",
+    "difficulty": "easy",
+    "sentence": "Grace held the silver {{blank}} sideways and blew gently across the tiny mouthpiece.",
+    "blank": {
+      "word": "flute",
+      "prefix": "fl"
+    },
+    "explanation": "A flute is a thin wind instrument played by blowing across a small hole."
+  },
+  {
+    "id": "fitb-1381",
+    "difficulty": "easy",
+    "sentence": "We bought balcony seats to hear our favorite jazz band live in {{blank}}.",
+    "blank": {
+      "word": "concert",
+      "prefix": "con"
+    },
+    "explanation": "A concert is a live public performance of music for an audience."
+  },
+  {
+    "id": "fitb-1382",
+    "difficulty": "easy",
+    "sentence": "The whole audience clapped and sang along during the catchy {{blank}} of the song.",
+    "blank": {
+      "word": "chorus",
+      "prefix": "cho"
+    },
+    "explanation": "A chorus is the repeated main section of a song that everyone remembers."
+  },
+  {
+    "id": "fitb-1383",
+    "difficulty": "easy",
+    "sentence": "I could not stop humming that sweet piano {{blank}} on the walk home.",
+    "blank": {
+      "word": "melody",
+      "prefix": "mel"
+    },
+    "explanation": "A melody is the main sequence of musical notes that forms a tune."
+  },
+  {
+    "id": "fitb-1384",
+    "difficulty": "easy",
+    "sentence": "Please lower the speakers because the rock music is far too {{blank}}.",
+    "blank": {
+      "word": "loud",
+      "prefix": "lo"
+    },
+    "explanation": "Loud means producing a very strong volume of sound that can hurt ears."
+  },
+  {
+    "id": "fitb-1385",
+    "difficulty": "easy",
+    "sentence": "I wear headphones on the bus so I can {{blank}} to calm piano tracks.",
+    "blank": {
+      "word": "listen",
+      "prefix": "lis"
+    },
+    "explanation": "To listen means to pay careful attention to music or sounds you hear."
+  },
+  {
+    "id": "fitb-1386",
+    "difficulty": "easy",
+    "sentence": "We picked comfortable back-row seats at the neighborhood {{blank}} for the Friday film.",
+    "blank": {
+      "word": "cinema",
+      "prefix": "cin"
+    },
+    "explanation": "A cinema is a movie theater where people gather to watch films."
+  },
+  {
+    "id": "fitb-1387",
+    "difficulty": "easy",
+    "sentence": "That talented young {{blank}} played the brave captain in two blockbuster films.",
+    "blank": {
+      "word": "actor",
+      "prefix": "ac"
+    },
+    "explanation": "An actor is a person who performs a role in movies or plays."
+  },
+  {
+    "id": "fitb-1388",
+    "difficulty": "easy",
+    "sentence": "The huge glowing {{blank}} filled the entire front wall of the dark theater.",
+    "blank": {
+      "word": "screen",
+      "prefix": "scr"
+    },
+    "explanation": "A screen is the flat surface where movies or videos are displayed."
+  },
+  {
+    "id": "fitb-1389",
+    "difficulty": "easy",
+    "sentence": "Everyone in the audience laughed non-stop throughout the silly new {{blank}}.",
+    "blank": {
+      "word": "comedy",
+      "prefix": "com"
+    },
+    "explanation": "A comedy is a funny movie or play meant to make viewers laugh."
+  },
+  {
+    "id": "fitb-1390",
+    "difficulty": "easy",
+    "sentence": "My sister cried twice during that emotional family {{blank}} about two lost brothers.",
+    "blank": {
+      "word": "drama",
+      "prefix": "dr"
+    },
+    "explanation": "A drama is a serious movie or play focused on deep human emotions."
+  },
+  {
+    "id": "fitb-1391",
+    "difficulty": "easy",
+    "sentence": "My favorite fictional {{blank}} in the whole trilogy is the clever young detective.",
+    "blank": {
+      "word": "character",
+      "prefix": "char"
+    },
+    "explanation": "A character is an invented person or animal appearing in a story or film."
+  },
+  {
+    "id": "fitb-1392",
+    "difficulty": "easy",
+    "sentence": "The {{blank}} director walked down the red carpet surrounded by flashing cameras.",
+    "blank": {
+      "word": "famous",
+      "prefix": "fam"
+    },
+    "explanation": "Famous describes someone or something widely known and recognized by many people."
+  },
+  {
+    "id": "fitb-1393",
+    "difficulty": "easy",
+    "sentence": "That fast-paced spy film had an {{blank}} car chase over the old bridge.",
+    "blank": {
+      "word": "exciting",
+      "prefix": "exci"
+    },
+    "explanation": "Exciting describes something thrilling that creates strong interest and energy."
+  },
+  {
+    "id": "fitb-1394",
+    "difficulty": "easy",
+    "sentence": "That thrilling mystery {{blank}} kept me turning pages past midnight every single evening.",
+    "blank": {
+      "word": "novel",
+      "prefix": "no"
+    },
+    "explanation": "A novel is a long printed story about invented people and events."
+  },
+  {
+    "id": "fitb-1395",
+    "difficulty": "easy",
+    "sentence": "The bestselling {{blank}} signed copies of her newest fantasy book for smiling fans.",
+    "blank": {
+      "word": "author",
+      "prefix": "aut"
+    },
+    "explanation": "An author is the writer who creates a book, article, or story."
+  },
+  {
+    "id": "fitb-1396",
+    "difficulty": "easy",
+    "sentence": "Please read the entire third {{blank}} of the book before our Tuesday discussion.",
+    "blank": {
+      "word": "chapter",
+      "prefix": "cha"
+    },
+    "explanation": "A chapter is one main numbered section dividing a longer book."
+  },
+  {
+    "id": "fitb-1397",
+    "difficulty": "easy",
+    "sentence": "You can check out five books for free using your local {{blank}} card.",
+    "blank": {
+      "word": "library",
+      "prefix": "lib"
+    },
+    "explanation": "A library is a quiet building holding books that people can read or borrow."
+  },
+  {
+    "id": "fitb-1398",
+    "difficulty": "easy",
+    "sentence": "I forgot my dictionary at home, so may I {{blank}} yours for English?",
+    "blank": {
+      "word": "borrow",
+      "prefix": "bor"
+    },
+    "explanation": "To borrow means to take and use something temporarily before returning it."
+  },
+  {
+    "id": "fitb-1399",
+    "difficulty": "easy",
+    "sentence": "Maya memorized a short rhyming {{blank}} about autumn leaves for her English class.",
+    "blank": {
+      "word": "poem",
+      "prefix": "po"
+    },
+    "explanation": "A poem is a short piece of expressive writing often using rhythm and rhyme."
+  },
+  {
+    "id": "fitb-1400",
+    "difficulty": "easy",
+    "sentence": "Our book club chose a timeless {{blank}} written more than one hundred years ago.",
+    "blank": {
+      "word": "classic",
+      "prefix": "cla"
+    },
+    "explanation": "A classic is a well-known book or film admired across many generations."
+  },
+  {
+    "id": "fitb-1401",
+    "difficulty": "easy",
+    "sentence": "My mother's younger brother is my favorite {{blank}}, and he visits us every Sunday.",
+    "blank": {
+      "word": "uncle",
+      "prefix": "un"
+    },
+    "explanation": "An uncle is the brother of your mother or father."
+  },
+  {
+    "id": "fitb-1402",
+    "difficulty": "easy",
+    "sentence": "My aunt's son is my {{blank}}, so we always spend summer holidays together.",
+    "blank": {
+      "word": "cousin",
+      "prefix": "cou"
+    },
+    "explanation": "A cousin is the son or daughter of your aunt or uncle."
+  },
+  {
+    "id": "fitb-1403",
+    "difficulty": "easy",
+    "sentence": "My sister had a baby boy yesterday, so now I have a little {{blank}}.",
+    "blank": {
+      "word": "nephew",
+      "prefix": "nep"
+    },
+    "explanation": "A nephew is the son of your brother or sister."
+  },
+  {
+    "id": "fitb-1404",
+    "difficulty": "easy",
+    "sentence": "My brother's daughter is my {{blank}}, and I brought her a colorful picture book.",
+    "blank": {
+      "word": "niece",
+      "prefix": "ni"
+    },
+    "explanation": "A niece is the daughter of your brother or sister."
+  },
+  {
+    "id": "fitb-1405",
+    "difficulty": "easy",
+    "sentence": "People often confuse Leo and Max because Leo is his identical {{blank}} brother.",
+    "blank": {
+      "word": "twin",
+      "prefix": "tw"
+    },
+    "explanation": "A twin is one of two children born at the same time."
+  },
+  {
+    "id": "fitb-1406",
+    "difficulty": "easy",
+    "sentence": "Anna got married last year, and her caring {{blank}} cooks dinner for her often.",
+    "blank": {
+      "word": "husband",
+      "prefix": "hus"
+    },
+    "explanation": "A husband is the man that someone is married to."
+  },
+  {
+    "id": "fitb-1407",
+    "difficulty": "easy",
+    "sentence": "The smiling {{blank}} held a white bouquet as she walked down the aisle.",
+    "blank": {
+      "word": "bride",
+      "prefix": "br"
+    },
+    "explanation": "A bride is a woman who is getting married on her wedding day."
+  },
+  {
+    "id": "fitb-1408",
+    "difficulty": "easy",
+    "sentence": "After dating for four years, Sam and Claire plan to {{blank}} next spring.",
+    "blank": {
+      "word": "marry",
+      "prefix": "ma"
+    },
+    "explanation": "To marry means to become someone's legal wife or husband."
+  },
+  {
+    "id": "fitb-1409",
+    "difficulty": "easy",
+    "sentence": "Mr. Chen proudly walked his teenage {{blank}} to her first job interview today.",
+    "blank": {
+      "word": "daughter",
+      "prefix": "daug"
+    },
+    "explanation": "A daughter is a female child of a mother or father."
+  },
+  {
+    "id": "fitb-1410",
+    "difficulty": "easy",
+    "sentence": "My older {{blank}} taught me how to ride a bike when I was six.",
+    "blank": {
+      "word": "brother",
+      "prefix": "bro"
+    },
+    "explanation": "A brother is a boy or man who shares your parents."
+  },
+  {
+    "id": "fitb-1411",
+    "difficulty": "easy",
+    "sentence": "My younger {{blank}} borrows my headphones without asking almost every single afternoon.",
+    "blank": {
+      "word": "sister",
+      "prefix": "sis"
+    },
+    "explanation": "A sister is a girl or woman who shares your parents."
+  },
+  {
+    "id": "fitb-1412",
+    "difficulty": "easy",
+    "sentence": "We invited every close {{blank}} from my grandmother's side to the anniversary dinner.",
+    "blank": {
+      "word": "relative",
+      "prefix": "rela"
+    },
+    "explanation": "A relative is any person connected to you by family or marriage."
+  },
+  {
+    "id": "fitb-1413",
+    "difficulty": "easy",
+    "sentence": "Nearly eighty guests danced happily under the lights at my cousin's outdoor {{blank}}.",
+    "blank": {
+      "word": "wedding",
+      "prefix": "wed"
+    },
+    "explanation": "A wedding is the ceremony and party when two people get married."
+  },
+  {
+    "id": "fitb-1414",
+    "difficulty": "easy",
+    "sentence": "It takes patience and love to {{blank}} three energetic kids on your own.",
+    "blank": {
+      "word": "raise",
+      "prefix": "ra"
+    },
+    "explanation": "To raise a child means to care for them as they grow up."
+  },
+  {
+    "id": "fitb-1415",
+    "difficulty": "easy",
+    "sentence": "The warm couple decided to {{blank}} a young boy who needed a loving home.",
+    "blank": {
+      "word": "adopt",
+      "prefix": "ad"
+    },
+    "explanation": "To adopt means to legally take another person's child into your family."
+  },
+  {
+    "id": "fitb-1416",
+    "difficulty": "easy",
+    "sentence": "Maya has been my closest {{blank}} ever since we met in third grade.",
+    "blank": {
+      "word": "friend",
+      "prefix": "fri"
+    },
+    "explanation": "A friend is someone you like, know well, and enjoy spending time with."
+  },
+  {
+    "id": "fitb-1417",
+    "difficulty": "easy",
+    "sentence": "I want to {{blank}} all of our old college buddies to the barbecue.",
+    "blank": {
+      "word": "invite",
+      "prefix": "inv"
+    },
+    "explanation": "To invite means to ask someone to come to an event or visit."
+  },
+  {
+    "id": "fitb-1418",
+    "difficulty": "easy",
+    "sentence": "Every {{blank}} at the birthday party received a thank-you card before going home.",
+    "blank": {
+      "word": "guest",
+      "prefix": "gu"
+    },
+    "explanation": "A guest is a person invited to visit your home or event."
+  },
+  {
+    "id": "fitb-1419",
+    "difficulty": "easy",
+    "sentence": "I completely {{blank}} Elena because she never lies and always keeps my secrets.",
+    "blank": {
+      "word": "trust",
+      "prefix": "tr"
+    },
+    "explanation": "To trust someone means to believe they are honest and reliable."
+  },
+  {
+    "id": "fitb-1420",
+    "difficulty": "easy",
+    "sentence": "The two brothers rarely {{blank}} because they both listen calmly to each other.",
+    "blank": {
+      "word": "argue",
+      "prefix": "ar"
+    },
+    "explanation": "To argue means to disagree loudly or angrily with another person."
+  },
+  {
+    "id": "fitb-1421",
+    "difficulty": "easy",
+    "sentence": "Please {{blank}} me for being so late to our dinner date last night.",
+    "blank": {
+      "word": "forgive",
+      "prefix": "for"
+    },
+    "explanation": "To forgive means to stop feeling angry about someone's mistake."
+  },
+  {
+    "id": "fitb-1422",
+    "difficulty": "easy",
+    "sentence": "Good buddies gladly {{blank}} both their happy moments and their difficult times together.",
+    "blank": {
+      "word": "share",
+      "prefix": "sh"
+    },
+    "explanation": "To share means to let others experience or have part of something."
+  },
+  {
+    "id": "fitb-1423",
+    "difficulty": "easy",
+    "sentence": "I {{blank}} to call you right after I finish talking with my boss.",
+    "blank": {
+      "word": "promise",
+      "prefix": "pro"
+    },
+    "explanation": "To promise means to tell someone you will definitely do something."
+  },
+  {
+    "id": "fitb-1424",
+    "difficulty": "easy",
+    "sentence": "True pals always {{blank}} you when life gets stressful or hard to handle.",
+    "blank": {
+      "word": "support",
+      "prefix": "sup"
+    },
+    "explanation": "To support someone means to help and encourage them during tough times."
+  },
+  {
+    "id": "fitb-1425",
+    "difficulty": "easy",
+    "sentence": "Daniel stepped outside the front door to {{blank}} his visiting grandparents warmly.",
+    "blank": {
+      "word": "greet",
+      "prefix": "gr"
+    },
+    "explanation": "To greet means to welcome someone politely when they arrive."
+  },
+  {
+    "id": "fitb-1426",
+    "difficulty": "easy",
+    "sentence": "After speaking rudely to her coworker, Nina offered a sincere {{blank}} right away.",
+    "blank": {
+      "word": "apology",
+      "prefix": "apo"
+    },
+    "explanation": "An apology is a statement saying you are sorry for a mistake."
+  },
+  {
+    "id": "fitb-1427",
+    "difficulty": "easy",
+    "sentence": "She whispered the big {{blank}} into my ear so nobody else could hear.",
+    "blank": {
+      "word": "secret",
+      "prefix": "sec"
+    },
+    "explanation": "A secret is information that you keep hidden from other people."
+  },
+  {
+    "id": "fitb-1428",
+    "difficulty": "easy",
+    "sentence": "The happy young {{blank}} held hands while walking slowly through the quiet park.",
+    "blank": {
+      "word": "couple",
+      "prefix": "cou"
+    },
+    "explanation": "A couple is two people who are married or in a romantic relationship."
+  },
+  {
+    "id": "fitb-1429",
+    "difficulty": "easy",
+    "sentence": "Let me {{blank}} you to my roommate, Ben, who just moved here yesterday.",
+    "blank": {
+      "word": "introduce",
+      "prefix": "intro"
+    },
+    "explanation": "To introduce means to tell two people each other's names when they meet."
+  },
+  {
+    "id": "fitb-1430",
+    "difficulty": "easy",
+    "sentence": "Sofia looked truly {{blank}} when she saw her whole family waiting at home.",
+    "blank": {
+      "word": "happy",
+      "prefix": "ha"
+    },
+    "explanation": "Happy describes feeling pleased, cheerful, and glad about something good."
+  },
+  {
+    "id": "fitb-1431",
+    "difficulty": "easy",
+    "sentence": "He got very {{blank}} after someone scratched his brand new bike and left.",
+    "blank": {
+      "word": "angry",
+      "prefix": "an"
+    },
+    "explanation": "Angry means feeling strongly upset or mad because something seems unfair."
+  },
+  {
+    "id": "fitb-1432",
+    "difficulty": "easy",
+    "sentence": "The little boy felt {{blank}} of the loud thunder and hugged his mom.",
+    "blank": {
+      "word": "scared",
+      "prefix": "sca"
+    },
+    "explanation": "Scared means feeling afraid or frightened about something dangerous or sudden."
+  },
+  {
+    "id": "fitb-1433",
+    "difficulty": "easy",
+    "sentence": "Her dad felt deeply {{blank}} when she finished the long race with determination.",
+    "blank": {
+      "word": "proud",
+      "prefix": "pr"
+    },
+    "explanation": "Proud means feeling pleased about your own or someone else's good achievement."
+  },
+  {
+    "id": "fitb-1434",
+    "difficulty": "easy",
+    "sentence": "Mom grew {{blank}} because my brother did not answer his phone all evening.",
+    "blank": {
+      "word": "worried",
+      "prefix": "wor"
+    },
+    "explanation": "Worried means feeling anxious or uneasy about something that might go wrong."
+  },
+  {
+    "id": "fitb-1435",
+    "difficulty": "easy",
+    "sentence": "Moving to a new city without knowing anyone made Omar feel quite {{blank}}.",
+    "blank": {
+      "word": "lonely",
+      "prefix": "lon"
+    },
+    "explanation": "Lonely describes feeling sad because you are alone without friends or company."
+  },
+  {
+    "id": "fitb-1436",
+    "difficulty": "easy",
+    "sentence": "The kids were so {{blank}} about the party that they could barely sit still.",
+    "blank": {
+      "word": "excited",
+      "prefix": "exc"
+    },
+    "explanation": "Excited means feeling very happy and eager about something coming soon."
+  },
+  {
+    "id": "fitb-1437",
+    "difficulty": "easy",
+    "sentence": "Kevin felt slightly {{blank}} when his colleague got the promotion he wanted badly.",
+    "blank": {
+      "word": "jealous",
+      "prefix": "jea"
+    },
+    "explanation": "Jealous means feeling unhappy because someone else has something you want."
+  },
+  {
+    "id": "fitb-1438",
+    "difficulty": "easy",
+    "sentence": "I always feel a bit {{blank}} right before giving a speech to strangers.",
+    "blank": {
+      "word": "nervous",
+      "prefix": "ner"
+    },
+    "explanation": "Nervous means feeling worried or tense before an important or difficult event."
+  },
+  {
+    "id": "fitb-1439",
+    "difficulty": "easy",
+    "sentence": "There was nothing to do in the waiting room, so everyone felt {{blank}}.",
+    "blank": {
+      "word": "bored",
+      "prefix": "bo"
+    },
+    "explanation": "Bored means feeling tired and uninterested because nothing exciting is happening."
+  },
+  {
+    "id": "fitb-1440",
+    "difficulty": "easy",
+    "sentence": "The friendly cashier gave me a warm {{blank}} as she handed my receipt.",
+    "blank": {
+      "word": "smile",
+      "prefix": "sm"
+    },
+    "explanation": "A smile is a happy expression where the corners of your mouth turn up."
+  },
+  {
+    "id": "fitb-1441",
+    "difficulty": "easy",
+    "sentence": "Grandpa's silly jokes always make the entire room burst out and {{blank}} aloud.",
+    "blank": {
+      "word": "laugh",
+      "prefix": "la"
+    },
+    "explanation": "To laugh means to make happy sounds when something is very funny."
+  },
+  {
+    "id": "fitb-1442",
+    "difficulty": "easy",
+    "sentence": "I was completely {{blank}} when all my neighbors threw me a birthday party.",
+    "blank": {
+      "word": "surprised",
+      "prefix": "surp"
+    },
+    "explanation": "Surprised means feeling shocked or amazed by something you did not expect."
+  },
+  {
+    "id": "fitb-1443",
+    "difficulty": "easy",
+    "sentence": "Taking three slow breaths helps me stay {{blank}} whenever things get very busy.",
+    "blank": {
+      "word": "calm",
+      "prefix": "ca"
+    },
+    "explanation": "Calm means feeling peaceful, relaxed, and free from strong worry or anger."
+  },
+  {
+    "id": "fitb-1444",
+    "difficulty": "easy",
+    "sentence": "Lara felt deeply {{blank}} after losing her late grandmother's silver ring this morning.",
+    "blank": {
+      "word": "upset",
+      "prefix": "up"
+    },
+    "explanation": "Upset means feeling unhappy, disappointed, or troubled because something bad happened."
+  },
+  {
+    "id": "fitb-1445",
+    "difficulty": "easy",
+    "sentence": "Liam is an {{blank}} person who always tells the truth even when difficult.",
+    "blank": {
+      "word": "honest",
+      "prefix": "hon"
+    },
+    "explanation": "Honest describes someone who tells the truth and does not cheat."
+  },
+  {
+    "id": "fitb-1446",
+    "difficulty": "easy",
+    "sentence": "It is {{blank}} to say thank you whenever somebody holds the door open.",
+    "blank": {
+      "word": "polite",
+      "prefix": "pol"
+    },
+    "explanation": "Polite means showing good manners and treating other people with respect."
+  },
+  {
+    "id": "fitb-1447",
+    "difficulty": "easy",
+    "sentence": "Our {{blank}} neighbor always helps older residents carry heavy bags up the stairs.",
+    "blank": {
+      "word": "kind",
+      "prefix": "ki"
+    },
+    "explanation": "Kind describes someone who is caring, gentle, and helpful to other people."
+  },
+  {
+    "id": "fitb-1448",
+    "difficulty": "easy",
+    "sentence": "The {{blank}} firefighter rushed back into the smoky building to save the dog.",
+    "blank": {
+      "word": "brave",
+      "prefix": "br"
+    },
+    "explanation": "Brave means showing courage and facing danger without letting fear stop you."
+  },
+  {
+    "id": "fitb-1449",
+    "difficulty": "easy",
+    "sentence": "You need to be {{blank}} when waiting in a slow line with children.",
+    "blank": {
+      "word": "patient",
+      "prefix": "pat"
+    },
+    "explanation": "Patient means staying calm and not complaining while waiting for something."
+  },
+  {
+    "id": "fitb-1450",
+    "difficulty": "easy",
+    "sentence": "It was {{blank}} of Mark to take the biggest slice and leave none for others.",
+    "blank": {
+      "word": "selfish",
+      "prefix": "sel"
+    },
+    "explanation": "Selfish describes someone who cares only about themselves and not about others."
+  },
+  {
+    "id": "fitb-1451",
+    "difficulty": "easy",
+    "sentence": "He felt too {{blank}} to clean up his mess, so he watched television.",
+    "blank": {
+      "word": "lazy",
+      "prefix": "la"
+    },
+    "explanation": "Lazy describes someone who avoids doing work or making any real effort."
+  },
+  {
+    "id": "fitb-1452",
+    "difficulty": "easy",
+    "sentence": "That {{blank}} puppy loves to chase soft balls around the sunny backyard grass.",
+    "blank": {
+      "word": "playful",
+      "prefix": "pla"
+    },
+    "explanation": "Playful describes someone or a pet that is lively, cheerful, and loves games."
+  },
+  {
+    "id": "fitb-1453",
+    "difficulty": "easy",
+    "sentence": "Aunt Rose is so {{blank}} that she gives money to three local charities.",
+    "blank": {
+      "word": "generous",
+      "prefix": "gene"
+    },
+    "explanation": "Generous describes someone who happily gives time, help, or money to others."
+  },
+  {
+    "id": "fitb-1454",
+    "difficulty": "easy",
+    "sentence": "Their {{blank}} dog waited patiently outside the store door until his owner returned.",
+    "blank": {
+      "word": "loyal",
+      "prefix": "lo"
+    },
+    "explanation": "Loyal describes someone who stays faithful and supportive to friends or family."
+  },
+  {
+    "id": "fitb-1455",
+    "difficulty": "easy",
+    "sentence": "The {{blank}} toddler kept asking why the sky changes color at sunset.",
+    "blank": {
+      "word": "curious",
+      "prefix": "cur"
+    },
+    "explanation": "Curious means strongly interested in learning new things or asking many questions."
+  },
+  {
+    "id": "fitb-1456",
+    "difficulty": "easy",
+    "sentence": "After practicing her answers carefully, Hannah felt much more {{blank}} before the interview.",
+    "blank": {
+      "word": "confident",
+      "prefix": "conf"
+    },
+    "explanation": "Confident means feeling sure about your own abilities and ready to succeed."
+  },
+  {
+    "id": "fitb-1457",
+    "difficulty": "easy",
+    "sentence": "The {{blank}} customer yelled loudly at the server for bringing water two minutes late.",
+    "blank": {
+      "word": "rude",
+      "prefix": "ru"
+    },
+    "explanation": "Rude describes behavior that is impolite, disrespectful, or hurts someone's feelings."
+  },
+  {
+    "id": "fitb-1458",
+    "difficulty": "easy",
+    "sentence": "Be very {{blank}} when holding the glass bowl so you do not drop it.",
+    "blank": {
+      "word": "careful",
+      "prefix": "car"
+    },
+    "explanation": "Careful means paying close attention so that you avoid mistakes or accidents."
+  },
+  {
+    "id": "fitb-1459",
+    "difficulty": "easy",
+    "sentence": "Cover your mouth with your elbow whenever you need to {{blank}} in public.",
+    "blank": {
+      "word": "cough",
+      "prefix": "co"
+    },
+    "explanation": "To cough means to push air sharply out of your throat with a sound."
+  },
+  {
+    "id": "fitb-1460",
+    "difficulty": "easy",
+    "sentence": "The nurse checked his forehead because he had a high {{blank}} last night.",
+    "blank": {
+      "word": "fever",
+      "prefix": "fe"
+    },
+    "explanation": "A fever is a high body temperature caused by illness or infection."
+  },
+  {
+    "id": "fitb-1461",
+    "difficulty": "easy",
+    "sentence": "Loud construction noise outside gave me a painful {{blank}} during the whole afternoon.",
+    "blank": {
+      "word": "headache",
+      "prefix": "head"
+    },
+    "explanation": "A headache is an uncomfortable pain felt inside your head or temples."
+  },
+  {
+    "id": "fitb-1462",
+    "difficulty": "easy",
+    "sentence": "The doctor told me to take this bitter {{blank}} twice after each meal.",
+    "blank": {
+      "word": "medicine",
+      "prefix": "medi"
+    },
+    "explanation": "Medicine is a substance you take to treat pain, sickness, or injury."
+  },
+  {
+    "id": "fitb-1463",
+    "difficulty": "easy",
+    "sentence": "Walking thirty minutes daily keeps your heart strong and your whole body {{blank}}.",
+    "blank": {
+      "word": "healthy",
+      "prefix": "hea"
+    },
+    "explanation": "Healthy means being physically strong and free from serious illness or pain."
+  },
+  {
+    "id": "fitb-1464",
+    "difficulty": "easy",
+    "sentence": "My lower back began to {{blank}} after lifting several heavy moving boxes alone.",
+    "blank": {
+      "word": "hurt",
+      "prefix": "hu"
+    },
+    "explanation": "To hurt means to feel physical pain or cause soreness in your body."
+  },
+  {
+    "id": "fitb-1465",
+    "difficulty": "easy",
+    "sentence": "The cold mountain air felt crisp and made it refreshing to {{blank}} deeply.",
+    "blank": {
+      "word": "breathe",
+      "prefix": "bre"
+    },
+    "explanation": "To breathe means to take air into your lungs and let it out."
+  },
+  {
+    "id": "fitb-1466",
+    "difficulty": "easy",
+    "sentence": "He rested his sore right {{blank}} after carrying a heavy backpack all morning.",
+    "blank": {
+      "word": "shoulder",
+      "prefix": "shou"
+    },
+    "explanation": "Your shoulder is the upper joint connecting your arm to your neck."
+  },
+  {
+    "id": "fitb-1467",
+    "difficulty": "easy",
+    "sentence": "Eating too fast always gives me an uncomfortable ache in my {{blank}} afterward.",
+    "blank": {
+      "word": "stomach",
+      "prefix": "sto"
+    },
+    "explanation": "Your stomach is the inner part of your body that digests food."
+  },
+  {
+    "id": "fitb-1468",
+    "difficulty": "easy",
+    "sentence": "Warm honey tea soothed her dry {{blank}} when she caught a bad cold.",
+    "blank": {
+      "word": "throat",
+      "prefix": "thr"
+    },
+    "explanation": "Your throat is the passage inside your neck for air and food."
+  },
+  {
+    "id": "fitb-1469",
+    "difficulty": "easy",
+    "sentence": "A bad knee {{blank}} kept the delivery worker away from his job for weeks.",
+    "blank": {
+      "word": "injury",
+      "prefix": "inj"
+    },
+    "explanation": "An injury is physical harm or damage done to part of your body."
+  },
+  {
+    "id": "fitb-1470",
+    "difficulty": "easy",
+    "sentence": "The nurse cleaned the small cut and wrapped a clean {{blank}} around it.",
+    "blank": {
+      "word": "bandage",
+      "prefix": "ban"
+    },
+    "explanation": "A bandage is a strip of cloth used to cover and protect a wound."
+  },
+  {
+    "id": "fitb-1471",
+    "difficulty": "easy",
+    "sentence": "Your strong heart pumps fresh red {{blank}} through every part of your body.",
+    "blank": {
+      "word": "blood",
+      "prefix": "bl"
+    },
+    "explanation": "Blood is the red liquid flowing through your body to carry oxygen."
+  },
+  {
+    "id": "fitb-1472",
+    "difficulty": "easy",
+    "sentence": "Standing up too quickly made Maya feel {{blank}}, so she sat back down.",
+    "blank": {
+      "word": "dizzy",
+      "prefix": "di"
+    },
+    "explanation": "Dizzy describes feeling like the room is spinning and you might lose balance."
+  },
+  {
+    "id": "fitb-1473",
+    "difficulty": "easy",
+    "sentence": "The kind {{blank}} listened to my chest and checked my breathing very carefully.",
+    "blank": {
+      "word": "doctor",
+      "prefix": "doc"
+    },
+    "explanation": "A doctor is a trained medical professional who treats sick or injured people."
+  },
+  {
+    "id": "fitb-1474",
+    "difficulty": "easy",
+    "sentence": "A helpful {{blank}} brought me extra blankets and measured my blood pressure again.",
+    "blank": {
+      "word": "nurse",
+      "prefix": "nu"
+    },
+    "explanation": "A nurse cares for sick patients in clinics, hospitals, or doctor offices."
+  },
+  {
+    "id": "fitb-1475",
+    "difficulty": "easy",
+    "sentence": "I visit my {{blank}} twice every year to keep my teeth clean.",
+    "blank": {
+      "word": "dentist",
+      "prefix": "den"
+    },
+    "explanation": "A dentist is a medical expert who checks and fixes people's teeth."
+  },
+  {
+    "id": "fitb-1476",
+    "difficulty": "easy",
+    "sentence": "The friendly {{blank}} wakes up before sunrise to make warm bread and sweet rolls.",
+    "blank": {
+      "word": "baker",
+      "prefix": "ba"
+    },
+    "explanation": "A baker is a person whose job is making bread, cakes, and pastries."
+  },
+  {
+    "id": "fitb-1477",
+    "difficulty": "easy",
+    "sentence": "The experienced {{blank}} repaired the broken wooden door and built two neat shelves.",
+    "blank": {
+      "word": "carpenter",
+      "prefix": "carp"
+    },
+    "explanation": "A carpenter is a skilled worker who builds and repairs things made of wood."
+  },
+  {
+    "id": "fitb-1478",
+    "difficulty": "easy",
+    "sentence": "A careful {{blank}} used tall ladders and wide rollers to color our living room.",
+    "blank": {
+      "word": "painter",
+      "prefix": "pai"
+    },
+    "explanation": "A painter is a worker whose job is covering walls and buildings with paint."
+  },
+  {
+    "id": "fitb-1479",
+    "difficulty": "easy",
+    "sentence": "The skilled {{blank}} shortened the sleeves of my wool coat so it fits nicely.",
+    "blank": {
+      "word": "tailor",
+      "prefix": "tai"
+    },
+    "explanation": "A tailor is someone whose job is making, mending, or adjusting clothing."
+  },
+  {
+    "id": "fitb-1480",
+    "difficulty": "easy",
+    "sentence": "The hardworking {{blank}} wakes at sunrise to feed the cows and check crops.",
+    "blank": {
+      "word": "farmer",
+      "prefix": "far"
+    },
+    "explanation": "A farmer grows crops or raises animals to produce food for people."
+  },
+  {
+    "id": "fitb-1481",
+    "difficulty": "easy",
+    "sentence": "Before signing the contract, my uncle asked a trusted {{blank}} to review it.",
+    "blank": {
+      "word": "lawyer",
+      "prefix": "law"
+    },
+    "explanation": "A lawyer advises people about laws and speaks for them in court."
+  },
+  {
+    "id": "fitb-1482",
+    "difficulty": "easy",
+    "sentence": "We called a local {{blank}} to stop the pipe leaking under the sink.",
+    "blank": {
+      "word": "plumber",
+      "prefix": "plu"
+    },
+    "explanation": "A plumber installs and repairs water pipes, sinks, and bathroom drains."
+  },
+  {
+    "id": "fitb-1483",
+    "difficulty": "easy",
+    "sentence": "The skilled {{blank}} opened the car hood and replaced the broken engine belt.",
+    "blank": {
+      "word": "mechanic",
+      "prefix": "mech"
+    },
+    "explanation": "A mechanic repairs cars, engines, and other machines when they stop working."
+  },
+  {
+    "id": "fitb-1484",
+    "difficulty": "easy",
+    "sentence": "My dad visits the same friendly {{blank}} once a month for a trim.",
+    "blank": {
+      "word": "barber",
+      "prefix": "bar"
+    },
+    "explanation": "A barber is a person whose job is cutting hair and trimming beards."
+  },
+  {
+    "id": "fitb-1485",
+    "difficulty": "easy",
+    "sentence": "The store {{blank}} solved the scheduling issue and thanked the whole team warmly.",
+    "blank": {
+      "word": "manager",
+      "prefix": "man"
+    },
+    "explanation": "A manager organizes workers and makes sure a business runs smoothly."
+  },
+  {
+    "id": "fitb-1486",
+    "difficulty": "easy",
+    "sentence": "Our growing company plans to {{blank}} three more engineers before the end of May.",
+    "blank": {
+      "word": "hire",
+      "prefix": "hi"
+    },
+    "explanation": "To hire means to give someone a paid job after an interview."
+  },
+  {
+    "id": "fitb-1487",
+    "difficulty": "easy",
+    "sentence": "My friendly {{blank}} waved over the fence while watering her bright front yard.",
+    "blank": {
+      "word": "neighbor",
+      "prefix": "neig"
+    },
+    "explanation": "A neighbor is a person who lives very close to your home."
+  },
+  {
+    "id": "fitb-1488",
+    "difficulty": "easy",
+    "sentence": "The ambulance rushed the injured cyclist straight to the nearest city {{blank}}.",
+    "blank": {
+      "word": "hospital",
+      "prefix": "hosp"
+    },
+    "explanation": "A hospital is a large building where doctors treat seriously ill people."
+  },
+  {
+    "id": "fitb-1489",
+    "difficulty": "easy",
+    "sentence": "Please stop by the {{blank}} on Main Street to pick up my prescription.",
+    "blank": {
+      "word": "pharmacy",
+      "prefix": "phar"
+    },
+    "explanation": "A pharmacy is a shop where people buy medicines and health supplies."
+  },
+  {
+    "id": "fitb-1490",
+    "difficulty": "easy",
+    "sentence": "I walked to the local {{blank}} to deposit my paycheck into savings.",
+    "blank": {
+      "word": "bank",
+      "prefix": "ba"
+    },
+    "explanation": "A bank is a place where people safely keep, borrow, or transfer money."
+  },
+  {
+    "id": "fitb-1491",
+    "difficulty": "easy",
+    "sentence": "For a mild cold, you can visit the small neighborhood {{blank}} near Elm Street.",
+    "blank": {
+      "word": "clinic",
+      "prefix": "cli"
+    },
+    "explanation": "A clinic is a small medical center for routine checkups and minor illnesses."
+  },
+  {
+    "id": "fitb-1492",
+    "difficulty": "easy",
+    "sentence": "She stopped at the small park {{blank}} to buy a map and cold water.",
+    "blank": {
+      "word": "kiosk",
+      "prefix": "ki"
+    },
+    "explanation": "A kiosk is a small outdoor stand or booth that sells drinks, tickets, or papers."
+  },
+  {
+    "id": "fitb-1493",
+    "difficulty": "easy",
+    "sentence": "Always walk safely on the concrete {{blank}} instead of stepping into busy traffic.",
+    "blank": {
+      "word": "sidewalk",
+      "prefix": "side"
+    },
+    "explanation": "A sidewalk is the paved path along the side of a street for walkers."
+  },
+  {
+    "id": "fitb-1494",
+    "difficulty": "easy",
+    "sentence": "Turn left at the next {{blank}} right beside the bright blue mailbox.",
+    "blank": {
+      "word": "corner",
+      "prefix": "cor"
+    },
+    "explanation": "A corner is the spot where two roads meet and turn away."
+  },
+  {
+    "id": "fitb-1495",
+    "difficulty": "easy",
+    "sentence": "Children should look both ways carefully before crossing any busy city {{blank}}.",
+    "blank": {
+      "word": "street",
+      "prefix": "str"
+    },
+    "explanation": "A street is a public road in a town with buildings on each side."
+  },
+  {
+    "id": "fitb-1496",
+    "difficulty": "easy",
+    "sentence": "People gather on benches in the sunny town {{blank}} to chat each afternoon.",
+    "blank": {
+      "word": "square",
+      "prefix": "squ"
+    },
+    "explanation": "A square is an open paved space in a city surrounded by buildings."
+  },
+  {
+    "id": "fitb-1497",
+    "difficulty": "easy",
+    "sentence": "Tourists toss shiny coins into the stone {{blank}} spraying clear water downtown.",
+    "blank": {
+      "word": "fountain",
+      "prefix": "foun"
+    },
+    "explanation": "A fountain is a city structure that shoots water up into a basin."
+  },
+  {
+    "id": "fitb-1498",
+    "difficulty": "easy",
+    "sentence": "Most tall office buildings and busy bus stations are located right {{blank}} near city hall.",
+    "blank": {
+      "word": "downtown",
+      "prefix": "down"
+    },
+    "explanation": "Downtown is the main central area of a city filled with businesses."
+  },
+  {
+    "id": "fitb-1499",
+    "difficulty": "easy",
+    "sentence": "Pedestrians should always use the painted {{blank}} to walk safely across busy city roads.",
+    "blank": {
+      "word": "crosswalk",
+      "prefix": "cross"
+    },
+    "explanation": "A crosswalk is the marked section of road where walkers safely cross streets."
+  },
+  {
+    "id": "fitb-1500",
+    "difficulty": "easy",
+    "sentence": "My sister works on the fifth floor of a bright {{blank}} building nearby.",
+    "blank": {
+      "word": "office",
+      "prefix": "off"
+    },
+    "explanation": "An office is a room or building where people do desk work."
+  }
+]
