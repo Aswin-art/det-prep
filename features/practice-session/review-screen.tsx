@@ -17,10 +17,11 @@ import {
   formatClock,
   isRecordPerfect,
 } from "./logic";
-import type { SessionMode, SessionRecord } from "./types";
+import type { DifficultyFilter, SessionMode, SessionRecord } from "./types";
 
 interface ReviewScreenProps {
   mode: SessionMode;
+  difficulty: DifficultyFilter;
   timed: boolean;
   records: SessionRecord[];
   onMainMenu: () => void;
@@ -30,11 +31,19 @@ interface ReviewScreenProps {
 const MODE_LABELS: Record<SessionMode, string> = {
   fib: "Fill in the Blanks",
   rac: "Read and Complete",
-  mixed: "Mixed",
+  mixed: "Campuran",
+};
+
+const LEVEL_LABELS: Record<DifficultyFilter, string> = {
+  all: "Semua Level",
+  easy: "Mudah",
+  medium: "Sedang",
+  hard: "Sulit",
 };
 
 export function ReviewScreen({
   mode,
+  difficulty,
   timed,
   records,
   onMainMenu,
@@ -49,55 +58,61 @@ export function ReviewScreen({
   const visible = filter === "missed" ? missedRecords : records;
 
   return (
-    <main className="mx-auto flex w-full max-w-3xl flex-1 flex-col gap-10 px-6 py-12 sm:px-10 sm:py-16">
-      <header className="space-y-6">
-        <div className="flex flex-wrap items-end justify-between gap-6">
-          <div className="space-y-3">
-            <p className="text-xs font-medium tracking-wide text-primary">
-              Session complete · {MODE_LABELS[mode]} · {timed ? "Timed" : "Untimed"}
-            </p>
-            <div className="flex items-baseline gap-3">
-              <h1 className="font-mono text-6xl font-semibold leading-none tracking-tight text-primary tabular-nums sm:text-7xl">
-                {stats.accuracyPct}%
-              </h1>
-              <span className="text-base font-medium text-muted-foreground sm:text-lg">
-                accuracy
-              </span>
-            </div>
-            <p className="text-sm text-muted-foreground">
-              {stats.correctBlanks} of {stats.totalBlanks} blanks correct across{" "}
-              {stats.totalItems} {stats.totalItems === 1 ? "item" : "items"}.
-            </p>
+    <main className="mx-auto flex w-full max-w-3xl flex-1 flex-col gap-8 px-4 py-8 sm:gap-10 sm:px-10 sm:py-16">
+      <header className="space-y-8">
+        {/* Hero: only the main result number at top */}
+        <div className="space-y-3 text-center">
+          <p className="text-xs font-medium tracking-wide text-primary">
+            Sesi selesai · {MODE_LABELS[mode]} · {LEVEL_LABELS[difficulty]} ·{" "}
+            {timed ? "Timer" : "Tanpa timer"}
+          </p>
+          <div className="flex items-baseline justify-center gap-3">
+            <h1 className="font-mono text-5xl font-semibold leading-none tracking-tight text-primary tabular-nums sm:text-6xl md:text-7xl">
+              {stats.accuracyPct}%
+            </h1>
+            <span className="text-base font-medium text-muted-foreground sm:text-lg">
+              akurasi
+            </span>
           </div>
-
-          <div className="flex flex-wrap items-center gap-2">
-            <Button variant="secondary" size="lg" onClick={onMainMenu}>
-              <House weight="fill" className="size-3.5" />
-              Main menu
-            </Button>
-            <Button size="lg" onClick={onNewSession}>
-              <Play weight="fill" className="size-3.5" />
-              New session
-            </Button>
-          </div>
+          <p className="text-sm text-muted-foreground">
+            {stats.correctBlanks} dari {stats.totalBlanks} bagian benar dari{" "}
+            {stats.totalItems} soal.
+          </p>
         </div>
 
-        <dl className="grid grid-cols-3 gap-4 border-y border-border py-6 text-center">
+        <dl className="grid grid-cols-3 gap-2 border-y border-border py-5 text-center sm:gap-4 sm:py-6">
           {[
-            { label: "Blanks", value: `${stats.correctBlanks}/${stats.totalBlanks}` },
-            { label: "Total time", value: formatClock(stats.totalTimeSec) },
-            { label: "Avg / item", value: formatClock(stats.avgTimePerItemSec) },
+            {
+              label: "Blank benar",
+              value: `${stats.correctBlanks}/${stats.totalBlanks}`,
+            },
+            { label: "Total waktu", value: formatClock(stats.totalTimeSec) },
+            {
+              label: "Rata-rata / soal",
+              value: formatClock(stats.avgTimePerItemSec),
+            },
           ].map((metric) => (
             <div key={metric.label} className="space-y-1">
-              <dt className="text-xs text-muted-foreground sm:text-sm">
+              <dt className="text-[11px] text-muted-foreground sm:text-sm">
                 {metric.label}
               </dt>
-              <dd className="font-mono text-2xl font-semibold text-foreground tabular-nums sm:text-3xl">
+              <dd className="font-mono text-lg font-semibold text-foreground tabular-nums sm:text-2xl md:text-3xl">
                 {metric.value}
               </dd>
             </div>
           ))}
         </dl>
+
+        <div className="flex flex-wrap items-center justify-center gap-3">
+          <Button variant="secondary" size="lg" onClick={onMainMenu}>
+            <House weight="fill" className="size-3.5" />
+            Menu utama
+          </Button>
+          <Button size="lg" onClick={onNewSession}>
+            <Play weight="fill" className="size-3.5" />
+            Sesi baru
+          </Button>
+        </div>
       </header>
 
       <div className="flex items-center gap-5 text-sm">
@@ -105,33 +120,33 @@ export function ReviewScreen({
           type="button"
           onClick={() => setFilter("all")}
           className={cn(
-            "pb-1.5 transition-colors",
+            "cursor-pointer pb-1.5 transition-colors",
             filter === "all"
               ? "border-b-2 border-primary font-medium text-foreground"
               : "text-muted-foreground hover:text-foreground"
           )}
         >
-          All ({records.length})
+          Semua ({records.length})
         </button>
         <button
           type="button"
           onClick={() => setFilter("missed")}
           className={cn(
-            "pb-1.5 transition-colors",
+            "cursor-pointer pb-1.5 transition-colors",
             filter === "missed"
               ? "border-b-2 border-primary font-medium text-foreground"
               : "text-muted-foreground hover:text-foreground"
           )}
         >
-          Needs review ({missedRecords.length})
+          Perlu ditinjau ({missedRecords.length})
         </button>
       </div>
 
       {visible.length === 0 ? (
         <p className="py-10 text-center text-sm text-muted-foreground">
           {filter === "missed"
-            ? "Everything in this session was spot on."
-            : "No items recorded."}
+            ? "Semua jawaban di sesi ini benar."
+            : "Belum ada soal yang dikerjakan."}
         </p>
       ) : (
         <div className="divide-y divide-border border-t border-border">
@@ -237,11 +252,11 @@ function FibReviewBody({
       </p>
       {!blank.correct && (
         <p className="text-xs text-muted-foreground">
-          You typed{" "}
+          Kamu ketik{" "}
           <span className="font-mono text-rose-600 line-through">
             {formatTypedAnswer(blank.prefix, blank.typedMissing)}
           </span>
-          {" · "}Correct:{" "}
+          {" · "}Benar:{" "}
           <span className="font-medium text-emerald-700">{blank.word}</span>
         </p>
       )}

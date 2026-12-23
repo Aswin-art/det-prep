@@ -1,19 +1,21 @@
 "use client";
 
 import * as React from "react";
-import { ArrowRight, FastForward } from "@phosphor-icons/react";
+import { ArrowRight } from "@phosphor-icons/react";
 import { AnimatePresence, motion } from "motion/react";
 import type { FillInTheBlankItem } from "@/data/types";
 import { Button } from "@/components/ui/button";
 import { Kbd } from "@/components/ui/kbd";
 import {
   LetterDiff,
+  PracticeFooterPortal,
   RESULT_MODAL_MS,
   ResultModal,
   SMOOTH_EASE,
 } from "../shared/answer-feedback";
 import { getMissingPart } from "../shared/blank";
 import { CharBoxes } from "../shared/char-boxes";
+import { playAnswerSound } from "../shared/sound";
 import { formatClock, FIB_TIME_LIMIT_SEC } from "../practice-session/logic";
 import type { SessionRecord } from "../practice-session/types";
 import { useQuestionTimer } from "../practice-session/use-countdown";
@@ -22,6 +24,7 @@ import { gradeFibItem, splitFibSentence } from "./logic";
 interface FibCardProps {
   item: FillInTheBlankItem;
   timed: boolean;
+  footerContainer: HTMLElement | null;
   onRecord: (record: SessionRecord) => void;
   onNext: () => void;
   onTimerTick: (state: {
@@ -34,6 +37,7 @@ interface FibCardProps {
 export function FibCard({
   item,
   timed,
+  footerContainer,
   onRecord,
   onNext,
   onTimerTick,
@@ -49,12 +53,14 @@ export function FibCard({
     (elapsedSec: number, timedOut: boolean) => {
       if (submittedRef.current) return;
       submittedRef.current = true;
+      const blanks = gradeFibItem(item, value);
       const record: SessionRecord = {
         question: { kind: "fib", item },
-        blanks: gradeFibItem(item, value),
+        blanks,
         elapsedSec,
         timedOut,
       };
+      playAnswerSound(blanks[0]?.correct ?? false);
       setResult(record);
       setModalOpen(true);
       onRecord(record);
@@ -101,15 +107,15 @@ export function FibCard({
   const isCorrect = blankResult?.correct ?? false;
 
   return (
-    <article className="w-full max-w-3xl space-y-10">
+    <article className="w-full max-w-3xl space-y-8 sm:space-y-10">
       <ResultModal open={modalOpen} correct={isCorrect} />
 
-      <div className="space-y-6">
-        <p className="text-xs font-medium tracking-wide text-primary">
-          Fill in the Blanks · Type the missing letters
+      <div className="space-y-4 sm:space-y-6">
+        <p className="text-[11px] font-medium tracking-wide text-primary sm:text-xs">
+          Fill in the Blanks · Lengkapi huruf yang hilang
         </p>
 
-        <p className="font-sans text-2xl leading-[1.85] tracking-[-0.015em] text-foreground sm:text-[1.75rem] sm:leading-[1.9]">
+        <p className="font-sans text-[1.1875rem] leading-[1.9] tracking-[-0.01em] text-foreground sm:text-2xl sm:leading-[1.85] md:text-[1.75rem] md:leading-[1.9]">
           {before}
           <CharBoxes
             prefix={item.blank.prefix}
@@ -120,7 +126,7 @@ export function FibCard({
             expected={expectedMissing}
             autoFocus
             size="lg"
-            ariaLabelPrefix={`Missing word starting with ${item.blank.prefix}`}
+            ariaLabelPrefix={`Kata rumpang diawali ${item.blank.prefix}`}
             onEnter={() => commit(elapsedSec, false)}
           />
           {after}
@@ -139,9 +145,9 @@ export function FibCard({
           >
             <div className="space-y-1.5">
               <div className="flex items-center justify-between gap-2 text-xs font-medium text-muted-foreground">
-                <span>Full sentence</span>
+                <span>Kalimat lengkap</span>
                 <span className="font-mono tabular-nums">
-                  {result.timedOut ? "Time's up · " : ""}
+                  {result.timedOut ? "Waktu habis · " : ""}
                   {formatClock(result.elapsedSec)}
                 </span>
               </div>
@@ -157,12 +163,12 @@ export function FibCard({
             {!isCorrect && (
               <div className="space-y-1.5">
                 <div className="text-xs font-medium text-muted-foreground">
-                  Where it went wrong
+                  Bagian yang salah
                 </div>
                 <div className="flex flex-wrap items-center gap-x-6 gap-y-2">
                   <LetterDiff result={blankResult} />
                   <span className="text-xs text-muted-foreground">
-                    Correct:{" "}
+                    Jawaban benar:{" "}
                     <strong className="font-semibold text-emerald-700">
                       {item.blank.word}
                     </strong>
@@ -180,20 +186,20 @@ export function FibCard({
         )}
       </AnimatePresence>
 
-      <div className="flex flex-wrap items-center justify-between gap-4 pt-2">
+      <PracticeFooterPortal container={footerContainer}>
         <div className="hidden items-center gap-4 text-[11px] text-muted-foreground sm:flex">
           <span className="flex items-center gap-1.5">
-            <Kbd>←/→</Kbd> move
+            <Kbd>←/→</Kbd> pindah
           </span>
           <span className="flex items-center gap-1.5">
-            <Kbd>Backspace</Kbd> delete
+            <Kbd>Backspace</Kbd> hapus
           </span>
           <span className="flex items-center gap-1.5">
-            <Kbd>Enter</Kbd> {showExplanation ? "next" : "submit"}
+            <Kbd>Enter</Kbd> {showExplanation ? "lanjut" : "kirim"}
           </span>
         </div>
 
-        <div className="ml-auto flex items-center gap-2">
+        <div className="w-full sm:ml-auto sm:w-auto">
           <AnimatePresence mode="wait" initial={false}>
             {!result ? (
               <motion.div
@@ -202,18 +208,13 @@ export function FibCard({
                 animate={{ opacity: 1, y: 0 }}
                 exit={{ opacity: 0, y: -4 }}
                 transition={{ duration: 0.18, ease: SMOOTH_EASE }}
-                className="flex items-center gap-2"
               >
                 <Button
-                  variant="ghost"
                   size="lg"
                   onClick={() => commit(elapsedSec, false)}
+                  className="w-full sm:w-auto"
                 >
-                  <FastForward className="size-3.5" />
-                  Skip
-                </Button>
-                <Button size="lg" onClick={() => commit(elapsedSec, false)}>
-                  Submit
+                  Kirim
                   <ArrowRight className="size-3.5" />
                 </Button>
               </motion.div>
@@ -225,15 +226,19 @@ export function FibCard({
                 exit={{ opacity: 0, y: -4 }}
                 transition={{ duration: 0.24, ease: SMOOTH_EASE, delay: 0.18 }}
               >
-                <Button size="lg" onClick={onNext}>
-                  Next question
+                <Button
+                  size="lg"
+                  onClick={onNext}
+                  className="w-full sm:w-auto"
+                >
+                  Soal berikutnya
                   <ArrowRight className="size-3.5" />
                 </Button>
               </motion.div>
             ) : null}
           </AnimatePresence>
         </div>
-      </div>
+      </PracticeFooterPortal>
     </article>
   );
 }

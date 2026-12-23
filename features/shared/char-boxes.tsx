@@ -188,17 +188,17 @@ export function CharBoxes({
 
   const slotSizeClass =
     size === "lg"
-      ? "h-10 w-[1.5rem] text-xl sm:h-11 sm:w-[1.7rem] sm:text-2xl"
-      : "h-[1.75rem] w-[1.05rem] text-[0.95rem] sm:h-[1.85rem] sm:w-[1.15rem] sm:text-[1.02rem]";
+      ? "h-8 w-[1.12rem] text-base sm:h-10 sm:w-[1.5rem] sm:text-xl md:h-11 md:w-[1.7rem] md:text-2xl"
+      : "h-6 w-[0.88rem] text-[0.875rem] sm:h-[1.75rem] sm:w-[1.05rem] sm:text-[0.95rem] md:h-[1.85rem] md:w-[1.15rem] md:text-[1.02rem]";
 
   return (
-    <span className="inline-flex items-baseline whitespace-nowrap align-baseline">
+    <span className="inline-flex max-w-full items-baseline whitespace-nowrap align-baseline">
       <span
         className={cn(
           "font-medium text-foreground",
           size === "lg"
-            ? "mr-px text-2xl sm:text-[1.75rem]"
-            : "mr-[1px] text-[1.0625rem]"
+            ? "mr-px text-[1.1875rem] sm:text-2xl md:text-[1.75rem]"
+            : "mr-[1px] text-[0.95rem] sm:text-[1.0625rem] md:text-[1.125rem]"
         )}
       >
         {prefix}
@@ -206,7 +206,7 @@ export function CharBoxes({
       <span
         className={cn(
           "inline-flex items-baseline align-baseline",
-          size === "lg" ? "gap-[4px]" : "gap-[2px]"
+          size === "lg" ? "gap-[2px] sm:gap-[4px]" : "gap-[1.5px] sm:gap-[2px]"
         )}
       >
         {cells.map((char, idx) => {

@@ -6,6 +6,7 @@ import {
   computeSessionStats,
   createDeck,
   drawNextQuestion,
+  filterByDifficulty,
   formatClock,
   isRecordPerfect,
 } from "./practice-session/logic";
@@ -47,7 +48,17 @@ const partialRac = gradeRacItem(racSample, [getMissingPart(racBlanks[0])]);
 assert.equal(partialRac[0].correct, true);
 assert.equal(partialRac[1].correct, false);
 
-// 4. Endless deck: no duplicates through full cycle & mixed alternates
+// 4. Difficulty filtering
+assert.equal(filterByDifficulty(fillInTheBlanks, "all").length, 1500);
+assert.equal(filterByDifficulty(fillInTheBlanks, "easy").length, 500);
+assert.equal(filterByDifficulty(fillInTheBlanks, "medium").length, 500);
+assert.equal(filterByDifficulty(fillInTheBlanks, "hard").length, 500);
+assert.equal(filterByDifficulty(readAndCompleteItems, "easy").length, 500);
+assert.equal(filterByDifficulty(readAndCompleteItems, "medium").length, 500);
+assert.equal(filterByDifficulty(readAndCompleteItems, "hard").length, 500);
+assert.ok(filterByDifficulty(fillInTheBlanks, "easy").every((x) => x.difficulty === "easy"));
+
+// 5. Endless deck: no duplicates through full cycle & mixed alternates
 const rng = () => 0.42;
 let fibDeck = createDeck("fib", fillInTheBlanks.slice(0, 5), [], rng);
 const seen = new Set<string>();

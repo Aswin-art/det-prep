@@ -1,6 +1,11 @@
-import type { FillInTheBlankItem, ReadAndCompleteItem } from "@/data/types";
+import type {
+  Difficulty,
+  FillInTheBlankItem,
+  ReadAndCompleteItem,
+} from "@/data/types";
 
 export type SessionMode = "fib" | "rac" | "mixed";
+export type DifficultyFilter = "all" | Difficulty;
 
 export type SessionQuestion =
   | { kind: "fib"; item: FillInTheBlankItem }

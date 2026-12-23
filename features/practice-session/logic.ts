@@ -1,10 +1,23 @@
-import type { FillInTheBlankItem, ReadAndCompleteItem } from "@/data/types";
 import type {
+  Difficulty,
+  FillInTheBlankItem,
+  ReadAndCompleteItem,
+} from "@/data/types";
+import type {
+  DifficultyFilter,
   SessionMode,
   SessionQuestion,
   SessionRecord,
   SessionStats,
 } from "./types";
+
+export function filterByDifficulty<T extends { difficulty: Difficulty }>(
+  items: readonly T[],
+  difficulty: DifficultyFilter
+): T[] {
+  if (difficulty === "all") return [...items];
+  return items.filter((item) => item.difficulty === difficulty);
+}
 
 export const FIB_TIME_LIMIT_SEC = 20;
 export const RAC_DEFAULT_TIME_LIMIT_SEC = 180;

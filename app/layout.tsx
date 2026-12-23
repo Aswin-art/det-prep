@@ -16,15 +16,15 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "DET Practice — Fill in the Blanks & Read and Complete",
+  title: "Latihan DET — Fill in the Blanks & Read and Complete",
   description:
-    "Distraction-free, keyboard-first practice for Duolingo English Test Fill in the Blanks and Read and Complete questions.",
+    "Latihan fokus berbasis keyboard untuk soal Fill in the Blanks dan Read and Complete ala Duolingo English Test.",
 };
 
 export default function RootLayout({ children }: LayoutProps<"/">) {
   return (
     <html
-      lang="en"
+      lang="id"
       className={cn("h-full", "antialiased", geistSans.variable, geistMono.variable, "font-sans", jetbrainsMono.variable)}
     >
       <body className="min-h-full flex flex-col">{children}</body>

@@ -35,7 +35,7 @@ export function ResultModal({
             role="alertdialog"
             aria-modal="true"
             aria-live="assertive"
-            aria-label={correct ? "Correct" : "Incorrect"}
+            aria-label={correct ? "Benar" : "Salah"}
             initial={{ opacity: 0, scale: 0.88, y: 12 }}
             animate={{ opacity: 1, scale: 1, y: 0 }}
             exit={{ opacity: 0, scale: 0.94, y: -8 }}
@@ -65,7 +65,7 @@ export function ResultModal({
                   : "text-2xl font-semibold tracking-tight text-rose-600"
               }
             >
-              {correct ? "Correct" : "Incorrect"}
+              {correct ? "Benar" : "Salah"}
             </span>
           </motion.div>
         </motion.div>
@@ -73,6 +73,18 @@ export function ResultModal({
     </AnimatePresence>,
     document.body
   );
+}
+
+// Portal target lives outside the sliding question `motion.div` so sticky bottom stays viewport-pinned.
+export function PracticeFooterPortal({
+  container,
+  children,
+}: {
+  container: HTMLElement | null;
+  children: React.ReactNode;
+}) {
+  if (!container) return null;
+  return createPortal(children, container);
 }
 
 // Per-letter diff highlighting exactly which missing characters were wrong or left blank.
